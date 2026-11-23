@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hy\n"
+
+msgid "plugins.generic.credit.settings.description"
+msgstr "CRediT բառապաշարը կարող է OJS-ի հետ փոխազդել տարբեր եղանակներով։ Օգտագործեք այս ձևը՝ ընտրելու համար, թե որ ինտեգրումները պետք է կիրառվեն։"
+
+msgid "plugins.generic.credit.showCreditRoles"
+msgstr "Ցուցադրել CRediT դերերը հեղինակների անունների կողքին՝ հոդվածների էջերում։"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Գիտական ընկերության անվանումը կամ հապավումը"
+
+msgid "plugins.generic.pflPlugin.fundingPluginMissing"
+msgstr "Ֆինանսավորման պլագինը բացակայում է"
+
+msgid "plugins.generic.pflPlugin.fundingPluginMissing.description"
+msgstr "Ֆինանսավորման (Funding) պլագինը տեղադրված կամ միացված չէ։ Որպեսզի Հրապարակման փաստերի պիտակը (Publication Facts Label) ցուցադրի ֆինանսավորման տվյալները, այս պլագինը պետք է տեղադրվի և միացվի, իսկ յուրաքանչյուր ներկայացման համար պետք է լրացվեն համապատասխան տվյալները։ Փնտրեք այս պլագինը Պլագինների պատկերասրահում։"
+
+msgid "plugins.generic.pflPlugin.settings.academicSocietyUrl"
+msgstr "URL"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Մեկնարկի ամսաթիվ"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Եթե Ձեր ամսագիրը մինչև որոշակի ամսաթիվ չի օգտագործել OJS-ի խմբագրական աշխատանքային հոսքը, նշեք այդ ամսաթիվն այստեղ՝ ավելի վաղ ներկայացումները վիճակագրությունից բացառելու համար։ Հրապարակման փաստերի պիտակը չի ցուցադրվի այդ ամսաթվից առաջ ստացված ներկայացումների համար։"
+
+msgid "plugins.generic.pflPlugin.settings.excludePrior"
+msgstr "Բացառել ըստ ամսաթվի"
+
+msgid "plugins.generic.pflPlugin.settings.indexes"
+msgstr "Ամսագրի ներառումը ինդեքսներում"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic"
+msgstr "Ինդեքսների ավտոմատ ցուցակում PFL-ում"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Բաց հասանելիության ամսագրերի տեղեկատու (DOAJ)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.description"
+msgstr "Հրապարակման փաստերի պիտակում (PFL) \"Ինդեքսավորված է\" խորագրի ներքո ընթերցողներին կներկայացվեն մինչև չորս ինդեքս, որոնցում ներառված է ամսագիրը։ Ստորև նշված ինդեքսներից չորսն ունեն լայն ընդգրկում, մինչդեռ MEDLINE-ն ընդգրկում է առողջապահական գիտությունները, իսկ Latindex-ը՝ Լատինական Ամերիկան (տե՛ս ստորև «Տեղեկություն» հղումը)։ Այս ինդեքսները թույլ են տալիս հրապարակայնորեն ցուցադրել ամսագրի գրառումը (նույնիսկ եթե ինդեքսն այլապես փակ է)։ Եթե ինդեքսներից երկուսը կարող են ստուգվել ավտոմատ կերպով, ապա մյուս չորսի դեպքում անհրաժեշտ է ինքնուրույն որոնել ամսագիրը ինդեքսում և, գտնելու դեպքում, ավելացնել այն PFL-ում։"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual"
+msgstr "Ինդեքսների ձեռքով ցուցակում PFL-ում"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus"
+msgstr "<strong>Scopus</strong> (<a target=\"_new\" href=\"https://en.wikipedia.org/wiki/Scopus\">Տեղեկություն</a>)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step1"
+msgstr "Անցեք Scopus-ի <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> էջը և բացվող ցանկից ընտրեք \"Title\"։"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step2"
+msgstr "Մուտքագրեք ամսագրի անվանումը. եթե ամսագիրն ինդեքսավորված է, այն կհայտնվի \"Result\" բաժնում։"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step3"
+msgstr "Սեղմեք անվանման վրա և բացված էջի URL-ը տեղադրեք այստեղ՝"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step4"
+msgstr "Եթե ամսագիրն ինդեքսավորված չէ, ներառման <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">ընթացակարգը</a> ներկայացված է այստեղ։"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos"
+msgstr "<strong>Web of Science</strong> (<a target=\"_new\" href=\"https://en.wikipedia.org/wiki/Web_of_Science\">Տեղեկություն</a>)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step1"
+msgstr "Անցեք <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> և որոնման դաշտում մուտքագրեք ամսագրի անվանումը։"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step2"
+msgstr "Եթե ամսագիրն ինդեքսավորված է Web of Science-ում, այն կհայտնվի \"Result\" բաժնում։"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step3"
+msgstr "Պատճենեք URL-ը \"Share This Journal\" կոճակի միջոցով և տեղադրեք այստեղ՝"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step4"
+msgstr "Եթե ամսագիրն ինդեքսավորված չէ, ներառման <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">ընթացակարգը</a> ներկայացված է այստեղ։"
+
+msgid "plugins.generic.pflPlugin.settings.journal"
+msgstr "Ամսագրի մասին տեղեկություններ"

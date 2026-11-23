@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hy\n"
+
+msgid "plugins.generic.demoMode.displayName"
+msgstr "Ցուցադրական ռեժիմ"
+
+msgid "plugins.generic.demoMode.description"
+msgstr "Միայն ընթերցման ցուցադրական ռեժիմ. ցուցադրական հաշիվները կարող են բացել ցանկացած էջ և ձև, սակայն փոփոխությունները երբեք չեն պահպանվում։ Կառավարվում է config.inc.php ֆայլից ([demo] բաժին)։"
+
+msgid "plugins.generic.demoMode.title"
+msgstr "Ցուցադրական ռեժիմ"
+
+msgid "plugins.generic.demoMode.refused"
+msgstr "Սա ցուցադրական տեղակայում է. փոփոխությունները չեն պահպանվում։ Դուք կարող եք ուսումնասիրել ցանկացած էջ և ձև, սակայն պահպանումը, ֆայլերի վերբեռնումը և էլ. նամակների ուղարկումն անջատված են։"
+
+msgid "plugins.generic.demoMode.back"
+msgstr "Հետ"
+
+msgid "plugins.generic.demoMode.banner"
+msgstr "Ցուցադրական ռեժիմ. ուսումնասիրեք ազատորեն, փոփոխությունները չեն պահպանվում։"
+
+msgid "plugins.generic.demoMode.banner.reset"
+msgstr "Ցուցադրական տվյալները վերականգնվում են յուրաքանչյուր {$hours} ժամը մեկ։"
+
+msgid "plugins.generic.demoMode.banner.superuser"
+msgstr "Ցուցադրական ռեժիմը միացված է, սակայն Դուք մուտք եք գործել որպես գերօգտատեր. Ձեր փոփոխությունները ՊԱՀՊԱՆՎՈՒՄ ԵՆ։"
+
+msgid "plugins.generic.demoMode.login.title"
+msgstr "Ցուցադրական հաշիվներ"
+
+msgid "plugins.generic.demoMode.login.hint"
+msgstr "Ընտրեք դերը՝ մուտք գործելու համար։ Բոլոր հաշիվների գաղտնաբառը՝"
+
+msgid "plugins.generic.demoMode.account.admin"
+msgstr "Ադմինիստրատոր"
+
+msgid "plugins.generic.demoMode.account.editor"
+msgstr "Խմբագիր"
+
+msgid "plugins.generic.demoMode.account.reviewer"
+msgstr "Գրախոսող"
+
+msgid "plugins.generic.demoMode.account.author"
+msgstr "Հեղինակ"

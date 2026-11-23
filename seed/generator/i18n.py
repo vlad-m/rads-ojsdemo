@@ -16,7 +16,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 I18N = os.path.join(SRC, "i18n")
-EXTRA_LOCALES = ["es", "fr", "el", "it", "pt", "zh_Hans", "kk", "az", "uz_Latn", "ky", "sr_Cyrl", "mk", "sq", "mn"]
+EXTRA_LOCALES = ["es", "fr", "el", "it", "pt", "zh_Hans", "kk", "az", "uz_Latn", "ky", "sr_Cyrl", "mk", "sq", "mn", "hy", "ka"]
 CYRILLIC = {"kk", "ky", "sr_Cyrl", "mk", "mn"}
 # not translated: personal names (Cyrillic-script locales use the Russian form, the rest the English one)
 NAME_KEYS = {"givenName", "familyName"}
@@ -230,6 +230,8 @@ COVER_LABELS = {
     "mk": ["Том {volume} · бр. {number} · {year}", "Тема на бројот"],
     "sq": ["Vëll. {volume} · Nr. {number} · {year}", "Tema e numrit"],
     "mn": ["{volume}-р боть · № {number} · {year}", "Дугаарын сэдэв"],
+    "hy": ["Հտ. {volume} · № {number} · {year}", "Թողարկման թեմա"],
+    "ka": ["ტ. {volume} · № {number} · {year}", "გამოცემის თემა"],
 }
 
 

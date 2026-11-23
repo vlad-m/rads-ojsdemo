@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ka\n"
+
+msgid "plugins.themes.academicJournal.name"
+msgstr "აკადემიური ჟურნალის თემა"
+
+msgid "plugins.themes.academicJournal.description"
+msgstr "კლასიკური, ტიპოგრაფიული თემა სამეცნიერო ჟურნალებისთვის: სერიფიანი სათაურები, ჟურნალის მთავარი გვერდი მისიის აღწერით, სტატისტიკითა და მიმდინარე გამოცემით, ასევე მდიდარი ქვედა კოლონტიტული."
+
+msgid "plugins.themes.academicJournal.option.primaryColour.label"
+msgstr "ძირითადი ფერი"
+
+msgid "plugins.themes.academicJournal.option.primaryColour.description"
+msgstr "გამოიყენება ზედა და ქვედა კოლონტიტულისა და სათაურებისთვის. აირჩიეთ მუქი ფერი."
+
+msgid "plugins.themes.academicJournal.option.accentColour.label"
+msgstr "აქცენტის ფერი"
+
+msgid "plugins.themes.academicJournal.option.accentColour.description"
+msgstr "გამოიყენება ბმულების, ღილაკებისა და გამოყოფილი ელემენტებისთვის."
+
+msgid "plugins.themes.academicJournal.option.showHero.label"
+msgstr "მთავარი გვერდის შესავალი"
+
+msgid "plugins.themes.academicJournal.option.showHero.option"
+msgstr "შესავალი ბლოკის ჩვენება ჟურნალის მისიითა და მოქმედებისკენ მოწოდებებით"
+
+msgid "plugins.themes.academicJournal.option.heroTagline.label"
+msgstr "მთავარი გვერდის სლოგანი"
+
+msgid "plugins.themes.academicJournal.option.heroTagline.description"
+msgstr "მისიის მოკლე აღწერა, რომელიც ნაჩვენებია მთავარი გვერდის შესავალში. თუ ველი ცარიელია, გამოიყენება ჟურნალის მოკლე აღწერის დასაწყისი."
+
+msgid "plugins.themes.academicJournal.option.showJournalStats.label"
+msgstr "ჟურნალის სტატისტიკა"
+
+msgid "plugins.themes.academicJournal.option.showJournalStats.option"
+msgstr "მთავარ გვერდზე გამოცემების, სტატიებისა და ავტორების რაოდენობის ჩვენება"
+
+msgid "plugins.themes.academicJournal.issnOnline"
+msgstr "ISSN (ონლაინ)"
+
+msgid "plugins.themes.academicJournal.issnPrint"
+msgstr "ISSN (ბეჭდური)"
+
+msgid "plugins.themes.academicJournal.openAccess"
+msgstr "ღია წვდომა"
+
+msgid "plugins.themes.academicJournal.publisher"
+msgstr "გამომცემელი"
+
+msgid "plugins.themes.academicJournal.forReaders"
+msgstr "მკითხველებისთვის"
+
+msgid "plugins.themes.academicJournal.forAuthors"
+msgstr "ავტორებისთვის"
+
+msgid "plugins.themes.academicJournal.license"
+msgstr "ლიცენზია"
+
+msgid "plugins.themes.academicJournal.licenseText"
+msgstr "ყველა სტატია ქვეყნდება ღია წვდომით, Creative Commons Attribution 4.0 International ლიცენზიის პირობებით."
+
+msgid "plugins.themes.academicJournal.kicker"
+msgstr "რეცენზირებადი ღია წვდომის ჟურნალი"
+
+msgid "plugins.themes.academicJournal.submitManuscript"
+msgstr "ხელნაწერის გაგზავნა"
+
+msgid "plugins.themes.academicJournal.readCurrentIssue"
+msgstr "მიმდინარე გამოცემის წაკითხვა"
+
+msgid "plugins.themes.academicJournal.aboutJournal"
+msgstr "ჟურნალის შესახებ"
+
+msgid "plugins.themes.academicJournal.stats.issues"
+msgstr "გამოქვეყნებული გამოცემა"
+
+msgid "plugins.themes.academicJournal.stats.articles"
+msgstr "რეცენზირებული სტატია"
+
+msgid "plugins.themes.academicJournal.stats.authors"
+msgstr "ავტორი"
+
+msgid "plugins.themes.academicJournal.stats.peerReview"
+msgstr "რეცენზირება"
+
+msgid "plugins.themes.academicJournal.stats.peerReviewValue"
+msgstr "ორმაგად ბრმა"
+
+msgid "plugins.themes.academicJournal.editorialBoard"
+msgstr "სარედაქციო კოლეგია"
+
+msgid "plugins.themes.academicJournal.option.highlightColour.label"
+msgstr "გამოყოფის ფერი"
+
+msgid "plugins.themes.academicJournal.option.highlightColour.description"
+msgstr "თხელი ხაზები, ბეჭდის რგოლი, შესავალი ბლოკის ზედა წარწერა და აქტიური სანავიგაციო პუნქტის ხაზგასმა."
+
+msgid "plugins.themes.academicJournal.option.headingFont.label"
+msgstr "სათაურების შრიფტი"
+
+msgid "plugins.themes.academicJournal.option.headingFont.serif"
+msgstr "სერიფიანი (Source Serif) — კლასიკური აკადემიური"
+
+msgid "plugins.themes.academicJournal.option.headingFont.sans"
+msgstr "გეომეტრიული უსერიფო (Montserrat) — თანამედროვე"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.label"
+msgstr "ლოგოს განთავსება"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.description"
+msgstr "სად გამოჩნდება ლოგო, რომელიც ატვირთულია განყოფილებაში „ვებგვერდი > გარეგნობა“."
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.beside"
+msgstr "ჟურნალის სათაურის გვერდით (სათაური ხილული რჩება)"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.replace"
+msgstr "ჟურნალის სათაურის ნაცვლად"
+
+msgid "plugins.themes.academicJournal.option.heroKicker.label"
+msgstr "მთავარი გვერდის ზედა წარწერა"
+
+msgid "plugins.themes.academicJournal.option.heroKicker.description"
+msgstr "მცირე მთავრული ასოებით შესრულებული სტრიქონი ჟურნალის სათაურის ზემოთ, მთავარი გვერდის შესავალში. ნაგულისხმევად: „რეცენზირებადი ღია წვდომის ჟურნალი“."
+
+msgid "plugins.themes.academicJournal.option.ctaLabel.label"
+msgstr "სანავიგაციო ღილაკი: წარწერა"
+
+msgid "plugins.themes.academicJournal.option.ctaLabel.description"
+msgstr "გამოყოფილი ღილაკი მთავარ ნავიგაციაში (მაგალითად, ბმული თქვენს მომსახურებებზე). დატოვეთ ცარიელი, რათა დაიმალოს."
+
+msgid "plugins.themes.academicJournal.option.ctaUrl.label"
+msgstr "სანავიგაციო ღილაკი: ბმული (https://…), თითოეული ენისთვის"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.label"
+msgstr "სრული ტექსტი ენების მიხედვით"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.description"
+msgstr "როდესაც სტატიას რამდენიმე ენაზე აქვს PDF-ფაილები, მკითხველები ხედავენ მხოლოდ ინტერფეისის ენაზე არსებულს (ან, თუ ასეთი არ არის, სტატიის ენაზე არსებულს)."
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
+msgstr "სრული ტექსტის ჩვენება მხოლოდ მკითხველის ენაზე"

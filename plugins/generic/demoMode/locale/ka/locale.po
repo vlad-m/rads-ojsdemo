@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ka\n"
+
+msgid "plugins.generic.demoMode.displayName"
+msgstr "სადემონსტრაციო რეჟიმი"
+
+msgid "plugins.generic.demoMode.description"
+msgstr "სადემონსტრაციო რეჟიმი მხოლოდ წაკითხვისთვის: სადემონსტრაციო ანგარიშებს შეუძლიათ ნებისმიერი გვერდისა და ფორმის გახსნა, თუმცა ცვლილებები არასოდეს ინახება. იმართება config.inc.php ფაილიდან ([demo] სექცია)."
+
+msgid "plugins.generic.demoMode.title"
+msgstr "სადემონსტრაციო რეჟიმი"
+
+msgid "plugins.generic.demoMode.refused"
+msgstr "ეს სადემონსტრაციო ინსტალაციაა: ცვლილებები არ ინახება. შეგიძლიათ დაათვალიეროთ ნებისმიერი გვერდი და ფორმა, თუმცა შენახვა, ფაილების ატვირთვა და ელფოსტის გაგზავნა გამორთულია."
+
+msgid "plugins.generic.demoMode.back"
+msgstr "უკან"
+
+msgid "plugins.generic.demoMode.banner"
+msgstr "სადემონსტრაციო რეჟიმი — თავისუფლად დაათვალიერეთ, ცვლილებები არ ინახება."
+
+msgid "plugins.generic.demoMode.banner.reset"
+msgstr "სადემონსტრაციო მონაცემები აღდგება ყოველ {$hours} საათში."
+
+msgid "plugins.generic.demoMode.banner.superuser"
+msgstr "სადემონსტრაციო რეჟიმი ჩართულია, მაგრამ თქვენ შესული ხართ სუპერმომხმარებლის სახით: თქვენი ცვლილებები ნამდვილად ინახება!"
+
+msgid "plugins.generic.demoMode.login.title"
+msgstr "სადემონსტრაციო ანგარიშები"
+
+msgid "plugins.generic.demoMode.login.hint"
+msgstr "შესასვლელად აირჩიეთ როლი. პაროლი ყველა ანგარიშისთვის:"
+
+msgid "plugins.generic.demoMode.account.admin"
+msgstr "ადმინისტრატორი"
+
+msgid "plugins.generic.demoMode.account.editor"
+msgstr "რედაქტორი"
+
+msgid "plugins.generic.demoMode.account.reviewer"
+msgstr "რეცენზენტი"
+
+msgid "plugins.generic.demoMode.account.author"
+msgstr "ავტორი"

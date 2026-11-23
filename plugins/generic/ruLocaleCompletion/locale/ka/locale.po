@@ -1,0 +1,217 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ka\n"
+
+msgid "about.editorialMasthead.linkToEditorialHistory"
+msgstr "<a href=\"{$url}\">სარედაქციო ისტორიის</a> ნახვა"
+
+msgid "common.editorialHistory"
+msgstr "სარედაქციო ისტორია"
+
+msgid "common.editorialHistory.page"
+msgstr "სარედაქციო ისტორიის გვერდი"
+
+msgid "common.editorialHistory.page.description"
+msgstr "ამ განყოფილებაში ჩამოთვლილია ყოფილი მონაწილეები."
+
+msgid "common.editorialHistory.page.orcidLink"
+msgstr "{$name}-ის ORCID პროფილის ნახვა"
+
+msgid "common.editorialMasthead"
+msgstr "სარედაქციო შემადგენლობა"
+
+msgid "common.editorialMasthead.peerReviewers"
+msgstr "წინა წლის რეცენზენტები"
+
+msgid "common.editorialMasthead.peerReviewers.description"
+msgstr "რედაქცია მადლობას უხდის ქვემოთ ჩამოთვლილ რეცენზენტებს {$year} წელს გაწეული შრომისთვის."
+
+msgid "common.fromUntil"
+msgstr "{$from} &ndash; {$until}"
+
+msgid "common.highlights"
+msgstr "მთავარი სიახლეები"
+
+msgid "manager.dois.settings.relocated"
+msgstr "DOI-ების მართვა სხვა ადგილას გადავიდა. გთხოვთ, იხილოთ გვერდები <a href=\"{$doiManagementUrl}\">DOI-ების მართვა</a> და <a href=\"{$doiSettingsUrl}\">DOI-ის პარამეტრები</a>."
+
+msgid "orcid.invalidClient"
+msgstr "კლიენტის არასწორი სააღრიცხვო მონაცემები"
+
+msgid "orcid.verify.success.redirect"
+msgstr "ახლა ავტომატურად დაბრუნდებით {$contextName}-ზე."
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "შემქმნელი"
+
+msgid "plugins.block.information.link"
+msgstr "ინფორმაცია"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "გამოწერა"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "წვდომა მისამართიდან: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "შედით სისტემაში, რათა მიიღოთ წვდომა მხოლოდ გამომწერებისთვის განკუთვნილ რესურსებზე."
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "წვდომას უზრუნველყოფს: {$institutionName}"
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "ზოგიერთ რესურსზე წვდომისთვის საჭიროა გამოწერა."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "დაწვრილებით"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseAuthor"
+msgstr "ავტორები"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseChapterAuthor"
+msgstr "თავების ავტორები"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseEditor"
+msgstr "რედაქტორები"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseTranslator"
+msgstr "მთარგმნელები"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationFormatsPrimaryDescription.omp"
+msgstr "აირჩიეთ ციტირების ფორმატი, რომელიც ნაგულისხმევად გამოჩნდება წიგნის მთავარ გვერდზე."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseAuthor"
+msgstr "აირჩიეთ როლები, რომლებიც ავტორებად უნდა განისაზღვროს."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseChapterAuthor"
+msgstr "აირჩიეთ როლები, რომლებიც თავების ავტორებად უნდა განისაზღვროს."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseEditor"
+msgstr "აირჩიეთ როლები, რომლებიც რედაქტორებად უნდა განისაზღვროს."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseTranslator"
+msgstr "აირჩიეთ როლები, რომლებიც მთარგმნელებად უნდა განისაზღვროს."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationUserGroups"
+msgstr "მონაწილეები"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationUserGroupsDescription"
+msgstr "ციტირების ზოგიერთ სტილში მონაწილეები სხვადასხვაგვარად უნდა მიეთითოს მათი როლის მიხედვით. გთხოვთ, განსაზღვროთ შესაბამისი როლები."
+
+msgid "plugins.generic.credit.settings.description"
+msgstr "CRediT ლექსიკონს შეუძლია OJS-თან სხვადასხვა გზით ურთიერთქმედება. გამოიყენეთ ეს ფორმა, რათა აირჩიოთ, რომელი ინტეგრაციები უნდა იყოს გამოყენებული."
+
+msgid "plugins.generic.credit.showCreditRoles"
+msgstr "CRediT როლების ჩვენება ავტორთა სახელებთან სტატიების გვერდებზე."
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "საზოგადოების სახელწოდება ან აბრევიატურა"
+
+msgid "plugins.generic.pflPlugin.fundingPluginMissing"
+msgstr "დაფინანსების პლაგინი არ არის ხელმისაწვდომი"
+
+msgid "plugins.generic.pflPlugin.fundingPluginMissing.description"
+msgstr "დაფინანსების (Funding) პლაგინი არ არის დაინსტალირებული და ჩართული. იმისათვის, რომ პუბლიკაციის ფაქტების ეტიკეტმა დაფინანსების მონაცემები აჩვენოს, ეს პლაგინი უნდა დაინსტალირდეს და ჩაირთოს, ხოლო თითოეული შენატანისთვის შესაბამისი მონაცემები უნდა შეივსოს. მოძებნეთ ეს პლაგინი პლაგინების გალერეაში."
+
+msgid "plugins.generic.pflPlugin.settings.academicSocietyUrl"
+msgstr "URL-მისამართი"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "საწყისი თარიღი"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "თუ თქვენი ჟურნალი გარკვეულ თარიღამდე არ იყენებდა OJS-ის სარედაქციო სამუშაო პროცესს, მიუთითეთ ეს თარიღი აქ, რათა მანამდე შემოსული შენატანები გამოირიცხოს სტატისტიკის შეგროვებიდან. პუბლიკაციის ფაქტების ეტიკეტი არ გამოჩნდება ამ თარიღამდე შემოსულ შენატანებზე."
+
+msgid "plugins.generic.pflPlugin.settings.excludePrior"
+msgstr "თარიღის მიხედვით გამორიცხვა"
+
+msgid "plugins.generic.pflPlugin.settings.indexes"
+msgstr "ჟურნალის ინდექსირება"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic"
+msgstr "ინდექსების ავტომატური ჩამონათვალი PFL-ში"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "ღია წვდომის ჟურნალების დირექტორია (DOAJ)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.description"
+msgstr "პუბლიკაციის ფაქტების ეტიკეტში (PFL) სათაურის „ინდექსირებულია“ ქვეშ მკითხველებს ეჩვენებათ არაუმეტეს ოთხი ინდექსი, რომლებშიც ჟურნალია წარმოდგენილი. ქვემოთ მოცემული ინდექსებიდან ოთხი ფართო თემატიკას მოიცავს, MEDLINE ჯანმრთელობის მეცნიერებებს ფარავს, ხოლო Latindex — ლათინურ ამერიკას (იხილეთ „ინფორმაცია“ ქვემოთ). ეს ინდექსები ჟურნალის ჩანაწერის საჯაროდ ჩვენების საშუალებას იძლევა (მაშინაც კი, როდესაც თავად ინდექსი დახურულია). ორი ინდექსის შემოწმება ავტომატურად შეიძლება, დანარჩენი ოთხისთვის კი საჭიროა, რომ თავად მოძებნოთ ჟურნალი ინდექსში და, თუ იპოვით, დაამატოთ იგი PFL-ში."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual"
+msgstr "ინდექსების ხელით ჩამონათვალი PFL-ში"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus"
+msgstr "<strong>Scopus</strong> (<a target=\"_new\" href=\"https://en.wikipedia.org/wiki/Scopus\">ინფორმაცია</a>)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step1"
+msgstr "გადადით Scopus-ის <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a> გვერდზე და ჩამოსაშლელ მენიუში აირჩიეთ „Title“."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step2"
+msgstr "შეიყვანეთ ჟურნალის სათაური; თუ ჟურნალი ინდექსირებულია, ის გამოჩნდება როგორც „Result“."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step3"
+msgstr "დააწკაპუნეთ სათაურზე და გახსნილი გვერდის URL-მისამართი ჩასვით აქ:"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step4"
+msgstr "თუ ჟურნალი არ არის ინდექსირებული, აქ შეგიძლიათ გაეცნოთ ჩართვის <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">პროცედურას</a>."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos"
+msgstr "<strong>Web of Science</strong> (<a target=\"_new\" href=\"https://en.wikipedia.org/wiki/Web_of_Science\">ინფორმაცია</a>)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step1"
+msgstr "გადადით <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a>-ზე და საძიებო ველში შეიყვანეთ ჟურნალის სახელწოდება."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step2"
+msgstr "თუ ჟურნალი ინდექსირებულია Web of Science-ში, ის გამოჩნდება როგორც „Result“."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step3"
+msgstr "დააკოპირეთ URL-მისამართი ღილაკით „Share This Journal“ და ჩასვით აქ:"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step4"
+msgstr "თუ ჟურნალი არ არის ინდექსირებული, აქ შეგიძლიათ გაეცნოთ ჩართვის <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">პროცედურას</a>."
+
+msgid "plugins.generic.pflPlugin.settings.journal"
+msgstr "ინფორმაცია ჟურნალის შესახებ"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "უახლესი პუბლიკაციები"
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr "ვებარხების ბმულების ჩვენება მხოლოდ მთავარ გვერდზე და გამოცემების გვერდებზე."
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr "ჩაირთოს თუ არა იდენტიფიკატორები (ISBN, საკვანძო სიტყვები, კატეგორიები და ა.შ.) არხის მოკლე აღწერაში?"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.description"
+msgstr "ეს პლაგინი OAI-PMH ინტერფეისის მეშვეობით გარე სერვისებს მეტამონაცემებს JATS XML ფორმატში აწვდის. JATS Template პლაგინთან ერთად გამოყენებისას მას შეუძლია იმუშაოს მაშინაც კი, თუ JATS XML დოკუმენტები OJS-ში ატვირთული არ არის."
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "ატვირთული JATS XML დოკუმენტების იგნორირება"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.settings"
+msgstr "პარამეტრები"
+
+msgid "plugins.themes.default.displayStats.downloads"
+msgstr "ჩამოტვირთვები"
+
+msgid "plugins.themes.default.displayStats.noStats"
+msgstr "ჩამოტვირთვების მონაცემები ჯერ არ არის ხელმისაწვდომი."
+
+msgid "submission.dataAvailability"
+msgstr "მონაცემთა ხელმისაწვდომობის განცხადება"
+
+msgid "user.login.activate.description"
+msgstr "დაადასტურეთ და გაააქტიურეთ თქვენი ანგარიში"
+
+msgid "user.usernameOrEmail"
+msgstr "მომხმარებლის სახელი ან ელფოსტა"

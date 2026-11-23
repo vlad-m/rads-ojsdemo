@@ -1,0 +1,145 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hy\n"
+
+msgid "plugins.themes.academicJournal.name"
+msgstr "Ակադեմիական ամսագրի թեմա"
+
+msgid "plugins.themes.academicJournal.description"
+msgstr "Դասական, տպագրական թեմա գիտական ամսագրերի համար՝ սերիֆային վերնագրեր, ամսագրի գլխավոր էջ՝ առաքելության ձևակերպմամբ, վիճակագրությամբ և ընթացիկ թողարկմամբ, ինչպես նաև բովանդակալից ստորագիր։"
+
+msgid "plugins.themes.academicJournal.option.primaryColour.label"
+msgstr "Հիմնական գույն"
+
+msgid "plugins.themes.academicJournal.option.primaryColour.description"
+msgstr "Օգտագործվում է վերնագրի, ստորագրի և խորագրերի համար։ Ընտրեք մուգ գույն։"
+
+msgid "plugins.themes.academicJournal.option.accentColour.label"
+msgstr "Շեշտադրման գույն"
+
+msgid "plugins.themes.academicJournal.option.accentColour.description"
+msgstr "Օգտագործվում է հղումների, կոճակների և ընդգծումների համար։"
+
+msgid "plugins.themes.academicJournal.option.showHero.label"
+msgstr "Գլխավոր էջի ներածություն"
+
+msgid "plugins.themes.academicJournal.option.showHero.option"
+msgstr "Ցուցադրել ներածական բլոկը՝ ամսագրի առաքելությամբ և գործողության կոչերով"
+
+msgid "plugins.themes.academicJournal.option.heroTagline.label"
+msgstr "Գլխավոր էջի կարգախոս"
+
+msgid "plugins.themes.academicJournal.option.heroTagline.description"
+msgstr "Առաքելության կարճ ձևակերպում, որը ցուցադրվում է գլխավոր էջի ներածությունում։ Եթե դաշտը դատարկ է, օգտագործվում է ամսագրի համառոտ նկարագրության սկիզբը։"
+
+msgid "plugins.themes.academicJournal.option.showJournalStats.label"
+msgstr "Ամսագրի վիճակագրություն"
+
+msgid "plugins.themes.academicJournal.option.showJournalStats.option"
+msgstr "Ցուցադրել թողարկումների, հոդվածների և հեղինակների թիվը գլխավոր էջում"
+
+msgid "plugins.themes.academicJournal.issnOnline"
+msgstr "ISSN (առցանց)"
+
+msgid "plugins.themes.academicJournal.issnPrint"
+msgstr "ISSN (տպագիր)"
+
+msgid "plugins.themes.academicJournal.openAccess"
+msgstr "Բաց հասանելիություն"
+
+msgid "plugins.themes.academicJournal.publisher"
+msgstr "Հրատարակիչ"
+
+msgid "plugins.themes.academicJournal.forReaders"
+msgstr "Ընթերցողների համար"
+
+msgid "plugins.themes.academicJournal.forAuthors"
+msgstr "Հեղինակների համար"
+
+msgid "plugins.themes.academicJournal.license"
+msgstr "Լիցենզիա"
+
+msgid "plugins.themes.academicJournal.licenseText"
+msgstr "Բոլոր հոդվածները հրապարակվում են բաց հասանելիությամբ՝ Creative Commons Attribution 4.0 International լիցենզիայի ներքո։"
+
+msgid "plugins.themes.academicJournal.kicker"
+msgstr "Գրախոսվող բաց հասանելիության ամսագիր"
+
+msgid "plugins.themes.academicJournal.submitManuscript"
+msgstr "Ներկայացնել ձեռագիր"
+
+msgid "plugins.themes.academicJournal.readCurrentIssue"
+msgstr "Կարդալ ընթացիկ թողարկումը"
+
+msgid "plugins.themes.academicJournal.aboutJournal"
+msgstr "Ամսագրի մասին"
+
+msgid "plugins.themes.academicJournal.stats.issues"
+msgstr "հրապարակված թողարկում"
+
+msgid "plugins.themes.academicJournal.stats.articles"
+msgstr "գրախոսված հոդված"
+
+msgid "plugins.themes.academicJournal.stats.authors"
+msgstr "հեղինակ"
+
+msgid "plugins.themes.academicJournal.stats.peerReview"
+msgstr "գրախոսում"
+
+msgid "plugins.themes.academicJournal.stats.peerReviewValue"
+msgstr "Կրկնակի կույր"
+
+msgid "plugins.themes.academicJournal.editorialBoard"
+msgstr "Խմբագրական խորհուրդ"
+
+msgid "plugins.themes.academicJournal.option.highlightColour.label"
+msgstr "Ընդգծման գույն"
+
+msgid "plugins.themes.academicJournal.option.highlightColour.description"
+msgstr "Բարակ գծեր, կնիքի օղակ, ներածական բլոկի վերնատող և նավարկման ակտիվ կետի ընդգծում։"
+
+msgid "plugins.themes.academicJournal.option.headingFont.label"
+msgstr "Վերնագրերի տառատեսակ"
+
+msgid "plugins.themes.academicJournal.option.headingFont.serif"
+msgstr "Սերիֆային (Source Serif)՝ դասական ակադեմիական"
+
+msgid "plugins.themes.academicJournal.option.headingFont.sans"
+msgstr "Երկրաչափական առանց սերիֆի (Montserrat)՝ ժամանակակից"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.label"
+msgstr "Լոգոյի տեղադրություն"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.description"
+msgstr "Որտեղ է ցուցադրվում «Կայք էջ > Արտաքին տեսք» բաժնում վերբեռնված լոգոն։"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.beside"
+msgstr "Ամսագրի անվանման կողքին (անվանումը մնում է տեսանելի)"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.replace"
+msgstr "Ամսագրի անվանման փոխարեն"
+
+msgid "plugins.themes.academicJournal.option.heroKicker.label"
+msgstr "Գլխավոր էջի վերնատող"
+
+msgid "plugins.themes.academicJournal.option.heroKicker.description"
+msgstr "Փոքր գլխատառերով տող ամսագրի անվանման վերևում՝ գլխավոր էջի ներածությունում։ Լռելյայն՝ «Գրախոսվող բաց հասանելիության ամսագիր»։"
+
+msgid "plugins.themes.academicJournal.option.ctaLabel.label"
+msgstr "Նավարկման կոճակ՝ անվանում"
+
+msgid "plugins.themes.academicJournal.option.ctaLabel.description"
+msgstr "Ընդգծված կոճակ հիմնական նավարկման մեջ (օրինակ՝ հղում Ձեր ծառայություններին)։ Թողեք դատարկ՝ այն թաքցնելու համար։"
+
+msgid "plugins.themes.academicJournal.option.ctaUrl.label"
+msgstr "Նավարկման կոճակ՝ հղում (https://…), ըստ լեզվի"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.label"
+msgstr "Ամբողջական տեքստ՝ ըստ լեզվի"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.description"
+msgstr "Եթե հոդվածն ունի PDF ֆայլեր մի քանի լեզուներով, ընթերցողները տեսնում են միայն ինտերֆեյսի լեզվով տարբերակը (իսկ եթե այդպիսին չկա՝ հոդվածի լեզվով տարբերակը)։"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
+msgstr "Ցուցադրել ամբողջական տեքստը միայն ընթերցողի լեզվով"
