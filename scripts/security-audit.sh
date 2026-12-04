@@ -77,11 +77,17 @@ if [ "$INTEGRITY" = 1 ]; then
 			is_local_path "$f" && continue
 			[ -f "$OJS_DIR/$f" ] || continue
 			cmp -s "$REF/$f" "$OJS_DIR/$f" && continue
+			# our own fixes of OJS bugs (scripts/lib/core-patches.php)
+			if "$PHP" "$REPO_DIR/scripts/lib/core-patches.php" expected "$f" "$REF/$f" | cmp -s - "$OJS_DIR/$f"; then
+				echo "$f" >> "$WORK/patched"
+				continue
+			fi
 			case "$f" in
 				plugins/*) echo "$f" >> "$WORK/mod.plugins" ;;
 				*) echo "$f" >> "$WORK/mod.core" ;;
 			esac
 		done < "$WORK/ref.list"
+		[ -s "$WORK/patched" ] && while IFS= read -r f; do info "  $f: contains only the rads-ojsdemo bug fix (scripts/lib/core-patches.php)"; done < "$WORK/patched"
 		if [ -s "$WORK/mod.core" ]; then
 			while IFS= read -r f; do finding "modified core file: $f"; done < "$WORK/mod.core"
 		else

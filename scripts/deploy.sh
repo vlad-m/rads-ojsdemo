@@ -64,6 +64,11 @@ for plugin in themes/academicJournal generic/demoMode generic/ruLocaleCompletion
 	ok "$plugin"
 done
 
+step "Core fixes"
+# Fixes for OJS bugs that break the demo (scripts/lib/core-patches.php)
+out="$("$PHP" "$REPO_DIR/scripts/lib/core-patches.php" apply "$OJS_DIR")"
+[ -n "$out" ] && info "$out" || ok "nothing to patch"
+
 step "Translations"
 # Interface languages: journal.json uiLocales (installed by --seed)
 LOCALES="$("$PHP" -r '$j = json_decode(file_get_contents($argv[1]), true); echo implode(" ", $j["journal"]["uiLocales"] ?? ["ru", "en"]);' "$REPO_DIR/seed/content/journal.json")"
