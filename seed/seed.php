@@ -757,42 +757,77 @@ class DemoSeedTool extends CommandLineTool
     }
 
     /**
-     * The static page listing the journal's reviewers (Static Pages plugin):
-     * an introduction and one card per reviewer of journal.json, in every
-     * interface language. An existing page with the same path is updated.
+     * The page listing the journal's reviewers: an introduction and one card
+     * per reviewer of journal.json, in every interface language. If the
+     * journal has a custom page (Website > Navigation, "Custom Page") with
+     * this path, that page is updated; otherwise a Static Pages page is.
      */
     protected function updateReviewersPage(): void
     {
         $page = $this->content['journal']['reviewersPage'] ?? null;
-        if ($page && !Schema::hasTable('static_pages')) {
+        if (!$page) {
+            return;
+        }
+        $contextId = $this->journal->getId();
+        $path = mb_strtolower($page['path']);
+        $reviewers = array_values(array_filter($this->content['users'], fn ($u) => in_array('reviewer', $u['roles'])));
+        $title = $this->withFallbackLocales($page['title']);
+        $intro = $this->withFallbackLocales($page['intro']);
+        $settings = function (string $idColumn, int $id) use ($title, $intro, $reviewers): array {
+            $rows = [];
+            foreach ($this->uiLocales() as $locale) {
+                $rows[] = [$idColumn => $id, 'locale' => $locale, 'setting_name' => 'title', 'setting_value' => $title[$locale] ?? $title['en'], 'setting_type' => 'string'];
+                $rows[] = [$idColumn => $id, 'locale' => $locale, 'setting_name' => 'content', 'setting_value' => $this->reviewersHtml($reviewers, $intro[$locale] ?? $intro['en'], $locale), 'setting_type' => 'string'];
+            }
+            return $rows;
+        };
+
+        // 1. A custom page of the navigation menu (takes precedence over Static Pages)
+        $menuItemId = DB::table('navigation_menu_items')
+            ->where('context_id', $contextId)
+            ->where('type', 'NMI_TYPE_CUSTOM')
+            ->whereRaw('LOWER(path) = ?', [$path])
+            ->value('navigation_menu_item_id');
+        if ($menuItemId) {
+            DB::table('navigation_menu_item_settings')->upsert($settings('navigation_menu_item_id', (int) $menuItemId), ['navigation_menu_item_id', 'locale', 'setting_name'], ['setting_value', 'setting_type']);
+            // a Static Pages copy made by an earlier run would never be shown
+            if (Schema::hasTable('static_pages')) {
+                $ours = DB::table('static_pages as p')
+                    ->join('static_page_settings as s', 's.static_page_id', '=', 'p.static_page_id')
+                    ->where('p.context_id', $contextId)
+                    ->whereRaw('LOWER(p.path) = ?', [$path])
+                    ->where('s.setting_name', 'content')
+                    ->where('s.setting_value', 'like', '%ac_people%')
+                    ->distinct()
+                    ->pluck('p.static_page_id');
+                DB::table('static_page_settings')->whereIn('static_page_id', $ours)->delete();
+                DB::table('static_pages')->whereIn('static_page_id', $ours)->delete();
+            }
+            $this->line("  custom page /{$page['path']}: " . count($reviewers) . ' reviewers, ' . count($this->uiLocales()) . ' languages');
+            return;
+        }
+
+        // 2. A Static Pages page (created when missing)
+        if (!Schema::hasTable('static_pages')) {
             // the plugin's tables are created when it is first installed
             $plugin = PluginRegistry::loadPlugin('generic', 'staticPages');
             if ($plugin && ($migration = $plugin->getInstallMigration())) {
                 $migration->up();
             }
         }
-        if (!$page || !Schema::hasTable('static_pages')) {
+        if (!Schema::hasTable('static_pages')) {
             $this->line('  (Static Pages plugin not installed, skipped)');
             return;
         }
-        $contextId = $this->journal->getId();
         $id = DB::table('static_pages')
             ->where('context_id', $contextId)
-            ->whereRaw('LOWER(path) = ?', [mb_strtolower($page['path'])])
+            ->whereRaw('LOWER(path) = ?', [$path])
             ->value('static_page_id');
         if (!$id) {
             $id = DB::table('static_pages')->insertGetId(['path' => $page['path'], 'context_id' => $contextId], 'static_page_id');
             $this->line("  created page /{$page['path']} (add it to a menu in Website > Navigation)");
         }
-        $reviewers = array_values(array_filter($this->content['users'], fn ($u) => in_array('reviewer', $u['roles'])));
-        $title = $this->withFallbackLocales($page['title']);
-        $intro = $this->withFallbackLocales($page['intro']);
-        $rows = [];
-        foreach ($this->uiLocales() as $locale) {
-            $rows[] = ['static_page_id' => $id, 'locale' => $locale, 'setting_name' => 'title', 'setting_value' => $title[$locale] ?? $title['en'], 'setting_type' => 'string'];
-            $rows[] = ['static_page_id' => $id, 'locale' => $locale, 'setting_name' => 'content', 'setting_value' => $this->reviewersHtml($reviewers, $intro[$locale] ?? $intro['en'], $locale), 'setting_type' => 'string'];
-        }
-        DB::table('static_page_settings')->upsert($rows, ['static_page_id', 'locale', 'setting_name'], ['setting_value', 'setting_type']);
+        DB::table('static_page_settings')->upsert($settings('static_page_id', (int) $id), ['static_page_id', 'locale', 'setting_name'], ['setting_value', 'setting_type']);
         $this->line('  /' . $page['path'] . ': ' . count($reviewers) . ' reviewers, ' . count($this->uiLocales()) . ' languages');
     }
 
