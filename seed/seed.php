@@ -312,6 +312,8 @@ class DemoSeedTool extends CommandLineTool
                 'affiliation' => ['ru' => 'Демонстрационная учётная запись', 'en' => 'Demo account'],
                 'country' => 'RU',
                 'roles' => $account['roles'],
+                // sign-in accounts for visitors, not members of the editorial board
+                'masthead' => false,
             ], $password);
         }
 
@@ -897,8 +899,12 @@ class DemoSeedTool extends CommandLineTool
             }
             $group = $this->userGroup($roleKey);
             if ($group && !Repo::userGroup()->userInGroup($userId, $group->id)) {
-                Repo::userGroup()->assignUserToGroup($userId, $group->id, null, null, (bool) $group->masthead);
+                Repo::userGroup()->assignUserToGroup($userId, $group->id, null, null, (bool) $group->masthead && ($data['masthead'] ?? true));
             }
+        }
+        if (($data['masthead'] ?? true) === false) {
+            // also for roles assigned by an earlier run
+            DB::table('user_user_groups')->where('user_id', $userId)->update(['masthead' => 0]);
         }
 
         return $userId;
