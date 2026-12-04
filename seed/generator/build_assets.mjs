@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Build article PDFs and issue cover PNGs from seed/content/journal.json + generator/bodies.json.
-// Usage: node build_assets.mjs [--only <slug>] [--locale <locale>] [--no-covers] [--no-pdfs] [--web-only]
+// Usage: node build_assets.mjs [--only <slug>] [--locale <locale>] [--no-covers] [--no-pdfs] [--web-only] [--keep-pages]
 // One PDF per article and language (journal.json "pdf": {locale: path}) and one cover per issue and language.
 // Requires the global playwright module and Chromium in $PLAYWRIGHT_BROWSERS_PATH.
 import { createRequire } from 'module';
@@ -26,6 +26,8 @@ const onlyLocale = args.includes('--locale') ? args[args.indexOf('--locale') + 1
 const doCovers = !args.includes('--no-covers') && !only && !args.includes('--web-only');
 const doPdfs = !args.includes('--no-pdfs');
 const webOnly = args.includes('--web-only'); // only the HTML and JATS XML editions
+// keep the page ranges in journal.json (new languages for already published issues)
+const keepPages = args.includes('--keep-pages');
 
 const data = JSON.parse(fs.readFileSync(JSON_PATH, 'utf8'));
 const bodies = JSON.parse(fs.readFileSync(path.join(HERE, 'bodies.json'), 'utf8')); // {slug: {locale: body}}
@@ -58,6 +60,14 @@ function fontFaces() {
   for (const [w, st] of [[400, 'normal'], [400, 'italic'], [600, 'normal'], [700, 'normal']]) face('Source Serif 4', `source-serif-4-%s-${w}-${st}`, w, st);
   for (const w of [400, 500, 600]) face('InterW', `inter-%s-${w}-normal`, w, 'normal');
   for (const w of [500, 600, 700]) face('BrandW', `montserrat-%s-${w}-normal`, w, 'normal');
+  // Armenian and Georgian letters: Noto Serif/Sans under the same family names
+  const SCRIPTS = { armenian: 'U+0530-058F, U+FB13-FB17', georgian: 'U+10A0-10FF, U+1C90-1CBF, U+2D00-2D2F' };
+  for (const [script, rng] of Object.entries(SCRIPTS)) {
+    for (const [family, kind, w, st] of [['Source Serif 4', 'serif', 400, 'normal'], ['Source Serif 4', 'serif', 400, 'italic'], ['Source Serif 4', 'serif', 600, 'normal'], ['Source Serif 4', 'serif', 700, 'normal'],
+      ['InterW', 'sans', 400, 'normal'], ['InterW', 'sans', 500, 'normal'], ['InterW', 'sans', 600, 'normal'], ['BrandW', 'sans', 500, 'normal'], ['BrandW', 'sans', 600, 'normal'], ['BrandW', 'sans', 700, 'normal']]) {
+      out.push(`@font-face{font-family:'${family}';font-style:${st};font-weight:${w};src:url('${f(`noto-${kind}-${script}-${script}-${w}-normal.woff2`)}') format('woff2');unicode-range:${rng};}`);
+    }
+  }
   FONT_CSS = out.join('\n');
   return FONT_CSS;
 }
@@ -603,7 +613,7 @@ if (doPdfs) {
   // pass 1: measure page counts (in the article's own language) and assign
   // sequential page ranges per issue; the other editions reuse the range
   let changed = false;
-  if (!only && !webOnly) {
+  if (!only && !webOnly && !keepPages) {
     for (const issue of data.issues) {
       let p = FIRST_PAGE;
       for (const a of issue.articles) {
