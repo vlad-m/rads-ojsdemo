@@ -173,6 +173,17 @@
         "hy": "Պատվիրել OJS-ի տեղադրում",
         "ka": "OJS-ის ინსტალაციის შეკვეთა"
       }
+    },
+    "reviewersPage": {
+      "path": "Reviewers",
+      "title": {
+        "ru": "Рецензенты",
+        "en": "Reviewers"
+      },
+      "intro": {
+        "ru": "<p>Все рукописи журнала проходят двойное слепое рецензирование: каждую статью оценивают не менее двух независимых экспертов, а имена авторов и рецензентов скрыты друг от друга. Рецензентами выступают специалисты из университетов и научных институтов, работающие в той же области, что и авторы.</p><p>Ниже представлены эксперты, участвовавшие в рецензировании материалов журнала. На демонстрационном сайте все имена и организации вымышлены.</p>",
+        "en": "<p>All manuscripts submitted to the journal undergo double-blind peer review: every article is assessed by at least two independent experts, and the identities of authors and reviewers are concealed from each other. Our reviewers are specialists from universities and research institutes working in the same fields as the authors.</p><p>Below are the experts who have reviewed manuscripts for the journal. On this demo site all names and institutions are fictional.</p>"
+      }
     }
   },
   "sections": [

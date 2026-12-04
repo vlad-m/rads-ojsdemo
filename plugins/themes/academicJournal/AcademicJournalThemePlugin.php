@@ -196,7 +196,10 @@ class AcademicJournalThemePlugin extends ThemePlugin
         $templateMgr = $args[0];
         $template = $args[1];
 
-        if (!str_starts_with((string) $template, 'frontend/')) {
+        // Reader-facing pages: the core frontend templates and plugin pages
+        // that use the frontend header (Static Pages "plugins-…:content.tpl")
+        $template = (string) $template;
+        if (!str_starts_with($template, 'frontend/') && !str_contains($template, ':')) {
             return Hook::CONTINUE;
         }
 

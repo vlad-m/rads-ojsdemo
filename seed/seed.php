@@ -57,6 +57,7 @@ use APP\facades\Repo;
 use APP\journal\Journal;
 use APP\submission\Submission;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use PKP\announcement\Announcement;
 use PKP\cliTool\CommandLineTool;
 use PKP\core\Core;
@@ -133,6 +134,7 @@ class DemoSeedTool extends CommandLineTool
         $this->step('Issues & articles', fn () => $this->importIssues());
         $this->step('Workflow submissions', fn () => $this->importSubmissions());
         $this->step('Announcements', fn () => $this->createAnnouncements());
+        $this->step('Reviewers page', fn () => $this->updateReviewersPage());
         if (!$this->options['no-metrics']) {
             $this->step('Usage statistics', fn () => $this->generateMetrics());
         }
@@ -328,7 +330,7 @@ class DemoSeedTool extends CommandLineTool
     {
         $contextId = $this->journal->getId();
         $enable = [
-            'generic' => ['pdfjsviewerplugin', 'googlescholarplugin', 'dublincoremetaplugin', 'webfeedplugin', 'htmlarticlegalleyplugin', 'usageeventplugin', 'citationstylelanguageplugin', 'recommendbyauthorplugin', 'demomodeplugin'],
+            'generic' => ['pdfjsviewerplugin', 'googlescholarplugin', 'dublincoremetaplugin', 'webfeedplugin', 'htmlarticlegalleyplugin', 'usageeventplugin', 'citationstylelanguageplugin', 'recommendbyauthorplugin', 'demomodeplugin', 'staticpagesplugin'],
             'blocks' => ['makesubmissionblockplugin', 'informationblockplugin'],
         ];
         foreach ($enable as $category => $plugins) {
@@ -752,6 +754,72 @@ class DemoSeedTool extends CommandLineTool
                 ->update(['date_posted' => $data['datePosted'] . ' 09:00:00']);
         }
         $this->line('  ' . count($this->content['announcements']) . ' announcements');
+    }
+
+    /**
+     * The static page listing the journal's reviewers (Static Pages plugin):
+     * an introduction and one card per reviewer of journal.json, in every
+     * interface language. An existing page with the same path is updated.
+     */
+    protected function updateReviewersPage(): void
+    {
+        $page = $this->content['journal']['reviewersPage'] ?? null;
+        if ($page && !Schema::hasTable('static_pages')) {
+            // the plugin's tables are created when it is first installed
+            $plugin = PluginRegistry::loadPlugin('generic', 'staticPages');
+            if ($plugin && ($migration = $plugin->getInstallMigration())) {
+                $migration->up();
+            }
+        }
+        if (!$page || !Schema::hasTable('static_pages')) {
+            $this->line('  (Static Pages plugin not installed, skipped)');
+            return;
+        }
+        $contextId = $this->journal->getId();
+        $id = DB::table('static_pages')
+            ->where('context_id', $contextId)
+            ->whereRaw('LOWER(path) = ?', [mb_strtolower($page['path'])])
+            ->value('static_page_id');
+        if (!$id) {
+            $id = DB::table('static_pages')->insertGetId(['path' => $page['path'], 'context_id' => $contextId], 'static_page_id');
+            $this->line("  created page /{$page['path']} (add it to a menu in Website > Navigation)");
+        }
+        $reviewers = array_values(array_filter($this->content['users'], fn ($u) => in_array('reviewer', $u['roles'])));
+        $title = $this->withFallbackLocales($page['title']);
+        $intro = $this->withFallbackLocales($page['intro']);
+        $rows = [];
+        foreach ($this->uiLocales() as $locale) {
+            $rows[] = ['static_page_id' => $id, 'locale' => $locale, 'setting_name' => 'title', 'setting_value' => $title[$locale] ?? $title['en'], 'setting_type' => 'string'];
+            $rows[] = ['static_page_id' => $id, 'locale' => $locale, 'setting_name' => 'content', 'setting_value' => $this->reviewersHtml($reviewers, $intro[$locale] ?? $intro['en'], $locale), 'setting_type' => 'string'];
+        }
+        DB::table('static_page_settings')->upsert($rows, ['static_page_id', 'locale', 'setting_name'], ['setting_value', 'setting_type']);
+        $this->line('  /' . $page['path'] . ': ' . count($reviewers) . ' reviewers, ' . count($this->uiLocales()) . ' languages');
+    }
+
+    protected function reviewersHtml(array $reviewers, string $intro, string $locale): string
+    {
+        $pick = fn (array $values) => $values[$locale] ?? $values['en'] ?? reset($values);
+        usort($reviewers, function ($a, $b) use ($pick, $locale) {
+            static $collator = null;
+            $collator ??= class_exists('Collator') ? new \Collator($locale) : null;
+            return $collator ? $collator->compare($pick($a['familyName']), $pick($b['familyName'])) : strcmp($pick($a['familyName']), $pick($b['familyName']));
+        });
+        $e = fn (string $text) => htmlspecialchars($text, ENT_QUOTES, 'UTF-8');
+        $html = '<div class="ac_people_intro">' . $intro . '</div><ul class="ac_people">';
+        foreach ($reviewers as $reviewer) {
+            $given = $pick($reviewer['givenName']);
+            $family = $pick($reviewer['familyName']);
+            $initials = mb_strtoupper(mb_substr($given, 0, 1) . mb_substr($family, 0, 1));
+            $country = class_exists('Locale') ? \Locale::getDisplayRegion('und_' . $reviewer['country'], $locale) : $reviewer['country'];
+            $html .= '<li class="ac_person">'
+                . '<span class="ac_person_avatar" aria-hidden="true">' . $e($initials) . '</span>'
+                . '<div class="ac_person_body">'
+                . '<h3 class="ac_person_name">' . $e("{$given} {$family}") . '</h3>'
+                . '<p class="ac_person_affiliation">' . $e($pick($reviewer['affiliation'])) . ($country ? ', ' . $e($country) : '') . '</p>'
+                . '<div class="ac_person_bio">' . $pick($reviewer['biography']) . '</div>'
+                . '</div></li>';
+        }
+        return $html . '</ul>';
     }
 
     /**

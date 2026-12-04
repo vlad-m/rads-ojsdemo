@@ -526,6 +526,49 @@
         "ka": "OJS-ის ინსტალაციის შეკვეთა"
       }
     },
+    "reviewersPage": {
+      "path": "Reviewers",
+      "title": {
+        "ru": "Рецензенты",
+        "en": "Reviewers",
+        "es": "Revisores",
+        "fr": "Évaluateurs",
+        "el": "Κριτές",
+        "it": "Revisori",
+        "pt": "Revisores",
+        "zh_Hans": "审稿专家",
+        "kk": "Рецензенттер",
+        "az": "Rəyçilər",
+        "uz_Latn": "Taqrizchilar",
+        "ky": "Рецензенттер",
+        "sr_Cyrl": "Рецензенти",
+        "mk": "Рецензенти",
+        "sq": "Recensentët",
+        "mn": "Хянан магадлагчид",
+        "hy": "Գրախոսներ",
+        "ka": "რეცენზენტები"
+      },
+      "intro": {
+        "ru": "<p>Все рукописи журнала проходят двойное слепое рецензирование: каждую статью оценивают не менее двух независимых экспертов, а имена авторов и рецензентов скрыты друг от друга. Рецензентами выступают специалисты из университетов и научных институтов, работающие в той же области, что и авторы.</p><p>Ниже представлены эксперты, участвовавшие в рецензировании материалов журнала. На демонстрационном сайте все имена и организации вымышлены.</p>",
+        "en": "<p>All manuscripts submitted to the journal undergo double-blind peer review: every article is assessed by at least two independent experts, and the identities of authors and reviewers are concealed from each other. Our reviewers are specialists from universities and research institutes working in the same fields as the authors.</p><p>Below are the experts who have reviewed manuscripts for the journal. On this demo site all names and institutions are fictional.</p>",
+        "es": "<p>Todos los manuscritos enviados a la revista se someten a una revisión por pares de doble ciego: cada artículo es evaluado por al menos dos expertos independientes, y las identidades de autores y revisores se mantienen ocultas entre sí. Nuestros revisores son especialistas de universidades e institutos de investigación que trabajan en los mismos campos que los autores.</p><p>A continuación figuran los expertos que han evaluado manuscritos para la revista. En este sitio de demostración, todos los nombres e instituciones son ficticios.</p>",
+        "fr": "<p>Tous les manuscrits soumis à la revue font l'objet d'une évaluation par les pairs en double aveugle : chaque article est examiné par au moins deux experts indépendants, et l'identité des auteurs et des évaluateurs n'est pas communiquée de part et d'autre. Nos évaluateurs sont des spécialistes issus d'universités et d'instituts de recherche, qui travaillent dans les mêmes domaines que les auteurs.</p><p>Vous trouverez ci-dessous les experts ayant évalué des manuscrits pour la revue. Sur ce site de démonstration, tous les noms et établissements sont fictifs.</p>",
+        "el": "<p>Όλα τα χειρόγραφα που υποβάλλονται στο περιοδικό υπόκεινται σε διπλά τυφλή αξιολόγηση από ομοτίμους: κάθε άρθρο κρίνεται από τουλάχιστον δύο ανεξάρτητους εμπειρογνώμονες, ενώ η ταυτότητα των συγγραφέων και των κριτών παραμένει αμοιβαία άγνωστη. Οι κριτές μας είναι ειδικοί από πανεπιστήμια και ερευνητικά ινστιτούτα που δραστηριοποιούνται στα ίδια επιστημονικά πεδία με τους συγγραφείς.</p><p>Παρακάτω παρουσιάζονται οι εμπειρογνώμονες που έχουν αξιολογήσει χειρόγραφα για το περιοδικό. Σε αυτόν τον ιστότοπο επίδειξης όλα τα ονόματα και τα ιδρύματα είναι φανταστικά.</p>",
+        "it": "<p>Tutti i manoscritti inviati alla rivista sono sottoposti a revisione paritaria in doppio cieco: ogni articolo è valutato da almeno due esperti indipendenti e l'identità di autori e revisori resta reciprocamente anonima. I nostri revisori sono specialisti di università e istituti di ricerca che operano negli stessi ambiti disciplinari degli autori.</p><p>Di seguito sono elencati gli esperti che hanno valutato manoscritti per la rivista. In questo sito dimostrativo tutti i nomi e le istituzioni sono fittizi.</p>",
+        "pt": "<p>Todos os manuscritos submetidos à revista são sujeitos a revisão por pares em duplo cego: cada artigo é avaliado por, pelo menos, dois peritos independentes, e as identidades dos autores e dos revisores são mutuamente ocultadas. Os nossos revisores são especialistas de universidades e institutos de investigação que trabalham nas mesmas áreas que os autores.</p><p>Apresentam-se abaixo os peritos que avaliaram manuscritos para a revista. Neste sítio de demonstração, todos os nomes e instituições são fictícios.</p>",
+        "zh_Hans": "<p>本刊所有投稿均实行双盲同行评审：每篇文章至少由两位独立专家评审，作者与审稿人的身份互不公开。审稿人均为来自高校和科研院所、与作者从事相同研究领域的专家学者。</p><p>以下为曾为本刊评审稿件的专家。本演示网站上的所有姓名和机构均为虚构。</p>",
+        "kk": "<p>Журналға жіберілген барлық қолжазба қос соқыр рецензиялаудан өтеді: әр мақаланы кемінде екі тәуелсіз сарапшы бағалайды, ал авторлар мен рецензенттердің есімдері бір-бірінен жасырын сақталады. Рецензенттеріміз — авторлармен бір салада жұмыс істейтін университеттер мен ғылыми-зерттеу институттарының мамандары.</p><p>Төменде журнал материалдарын рецензиялауға қатысқан сарапшылар берілген. Бұл демонстрациялық сайттағы барлық есімдер мен ұйымдар ойдан шығарылған.</p>",
+        "az": "<p>Jurnala təqdim olunan bütün əlyazmalar ikitərəfli anonim rəyləmədən keçir: hər bir məqalə ən azı iki müstəqil ekspert tərəfindən qiymətləndirilir, müəlliflərin və rəyçilərin kimliyi isə bir-birindən gizli saxlanılır. Rəyçilərimiz müəlliflərlə eyni sahələrdə çalışan universitet və elmi-tədqiqat institutlarının mütəxəssisləridir.</p><p>Aşağıda jurnal üçün əlyazmaları rəyləmiş ekspertlər təqdim olunur. Bu demonstrasiya saytında bütün adlar və təşkilatlar uydurmadır.</p>",
+        "uz_Latn": "<p>Jurnalga yuborilgan barcha qoʻlyozmalar ikki tomonlama yopiq taqrizdan oʻtadi: har bir maqola kamida ikki nafar mustaqil ekspert tomonidan baholanadi, mualliflar va taqrizchilarning shaxsi esa bir-biridan sir saqlanadi. Taqrizchilarimiz mualliflar bilan bir sohada faoliyat yuritayotgan universitetlar va ilmiy-tadqiqot institutlari mutaxassislaridir.</p><p>Quyida jurnal uchun qoʻlyozmalarni taqriz qilgan ekspertlar keltirilgan. Ushbu namoyish saytidagi barcha ismlar va tashkilotlar toʻqima hisoblanadi.</p>",
+        "ky": "<p>Журналга жиберилген бардык кол жазмалар эки тараптуу жабык рецензиялоодон өтөт: ар бир макаланы кеминде эки көз карандысыз эксперт баалайт, ал эми авторлор менен рецензенттердин ысымдары бири-биринен жашырылат. Рецензенттерибиз — авторлор менен бир тармакта иштеген университеттердин жана илимий-изилдөө институттарынын адистери.</p><p>Төмөндө журналдын материалдарын рецензиялоого катышкан эксперттер берилген. Бул демонстрациялык сайттагы бардык ысымдар жана уюмдар ойдон чыгарылган.</p>",
+        "sr_Cyrl": "<p>Сви рукописи поднети часопису пролазе двоструко слепу рецензију: сваки чланак оцењују најмање два независна експерта, а идентитет аутора и рецензената остаје узајамно непознат. Наши рецензенти су стручњаци са универзитета и научноистраживачких института који се баве истим областима као и аутори.</p><p>У наставку су наведени експерти који су рецензирали рукописе за часопис. На овом демонстрационом сајту сва имена и називи институција су измишљени.</p>",
+        "mk": "<p>Сите ракописи поднесени до списанието минуваат низ двојно слепа рецензија: секој труд го оценуваат најмалку двајца независни експерти, а идентитетот на авторите и на рецензентите е взаемно скриен. Нашите рецензенти се стручњаци од универзитети и научноистражувачки институти кои работат во истите области како и авторите.</p><p>Подолу се наведени експертите што учествувале во рецензирањето на ракописи за списанието. На оваа демонстрациска страница сите имиња и институции се измислени.</p>",
+        "sq": "<p>Të gjitha dorëshkrimet e dorëzuara në revistë i nënshtrohen recensimit të dyfishtë anonim: çdo artikull vlerësohet nga të paktën dy ekspertë të pavarur, ndërsa identiteti i autorëve dhe i recensentëve mbetet i panjohur për njëri-tjetrin. Recensentët tanë janë specialistë nga universitete dhe institute kërkimore që punojnë në të njëjtat fusha me autorët.</p><p>Më poshtë paraqiten ekspertët që kanë recensuar dorëshkrime për revistën. Në këtë faqe demonstruese të gjithë emrat dhe institucionet janë fiktive.</p>",
+        "mn": "<p>Сэтгүүлд ирүүлсэн бүх гар бичмэл давхар нууц хянан магадлалд хамрагддаг: өгүүлэл бүрийг дор хаяж хоёр хараат бус шинжээч үнэлдэг бөгөөд зохиогч болон хянан магадлагчийн хэн болох нь бие биедээ нууц байдаг. Манай хянан магадлагчид нь зохиогчидтой ижил салбарт ажилладаг их сургууль, эрдэм шинжилгээний хүрээлэнгийн мэргэжилтнүүд юм.</p><p>Доор сэтгүүлийн гар бичмэлийг хянан магадалсан шинжээчдийг танилцуулав. Энэхүү демо сайт дээрх бүх нэр болон байгууллага зохиомол болно.</p>",
+        "hy": "<p>Ամսագրին ներկայացված բոլոր ձեռագրերն անցնում են կրկնակի կույր գրախոսում. յուրաքանչյուր հոդված գնահատում են առնվազն երկու անկախ փորձագետ, իսկ հեղինակների և գրախոսների ինքնությունը գաղտնի է պահվում միմյանցից։ Մեր գրախոսները համալսարանների և գիտահետազոտական ինստիտուտների մասնագետներ են, որոնք աշխատում են նույն ոլորտներում, ինչ հեղինակները։</p><p>Ստորև ներկայացված են այն փորձագետները, որոնք գրախոսել են ամսագրի ձեռագրերը։ Այս ցուցադրական կայքում բոլոր անուններն ու կազմակերպությունները հորինված են։</p>",
+        "ka": "<p>ჟურნალში გამოსაქვეყნებლად წარდგენილი ყველა ხელნაწერი გადის ორმაგ ბრმა რეცენზირებას: თითოეულ სტატიას აფასებს არანაკლებ ორი დამოუკიდებელი ექსპერტი, ხოლო ავტორებისა და რეცენზენტების ვინაობა ერთმანეთისთვის დაფარულია. ჩვენი რეცენზენტები არიან უნივერსიტეტებისა და სამეცნიერო-კვლევითი ინსტიტუტების სპეციალისტები, რომლებიც მუშაობენ იმავე სფეროებში, რაშიც ავტორები.</p><p>ქვემოთ წარმოდგენილია ექსპერტები, რომლებმაც ჟურნალისთვის ხელნაწერები შეაფასეს. ამ სადემონსტრაციო ვებგვერდზე ყველა სახელი და დაწესებულება გამოგონილია.</p>"
+      }
+    },
     "contentLocales": [
       "ru",
       "en",
