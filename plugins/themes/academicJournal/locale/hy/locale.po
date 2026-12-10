@@ -143,3 +143,9 @@ msgstr "Եթե հոդվածն ունի PDF ֆայլեր մի քանի լեզու
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Ցուցադրել ամբողջական տեքստը միայն ընթերցողի լեզվով"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Հղման նախադիտման նկարագրություն"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Ցուցադրվում է հղման տակ, երբ կայքը տարածվում է հաղորդակցման հավելվածներում, էլփոստում և սոցիալական ցանցերում, և օգտագործվում է որպես էջի նկարագրություն։ Եթե դատարկ է, օգտագործվում է ամսագրի համառոտ նկարագրությունը։"

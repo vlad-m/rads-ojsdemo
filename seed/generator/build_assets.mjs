@@ -275,8 +275,9 @@ ol.refs li::marker { color: ${C.burgundy}; font: 600 7.8pt InterW, sans-serif; }
 `;
 
   const issn = `ISSN ${J.onlineIssn} (${T.online})`;
+  const doiUrl = a.doi ? `https://doi.org/${a.doi}` : '';
   const mastMeta = published
-    ? `${T.vol(issue)}<br><b>${T.pp} ${pages}</b> · ${issn}`
+    ? `${T.vol(issue)}<br><b>${T.pp} ${pages}</b> · ${issn}${doiUrl ? `<br><span style="white-space:nowrap">DOI: ${esc(doiUrl)}</span>` : ''}`
     : `${issn}<br><b>${T.manuscript}</b>`;
   const sec = (n, key, html) => `<h3><span class="n">${n}</span>${T[key]}</h3>${html}`;
 
@@ -292,7 +293,7 @@ ${a.subtitle ? `<h2 class="subtitle">${esc(a.subtitle[loc])}</h2>` : ''}
 <div class="dates">${dates}</div>
 ${absBlock(loc, false)}
 ${absBlock(alt, true)}
-${published ? `<p class="cite"><b>${T.cite}:</b> ${cite}${a.fundingAgency ? `<br><b>${T.funding}:</b> ${esc(a.fundingAgency[loc])}` : ''}</p>` : `<div class="note">${T.manuscriptNote}</div>`}
+${published ? `<p class="cite"><b>${T.cite}:</b> ${cite}${doiUrl ? ` DOI: ${esc(doiUrl)}` : ''}${a.fundingAgency ? `<br><b>${T.funding}:</b> ${esc(a.fundingAgency[loc])}` : ''}</p>` : `<div class="note">${T.manuscriptNote}</div>`}
 <main class="body">
 ${sec(1, 'intro', paras(b.intro))}
 ${sec(2, 'methods', paras(b.methods))}
@@ -405,7 +406,7 @@ ${a.subtitle ? `<p class="subtitle">${esc(a.subtitle[loc])}</p>` : ''}
 <div class="dates"><span><b>${esc(T.received)}:</b> ${fmtDate(a.dateSubmitted, loc)}</span><span><b>${esc(T.accepted)}:</b> ${fmtDate(a.dateAccepted, loc)}</span><span><b>${esc(T.published)}:</b> ${fmtDate(issue.datePublished, loc)}</span></div>
 <section class="abs" lang="${bcp47(loc)}"><h3>${esc(T.abstract)}</h3>${a.abstract[loc]}<p class="kw"><b>${esc(T.keywords)}:</b> ${a.keywords[loc].map(esc).join('; ')}</p></section>
 <section class="abs alt" lang="${bcp47(alt)}"><h3>${esc(L[alt].abstract)}</h3><div class="t">${esc(a.title[alt])}</div>${a.abstract[alt]}<p class="kw"><b>${esc(L[alt].keywords)}:</b> ${a.keywords[alt].map(esc).join('; ')}</p></section>
-<p class="cite"><b>${esc(T.cite)}:</b> ${esc(cite)}${a.fundingAgency ? `<br><b>${esc(T.funding)}:</b> ${esc(a.fundingAgency[loc])}` : ''}</p>
+<p class="cite"><b>${esc(T.cite)}:</b> ${esc(cite)}${a.doi ? ` DOI: <a href="https://doi.org/${esc(a.doi)}">https://doi.org/${esc(a.doi)}</a>` : ''}${a.fundingAgency ? `<br><b>${esc(T.funding)}:</b> ${esc(a.fundingAgency[loc])}` : ''}</p>
 <nav><ol>${toc}</ol></nav>
 ${body}
 <section id="refs"><h2>${esc(T.refs)}</h2><ol class="refs">${a.citations.map((c) => `<li>${esc(c)}</li>`).join('')}</ol></section>
@@ -470,7 +471,7 @@ function articleJATS(a, ctx, loc) {
 <publisher><publisher-name>${x(T.publisher)}</publisher-name></publisher>
 </journal-meta>
 <article-meta>
-<article-categories><subj-group subj-group-type="heading"><subject>${x(T.sections[a.section])}</subject></subj-group></article-categories>
+${a.doi ? `<article-id pub-id-type="doi">${x(a.doi)}</article-id>\n` : ''}<article-categories><subj-group subj-group-type="heading"><subject>${x(T.sections[a.section])}</subject></subj-group></article-categories>
 <title-group>
 <article-title>${x(a.title[loc])}</article-title>${a.subtitle ? `\n<subtitle>${x(a.subtitle[loc])}</subtitle>` : ''}
 <trans-title-group xml:lang="${lang(alt)}"><trans-title>${x(a.title[alt])}</trans-title>${a.subtitle ? `<trans-subtitle>${x(a.subtitle[alt])}</trans-subtitle>` : ''}</trans-title-group>
@@ -602,6 +603,39 @@ function motifNetwork(acc) { // network of nodes over sine waves
   return `<svg viewBox="0 0 600 330" preserveAspectRatio="xMidYMid slice">${p}</svg>`;
 }
 
+// ---------------------------------------------------------------- link preview image (Open Graph, 1200×630)
+function ogHTML(loc) {
+  const og = J.og || {};
+  const pick = (v) => (v ? v[loc] || v.en || '' : '');
+  const dataUri = (rel, mime) => `data:${mime};base64,${fs.readFileSync(path.join(ASSETS, rel)).toString('base64')}`;
+  const current = data.issues.find((i) => i.current) || data.issues[data.issues.length - 1];
+  const cover = current.cover[loc] || current.cover.en;
+  const logo = (J.branding.logo || {})[loc === 'ru' ? 'ru' : 'en'];
+  return `<!doctype html><html lang="${bcp47(loc)}"><head><meta charset="utf-8"><style>${fontFaces()}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+body{position:relative;color:#fff;font-family:InterW,'WenQuanYi Zen Hei',sans-serif;
+  background:radial-gradient(circle at 88% 8%,rgba(247,144,30,.28),transparent 42%),linear-gradient(135deg,${C.burgundy} 0%,${C.navy} 100%)}
+.bar{position:absolute;left:0;right:0;bottom:0;height:10px;background:${C.gold}}
+.logo{position:absolute;left:72px;top:64px;height:62px;filter:brightness(0) invert(1)}
+.text{position:absolute;left:72px;top:170px;width:650px}
+.kicker{display:inline-block;padding:7px 14px;border-radius:4px;background:${C.gold};font:700 18px BrandW,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+h1{margin:26px 0 18px;font:700 54px/1.12 BrandW,'WenQuanYi Zen Hei',sans-serif}
+.journal{font:500 24px/1.35 InterW,sans-serif;color:rgba(255,255,255,.88)}
+.services{margin-top:26px;font:600 25px/1.35 InterW,sans-serif;color:${C.gold}}
+.url{position:absolute;left:72px;bottom:44px;font:500 22px InterW,sans-serif;color:rgba(255,255,255,.8);letter-spacing:.02em}
+.cover{position:absolute;right:96px;top:72px;width:330px;transform:rotate(4deg);box-shadow:0 24px 48px rgba(0,0,0,.4);border-radius:3px}
+</style></head><body>
+${logo ? `<img class="logo" src="${dataUri(logo, 'image/png')}">` : ''}
+<div class="text"><span class="kicker">${esc((J.acronym || {})[loc] || 'DEMO')}</span>
+<h1>${esc(pick(og.headline))}</h1>
+<div class="journal">${esc(J.name[loc] || J.name.en)}</div>
+<div class="services">${esc(pick(og.services))}</div></div>
+<div class="url">ojsdemo.rads-doi.org</div>
+<img class="cover" src="${dataUri(cover, 'image/jpeg')}">
+<div class="bar"></div>
+</body></html>`;
+}
+
 // ---------------------------------------------------------------- main
 const browser = await chromium.launch();
 const page = await browser.newPage();
@@ -670,9 +704,22 @@ if (doCovers) {
   }
 }
 
+if (doCovers && J.og && J.og.image) {
+  await page.setViewportSize({ width: 1200, height: 630 });
+  for (const [loc, rel] of Object.entries(J.og.image)) {
+    wanted.add(path.join(ASSETS, rel));
+    if (onlyLocale && loc !== onlyLocale) continue;
+    fs.mkdirSync(path.dirname(path.join(ASSETS, rel)), { recursive: true });
+    await page.setContent(ogHTML(loc), { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    await page.screenshot({ path: path.join(ASSETS, rel), type: 'jpeg', quality: 86, clip: { x: 0, y: 0, width: 1200, height: 630 } });
+    console.log(`${rel}  ${(fs.statSync(path.join(ASSETS, rel)).size / 1024).toFixed(0)} KB`);
+  }
+}
+
 // remove files of earlier builds that journal.json no longer refers to
 if (doPdfs && doCovers && !only && !onlyLocale && !webOnly) {
-  for (const dir of ['pdf', 'covers', 'html', 'xml']) {
+  for (const dir of ['pdf', 'covers', 'html', 'xml', 'og']) {
     if (!fs.existsSync(path.join(ASSETS, dir))) continue;
     for (const f of fs.readdirSync(path.join(ASSETS, dir))) {
       const full = path.join(ASSETS, dir, f);

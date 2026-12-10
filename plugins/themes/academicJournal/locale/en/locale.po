@@ -143,3 +143,9 @@ msgstr "When an article has PDF files in several languages, readers see only the
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Show the full text in the reader's language only"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Link preview description"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Shown under the link when the site is shared in messengers, e-mail and social networks, and used as the page description. If empty, the journal summary is used."

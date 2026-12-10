@@ -1,0 +1,157 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tg\n"
+
+msgid "plugins.themes.academicJournal.name"
+msgstr "Мавзӯи Academic Journal"
+
+msgid "plugins.themes.academicJournal.description"
+msgstr "Мавзӯи классикӣ ва типографии маҷаллаҳои илмӣ: сарлавҳаҳо бо ҳуруфи серифдор, саҳифаи асосии маҷалла бо рисолат, омор ва шумораи ҷорӣ, инчунин поёни мукаммали саҳифа."
+
+msgid "plugins.themes.academicJournal.option.primaryColour.label"
+msgstr "Ранги асосӣ"
+
+msgid "plugins.themes.academicJournal.option.primaryColour.description"
+msgstr "Барои сарсаҳифа, поёни саҳифа ва сарлавҳаҳо истифода мешавад. Ранги тирара интихоб кунед."
+
+msgid "plugins.themes.academicJournal.option.accentColour.label"
+msgstr "Ранги таъкидӣ"
+
+msgid "plugins.themes.academicJournal.option.accentColour.description"
+msgstr "Барои истинодҳо, тугмаҳо ва ҷудокунӣ истифода мешавад."
+
+msgid "plugins.themes.academicJournal.option.showHero.label"
+msgstr "Муқаддимаи саҳифаи асосӣ"
+
+msgid "plugins.themes.academicJournal.option.showHero.option"
+msgstr "Нишон додани блоки муқаддима бо рисолати маҷалла ва даъват ба амал"
+
+msgid "plugins.themes.academicJournal.option.heroTagline.label"
+msgstr "Шиори саҳифаи асосӣ"
+
+msgid "plugins.themes.academicJournal.option.heroTagline.description"
+msgstr "Изҳороти кӯтоҳи рисолат, ки дар муқаддимаи саҳифаи асосӣ нишон дода мешавад. Агар холӣ бошад, ибтидои тавсифи маҷалла истифода мешавад."
+
+msgid "plugins.themes.academicJournal.option.showJournalStats.label"
+msgstr "Омори маҷалла"
+
+msgid "plugins.themes.academicJournal.option.showJournalStats.option"
+msgstr "Нишон додани шумораи нашрҳо, мақолаҳо ва муаллифон дар саҳифаи асосӣ"
+
+msgid "plugins.themes.academicJournal.issnOnline"
+msgstr "ISSN (онлайн)"
+
+msgid "plugins.themes.academicJournal.issnPrint"
+msgstr "ISSN (чопӣ)"
+
+msgid "plugins.themes.academicJournal.openAccess"
+msgstr "Дастрасии кушод"
+
+msgid "plugins.themes.academicJournal.publisher"
+msgstr "Ношир"
+
+msgid "plugins.themes.academicJournal.forReaders"
+msgstr "Барои хонандагон"
+
+msgid "plugins.themes.academicJournal.forAuthors"
+msgstr "Барои муаллифон"
+
+msgid "plugins.themes.academicJournal.license"
+msgstr "Иҷозатнома"
+
+msgid "plugins.themes.academicJournal.licenseText"
+msgstr "Ҳамаи мақолаҳо дар дастрасии кушод тибқи иҷозатномаи Creative Commons Attribution 4.0 International нашр мешаванд."
+
+msgid "plugins.themes.academicJournal.kicker"
+msgstr "Маҷаллаи тақризшавандаи дастрасии кушод"
+
+msgid "plugins.themes.academicJournal.submitManuscript"
+msgstr "Ирсоли мақола"
+
+msgid "plugins.themes.academicJournal.readCurrentIssue"
+msgstr "Хондани шумораи ҷорӣ"
+
+msgid "plugins.themes.academicJournal.aboutJournal"
+msgstr "Дар бораи маҷалла"
+
+msgid "plugins.themes.academicJournal.stats.issues"
+msgstr "шумораи нашршуда"
+
+msgid "plugins.themes.academicJournal.stats.articles"
+msgstr "мақолаи тақризшуда"
+
+msgid "plugins.themes.academicJournal.stats.authors"
+msgstr "муаллиф"
+
+msgid "plugins.themes.academicJournal.stats.peerReview"
+msgstr "тақриз"
+
+msgid "plugins.themes.academicJournal.stats.peerReviewValue"
+msgstr "Дуҷонибаи пӯшида"
+
+msgid "plugins.themes.academicJournal.editorialBoard"
+msgstr "Ҳайати таҳририя"
+
+msgid "plugins.themes.academicJournal.option.highlightColour.label"
+msgstr "Ранги ҷудокунӣ"
+
+msgid "plugins.themes.academicJournal.option.highlightColour.description"
+msgstr "Хатҳои борик, ҳалқаи мӯҳр, сатри болои муқаддима ва хати зери банди фаъоли навигатсия."
+
+msgid "plugins.themes.academicJournal.option.headingFont.label"
+msgstr "Ҳуруфи сарлавҳаҳо"
+
+msgid "plugins.themes.academicJournal.option.headingFont.serif"
+msgstr "Серифдор (Source Serif) — академии классикӣ"
+
+msgid "plugins.themes.academicJournal.option.headingFont.sans"
+msgstr "Бесерифи геометрӣ (Montserrat) — муосир"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.label"
+msgstr "Ҷойгиршавии логотип"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.description"
+msgstr "Ҷое, ки логотипи дар Вебсайт > Намуди зоҳирӣ боршуда нишон дода мешавад."
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.beside"
+msgstr "Дар паҳлӯи номи маҷалла (ном намоён мемонад)"
+
+msgid "plugins.themes.academicJournal.option.logoPlacement.replace"
+msgstr "Ба ҷои номи маҷалла"
+
+msgid "plugins.themes.academicJournal.option.heroKicker.label"
+msgstr "Сатри болоии саҳифаи асосӣ"
+
+msgid "plugins.themes.academicJournal.option.heroKicker.description"
+msgstr "Сатри хурд бо ҳарфҳои калон болои номи маҷалла дар муқаддимаи саҳифаи асосӣ. Пешфарз: \"Маҷаллаи тақризшавандаи дастрасии кушод\"."
+
+msgid "plugins.themes.academicJournal.option.ctaLabel.label"
+msgstr "Тугмаи навигатсия: матн"
+
+msgid "plugins.themes.academicJournal.option.ctaLabel.description"
+msgstr "Тугмаи ҷудокардашуда дар менюи асосӣ (масалан, истинод ба хизматрасониҳои шумо). Барои пинҳон кардан холӣ гузоред."
+
+msgid "plugins.themes.academicJournal.option.ctaUrl.label"
+msgstr "Тугмаи навигатсия: истинод (https://…), барои ҳар забон"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.label"
+msgstr "Матни пурра аз рӯи забон"
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.description"
+msgstr "Агар мақола файлҳои PDF бо якчанд забон дошта бошад, хонандагон танҳо файлро бо забони интерфейс мебинанд (ё бо забони мақола, агар чунин файл набошад)."
+
+msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
+msgstr "Нишон додани матни пурра танҳо бо забони хонанда"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Тавсиф барои пешнамоиши истинод"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Ҳангоми мубодилаи сомона дар паёмрасонҳо, почтаи электронӣ ва шабакаҳои иҷтимоӣ дар зери истинод нишон дода мешавад ва ҳамчун тавсифи саҳифа истифода мешавад. Агар холӣ бошад, тавсифи мухтасари маҷалла истифода мешавад."
+
+msgid "plugins.themes.default.nextSlide"
+msgstr "Слайди навбатӣ"
+
+msgid "plugins.themes.default.prevSlide"
+msgstr "Слайди қаблӣ"

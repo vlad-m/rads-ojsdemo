@@ -1,0 +1,1330 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tg\n"
+
+msgid "about.aboutContext"
+msgstr "Дар бораи маҷалла"
+
+msgid "about.aboutSoftware"
+msgstr "Дар бораи Open Journal Systems"
+
+msgid "about.aboutThisPublishingSystem"
+msgstr "Маълумоти бештар дар бораи системаи нашр, платформа ва раванди кори OJS/PKP."
+
+msgid "about.authorGuidelines"
+msgstr "Дастур барои муаллифон"
+
+msgid "about.contact"
+msgstr "Тамос"
+
+msgid "about.contact.phone"
+msgstr "Телефон"
+
+msgid "about.contact.principalContact"
+msgstr "Шахси асосии тамос"
+
+msgid "about.contact.supportContact"
+msgstr "Хадамоти дастгирӣ"
+
+msgid "about.copyrightNotice"
+msgstr "Огоҳӣ дар бораи ҳуқуқи муаллиф"
+
+msgid "about.editorialMasthead.linkToEditorialHistory"
+msgstr "Дидани <a href=\"{$url}\">таърихи ҳайати таҳририя</a>"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Ворид шудан"
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Ирсоли мақолаи нав"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Сабти ном"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Барои ирсоли мақола {$login} ё {$register} кунед."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} ё {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.submitToSection"
+msgstr "Ирсоли мақолаи нав ба бахши <a href=\"{$url}\">{$name}</a>."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "дидани мақолаҳои ирсолшудаи шумо"
+
+msgid "about.privacyStatement"
+msgstr "Сиёсати махфият"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Рӯйхати санҷиши омодасозии мақола"
+
+msgid "about.submissions"
+msgstr "Ирсоли мақолаҳо"
+
+msgid "about.subscriptionTypes.cost"
+msgstr "Нарх"
+
+msgid "about.subscriptionTypes.duration"
+msgstr "Мӯҳлат"
+
+msgid "about.subscriptionTypes.format"
+msgstr "Формат"
+
+msgid "about.subscriptionTypes.name"
+msgstr "Ном"
+
+msgid "about.subscriptions"
+msgstr "Обуна"
+
+msgid "about.subscriptions.individual"
+msgstr "Обунаи инфиродӣ"
+
+msgid "about.subscriptions.institutional"
+msgstr "Обунаи муассисавӣ"
+
+msgid "about.subscriptionsContact"
+msgstr "Тамос оид ба обуна"
+
+msgid "announcement.announcements"
+msgstr "Эълонҳо"
+
+msgid "archive.archives"
+msgstr "Бойгонӣ"
+
+msgid "archive.archivesPageNumber"
+msgstr "Бойгонӣ - Саҳифаи {$pageNumber}"
+
+msgid "article.abstract"
+msgstr "Аннотатсия"
+
+msgid "article.article"
+msgstr "Мақола"
+
+msgid "article.authors"
+msgstr "Муаллифон"
+
+msgid "article.pageTitle"
+msgstr "Дидани {$title}"
+
+msgid "article.return"
+msgstr "Бозгашт ба тафсилоти мақола"
+
+msgid "article.subject"
+msgstr "Калидвожаҳо"
+
+msgid "author.submit.notAccepting"
+msgstr "Маҷалла айни замон мақола қабул намекунад."
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} мавод"
+
+msgid "catalog.category.heading"
+msgstr "Ҳамаи маводҳо"
+
+msgid "catalog.category.noItems"
+msgstr "Дар ин категория ҳанӯз чизе нашр нашудааст."
+
+msgid "catalog.category.subcategories"
+msgstr "Зеркатегорияҳо"
+
+msgid "category.category"
+msgstr "Категорияҳо"
+
+msgid "common.cancel"
+msgstr "Бекор кардан"
+
+msgid "common.commaListSeparator"
+msgstr ", "
+
+msgid "common.continue"
+msgstr "Идома додан"
+
+msgid "common.country"
+msgstr "Кишвар"
+
+msgid "common.download"
+msgstr "Боргирӣ"
+
+msgid "common.downloadPdf"
+msgstr "Боргирии PDF"
+
+msgid "common.edit"
+msgstr "Таҳрир"
+
+msgid "common.editorialHistory"
+msgstr "Таърихи ҳайати таҳририя"
+
+msgid "common.editorialHistory.page"
+msgstr "Саҳифаи таърихи ҳайати таҳририя"
+
+msgid "common.editorialHistory.page.description"
+msgstr "Дар ин бахш иштирокчиёни пешина номбар шудаанд."
+
+msgid "common.editorialHistory.page.orcidLink"
+msgstr "Дидани профили ORCID-и {$name}"
+
+msgid "common.editorialMasthead"
+msgstr "Ҳайати таҳририя"
+
+msgid "common.editorialMasthead.peerReviewers"
+msgstr "Муқарризони соли гузашта"
+
+msgid "common.editorialMasthead.peerReviewers.description"
+msgstr "Ҳайати таҳририя ба муқарризони соли {$year}, ки дар поён номбар шудаанд, изҳори сипос менамояд."
+
+msgid "common.file"
+msgstr "Файл"
+
+msgid "common.fromUntil"
+msgstr "{$from} &ndash; {$until}"
+
+msgid "common.highlights"
+msgstr "Муҳимтаринҳо"
+
+msgid "common.homepageNavigationLabel"
+msgstr "Саҳифаи асосӣ"
+
+msgid "common.language"
+msgstr "Забон"
+
+msgid "common.loading"
+msgstr "Боргузорӣ"
+
+msgid "common.mailingAddress"
+msgstr "Суроғаи почта"
+
+msgid "common.navigation.site"
+msgstr "Навигатсияи сомона"
+
+msgid "common.pagination"
+msgstr "{$start}-{$end} аз {$total}"
+
+msgid "common.pagination.label"
+msgstr "Дидани саҳифаҳои иловагӣ"
+
+msgid "common.preview"
+msgstr "Пешнамоиш"
+
+msgid "common.publication"
+msgstr "Мақола"
+
+msgid "common.readMore"
+msgstr "Бештар"
+
+msgid "common.readMoreWithTitle"
+msgstr "Бештар дар бораи {$title}"
+
+msgid "common.required"
+msgstr "Ҳатмӣ"
+
+msgid "common.requiredField"
+msgstr "Майдонҳои ҳатмӣ бо ситорача қайд шудаанд: <abbr class=\"required\" title=\"ҳатмӣ\">*</abbr>"
+
+msgid "common.save"
+msgstr "Захира кардан"
+
+msgid "common.search"
+msgstr "Ҷустуҷӯ"
+
+msgid "common.selectAll"
+msgstr "Интихоби ҳама"
+
+msgid "common.selectNone"
+msgstr "Бекор кардани интихоб"
+
+msgid "common.software"
+msgstr "Open Journal Systems"
+
+msgid "common.suggest"
+msgstr "Пешниҳод кардан"
+
+msgid "common.url"
+msgstr "URL"
+
+msgid "common.view"
+msgstr "Дидан"
+
+msgid "common.viewProfile"
+msgstr "Дидани профил"
+
+msgid "context.contexts"
+msgstr "Маҷаллаҳо"
+
+msgid "current.noCurrentIssue"
+msgstr "Шумораи ҷорӣ мавҷуд нест"
+
+msgid "current.noCurrentIssueDesc"
+msgstr "Ин маҷалла ҳанӯз ягон шумора нашр накардааст."
+
+msgid "doi.readerDisplayName"
+msgstr "DOI"
+
+msgid "editor.issues.preview"
+msgstr "Пешнамоиш"
+
+msgid "form.errorsOccurred"
+msgstr "Ҳангоми коркарди ин шакл хатоҳо ба миён омаданд"
+
+msgid "grid.user.generatePassword"
+msgstr "Эҷоди парол"
+
+msgid "grid.user.generatePasswordDescription"
+msgstr "Эҷоди пароли тасодуфӣ барои ин корбар."
+
+msgid "grid.user.lessDetails"
+msgstr "Маълумоти камтар дар бораи корбар"
+
+msgid "grid.user.moreDetails"
+msgstr "Маълумоти бештар дар бораи корбар"
+
+msgid "grid.user.mustChangePassword"
+msgstr "Иваз кардани парол"
+
+msgid "grid.user.mustChangePasswordDescription"
+msgstr "Корбар бояд ҳангоми вуруди навбатӣ паролро иваз кунад."
+
+msgid "grid.user.notifyUser"
+msgstr "Огоҳ кардани корбар"
+
+msgid "grid.user.notifyUserDescription"
+msgstr "Ба корбар номаи хушомадӣ фиристодан."
+
+msgid "grid.user.userDetails"
+msgstr "Маълумот дар бораи корбар"
+
+msgid "help.goToEditPage"
+msgstr "Таҳрири {$sectionTitle}"
+
+msgid "help.next"
+msgstr "Баъдӣ"
+
+msgid "help.previous"
+msgstr "Қаблӣ"
+
+msgid "issue.fullIssue"
+msgstr "Шумораи пурра"
+
+msgid "issue.issue"
+msgstr "Шумора"
+
+msgid "issue.no"
+msgstr "№"
+
+msgid "issue.return"
+msgstr "Бозгашт ба тафсилоти шумора"
+
+msgid "issue.viewIssueIdentification"
+msgstr "Дидани {$identification}"
+
+msgid "issue.vol"
+msgstr "Ҷ."
+
+msgid "journal.currentIssue"
+msgstr "Шумораи ҷорӣ"
+
+msgid "journal.viewAllIssues"
+msgstr "Дидани ҳамаи шумораҳо"
+
+msgid "manager.announcements"
+msgstr "Эълонҳо"
+
+msgid "manager.dois.settings.relocated"
+msgstr "Идоракунии DOI ба ҷои дигар кӯчонида шуд. Лутфан ба саҳифаҳои <a href=\"{$doiManagementUrl}\">идоракунии DOI</a> ва <a href=\"{$doiSettingsUrl}\">танзимоти DOI</a> нигаред."
+
+msgid "manager.setup.privacyStatement"
+msgstr "Сиёсати махфият"
+
+msgid "manager.website.information"
+msgstr "Маълумот"
+
+msgid "navigation.about"
+msgstr "Дар бораи мо"
+
+msgid "navigation.admin"
+msgstr "Маъмурият"
+
+msgid "navigation.archives"
+msgstr "Бойгонӣ"
+
+msgid "navigation.breadcrumbLabel"
+msgstr "Шумо дар ин ҷо ҳастед:"
+
+msgid "navigation.breadcrumbSeparator"
+msgstr "/"
+
+msgid "navigation.current"
+msgstr "Шумораи ҷорӣ"
+
+msgid "navigation.dashboard"
+msgstr "Панели идора"
+
+msgid "navigation.infoForAuthors"
+msgstr "Барои муаллифон"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Барои китобдорон"
+
+msgid "navigation.infoForReaders"
+msgstr "Барои хонандагон"
+
+msgid "navigation.login"
+msgstr "Ворид шудан"
+
+msgid "navigation.register"
+msgstr "Сабти ном"
+
+msgid "navigation.search"
+msgstr "Ҷустуҷӯ"
+
+msgid "navigation.skip.about"
+msgstr "Гузаштан ба маълумот дар бораи маҷалла"
+
+msgid "navigation.skip.announcements"
+msgstr "Гузаштан ба эълонҳо"
+
+msgid "navigation.skip.description"
+msgstr "Истинодҳо ба мундариҷа"
+
+msgid "navigation.skip.footer"
+msgstr "Гузаштан ба поёни сомона"
+
+msgid "navigation.skip.issue"
+msgstr "Гузаштан ба шумораи ҷорӣ"
+
+msgid "navigation.skip.main"
+msgstr "Гузаштан ба мундариҷаи асосӣ"
+
+msgid "navigation.skip.nav"
+msgstr "Гузаштан ба менюи асосии навигатсия"
+
+msgid "orcid.about.display.title"
+msgstr "ORCID iD дар куҷо намоиш дода мешавад?"
+
+msgid "orcid.about.howAndWhy.title"
+msgstr "Мо ORCID iD-ро чӣ тавр ва барои чӣ ҷамъ меорем?"
+
+msgid "orcid.about.orcidExplanation"
+msgstr "ORCID ташкилоти мустақили ғайритиҷоратӣ мебошад, ки идентификатори доимӣ – ORCID iD – пешниҳод мекунад, ки шуморо аз дигар муҳаққиқон фарқ мекунонад, инчунин механизми пайваст кардани натиҷаҳо ва фаъолияти илмии шуморо ба iD-и шумо фароҳам меорад. ORCID ба бисёр системаҳое, ки ноширон, ташкилотҳои маблағгузор, муассисаҳо ва дигар хадамоти илмӣ истифода мебаранд, ҳамгиро шудааст. Маълумоти бештар: https://orcid.org."
+
+msgid "orcid.about.title"
+msgstr "ORCID чист?"
+
+msgid "orcid.authFailure"
+msgstr "Истиноди иҷозати ORCID аллакай истифода шудааст ё нодуруст аст."
+
+msgid "orcid.failure.contact"
+msgstr "Лутфан бо мудири маҷалла тамос гиред ва номи худ, ORCID iD ва тафсилоти мақолаи ирсолкардаатонро нишон диҳед."
+
+msgid "orcid.invalidClient"
+msgstr "Маълумоти эътимодномаи муштарӣ нодуруст аст"
+
+msgid "orcid.verify.duplicateOrcid"
+msgstr "Барои ин мақола ORCID iD аллакай сабт шудааст."
+
+msgid "orcid.verify.failure"
+msgstr "ORCID iD-и шумо тасдиқ нашуд. Истинод дигар эътибор надорад."
+
+msgid "orcid.verify.sendSubmissionToOrcid.failure"
+msgstr "Мақоларо ба сабти ORCID-и шумо илова кардан муяссар нашуд."
+
+msgid "orcid.verify.sendSubmissionToOrcid.notpublished"
+msgstr "Мақола ҳангоми нашр ба сабти ORCID-и шумо илова карда мешавад."
+
+msgid "orcid.verify.sendSubmissionToOrcid.success"
+msgstr "Мақола ба сабти ORCID-и шумо илова карда шуд."
+
+msgid "orcid.verify.success"
+msgstr "ORCID iD-и шумо тасдиқ шуд ва бомуваффақият ба мақола пайваст карда шуд."
+
+msgid "orcid.verify.success.redirect"
+msgstr "Акнун шумо ба таври худкор ба {$contextName} баргардонида мешавед."
+
+msgid "orcid.verify.title"
+msgstr "Иҷозати ORCID"
+
+msgid "payment.subscription.purchase"
+msgstr "Харидани обуна"
+
+msgid "plugins.block.browse"
+msgstr "Тамошо"
+
+msgid "plugins.block.browse.category"
+msgstr "Категорияҳо"
+
+msgid "plugins.block.developedBy.blockTitle"
+msgstr "Таҳиякунанда"
+
+msgid "plugins.block.information.link"
+msgstr "Маълумот"
+
+msgid "plugins.block.makeSubmission.linkLabel"
+msgstr "Ирсоли мақола"
+
+msgid "plugins.block.subscription.blockTitle"
+msgstr "Обуна"
+
+msgid "plugins.block.subscription.comingFromIP"
+msgstr "Дастрасӣ аз: {$ip}"
+
+msgid "plugins.block.subscription.loginToVerifySubscription"
+msgstr "Барои дастрасӣ ба маводи махсуси обуначиён ворид шавед."
+
+msgid "plugins.block.subscription.providedBy"
+msgstr "Дастрасӣ таъмин шудааст аз ҷониби: {$institutionName}"
+
+msgid "plugins.block.subscription.subscriptionRequired"
+msgstr "Барои дастрасӣ ба баъзе маводҳо обуна лозим аст."
+
+msgid "plugins.block.subscription.subscriptionRequired.learnMore"
+msgstr "Бештар"
+
+msgid "plugins.generic.announcementfeed.atom.altText"
+msgstr "Логотипи Atom"
+
+msgid "plugins.generic.announcementfeed.rss1.altText"
+msgstr "Логотипи RSS1"
+
+msgid "plugins.generic.announcementfeed.rss2.altText"
+msgstr "Логотипи RSS2"
+
+msgid "plugins.generic.announcementfeed.settings"
+msgstr "Танзимот"
+
+msgid "plugins.generic.announcementfeed.settings.all"
+msgstr "Нишон додани истинодҳои лента дар ҳамаи саҳифаҳои маҷалла."
+
+msgid "plugins.generic.announcementfeed.settings.announcement"
+msgstr "Нишон додани истинодҳои лента танҳо дар саҳифаи эълонҳо."
+
+msgid "plugins.generic.announcementfeed.settings.homepage"
+msgstr "Нишон додани истинодҳои лента танҳо дар саҳифаи асосӣ ва саҳифаи эълонҳо."
+
+msgid "plugins.generic.announcementfeed.settings.recentAnnouncements1"
+msgstr "Маҳдуд кардани лента то"
+
+msgid "plugins.generic.announcementfeed.settings.recentAnnouncements2"
+msgstr "эълони охирин."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseAuthor"
+msgstr "Муаллифон"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseChapterAuthor"
+msgstr "Муаллифони боб"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseEditor"
+msgstr "Муҳаррирон"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationChooseTranslator"
+msgstr "Тарҷумонҳо"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationDownloads"
+msgstr "Форматҳои боргиришаванда"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationDownloadsDescription"
+msgstr "Интихоб кунед, ки кадом форматҳои боргиришавандаро ба хонандагон пешниҳод кардан мехоҳед. Форматҳои боргиришаванда одатан барои воридот ба барномаҳои идоракунии библиография, ба монанди EndNote ё Zotero, истифода мешаванд."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationFormats"
+msgstr "Форматҳои иловагии иқтибос"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationFormatsDescription"
+msgstr "Интихоб кунед, ки кадом форматҳои иловагиро ба хонандагон пешниҳод кардан мехоҳед."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationFormatsPrimary"
+msgstr "Формати асосии иқтибос"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationFormatsPrimaryDescription"
+msgstr "Формати иқтибосеро интихоб кунед, ки бояд пешфарз дар саҳифаи мақола намоиш дода шавад."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationFormatsPrimaryDescription.omp"
+msgstr "Формати иқтибосеро интихоб кунед, ки бояд пешфарз дар саҳифаи китоб намоиш дода шавад."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseAuthor"
+msgstr "Нақшҳоеро интихоб кунед, ки бояд ҳамчун муаллиф муайян карда шаванд."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseChapterAuthor"
+msgstr "Нақшҳоеро интихоб кунед, ки бояд ҳамчун муаллифони боб муайян карда шаванд."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseEditor"
+msgstr "Нақшҳоеро интихоб кунед, ки бояд ҳамчун муҳаррир муайян карда шаванд."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationOptionChooseTranslator"
+msgstr "Нақшҳоеро интихоб кунед, ки бояд ҳамчун тарҷумон муайян карда шаванд."
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationUserGroups"
+msgstr "Иштирокчиён"
+
+msgid "plugins.generic.citationStyleLanguage.settings.citationUserGroupsDescription"
+msgstr "Дар баъзе услубҳои иқтибос иштирокчиён вобаста ба нақшашон бояд гуногун муайян карда шаванд. Лутфан нақшҳои мувофиқро муайян кунед."
+
+msgid "plugins.generic.citationStyleLanguage.settings.publisherLocation"
+msgstr "Ҷойгиршавии ношир"
+
+msgid "plugins.generic.citationStyleLanguage.settings.publisherLocation.description"
+msgstr "Баъзе форматҳои иқтибос ҷойгиршавии ҷуғрофии ноширро талаб мекунанд, масалан \"Душанбе, Тоҷикистон\"."
+
+msgid "plugins.generic.credit.settings.description"
+msgstr "Луғати CRediT метавонад бо OJS бо роҳҳои гуногун ҳамкорӣ кунад. Бо ин шакл интихоб кунед, ки кадом ҳамгироиҳо истифода шаванд."
+
+msgid "plugins.generic.credit.showCreditRoles"
+msgstr "Нишон додани нақшҳои CRediT дар назди номи муаллифон дар саҳифаҳои мақола."
+
+msgid "plugins.generic.customBlock.content"
+msgstr "Мундариҷа"
+
+msgid "plugins.generic.customBlock.showName"
+msgstr "Нишон додани ном"
+
+msgid "plugins.generic.customBlock.showName.description"
+msgstr "Номи ин блокро болои мундариҷаи блок нишон диҳед."
+
+msgid "plugins.generic.customBlockManager.blockName"
+msgstr "Номи блок"
+
+msgid "plugins.generic.googleAnalytics.manager.settings.googleAnalyticsSiteId"
+msgstr "Рақами ҳисоб"
+
+msgid "plugins.generic.pfl.academicSociety.fieldLabel"
+msgstr "Ном ё ихтисораи ҷамъияти илмӣ"
+
+msgid "plugins.generic.pflPlugin.fundingPluginMissing"
+msgstr "Плагини маблағгузорӣ мавҷуд нест"
+
+msgid "plugins.generic.pflPlugin.fundingPluginMissing.description"
+msgstr "Плагини маблағгузорӣ (Funding) насб ё фаъол нашудааст. Барои он ки Тамғаи далелҳои нашр (Publication Facts Label) маълумоти маблағгузориро нишон диҳад, ин плагин бояд насб ва фаъол карда шавад ва барои ҳар як мақола маълумоти дахлдор ворид карда шавад. Ин плагинро дар Галереяи плагинҳо ҷустуҷӯ кунед."
+
+msgid "plugins.generic.pflPlugin.settings.academicSocietyUrl"
+msgstr "URL"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart"
+msgstr "Санаи оғоз"
+
+msgid "plugins.generic.pflPlugin.settings.dateStart.description"
+msgstr "Агар маҷаллаи шумо то санаи муайян раванди таҳририи OJS-ро истифода накарда бошад, онро дар ин ҷо нишон диҳед, то мақолаҳои қаблӣ аз ҷамъоварии омор хориҷ карда шаванд. Тамғаи далелҳои нашр барои мақолаҳои пеш аз ин сана нишон дода намешавад."
+
+msgid "plugins.generic.pflPlugin.settings.excludePrior"
+msgstr "Хориҷ кардан аз рӯи сана"
+
+msgid "plugins.generic.pflPlugin.settings.indexes"
+msgstr "Индексатсияи маҷалла"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic"
+msgstr "Рӯйхати худкори индексҳо дар PFL"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.doaj"
+msgstr "Directory of Open Access Journals"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.latindex"
+msgstr "Latindex"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.medline"
+msgstr "MEDLINE"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.automatic.scholar"
+msgstr "Google Scholar"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.description"
+msgstr "Дар Тамғаи далелҳои нашр (PFL) зери сарлавҳаи \"Индексатсия\" ба хонандагон то чор индексе, ки маҷалла дар онҳо ҷой дорад, нишон дода мешавад. Чор индекси зерин фарогирии васеъ доранд, MEDLINE илмҳои тиббиро ва Latindex Амрикои Лотиниро фаро мегирад (ниг. Маълумот дар поён). Ин индексҳо имкон медиҳанд, ки сабти маҷалла ба таври оммавӣ намоиш дода шавад (ҳатто агар индекс дар дигар ҳолатҳо пӯшида бошад). Ду индексро ба таври худкор санҷидан мумкин аст, дар ҳоле ки барои чор индекси дигар шумо бояд маҷалларо дар индекс ҷустуҷӯ кунед ва дар сурати пайдо шудан онро ба PFL илова намоед."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual"
+msgstr "Рӯйхати дастии индексҳо дар PFL"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus"
+msgstr "<strong>Scopus</strong> (<a target=\"_new\" href=\"https://en.wikipedia.org/wiki/Scopus\">Маълумот</a>)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step1"
+msgstr "Ба саҳифаи <a href=\"https://www.scopus.com/sources.uri?zone=TopNavBar&origin=\" target=\"_new\">Sources</a>-и Scopus гузаред ва аз менюи кушодашаванда \"Title\"-ро интихоб кунед."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step2"
+msgstr "Номи маҷалларо ворид кунед; агар индексатсия шуда бошад, он ҳамчун \"Result\" пайдо мешавад."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step3"
+msgstr "Ба ном клик кунед ва URL-и саҳифаи кушодашударо дар ин ҷо гузоред:"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.scopus.step4"
+msgstr "Агар маҷалла индексатсия нашуда бошад, ин аст <a target=\"_new\" href=\"https://www.elsevier.com/solutions/scopus/how-scopus-works/content/content-policy-and-selection\">тартиби</a> дохилшавӣ."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos"
+msgstr "<strong>Web of Science</strong> (<a target=\"_new\" href=\"https://en.wikipedia.org/wiki/Web_of_Science\">Маълумот</a>)"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step1"
+msgstr "Ба <a href=\"https://mjl.clarivate.com/search-results\" target=\"_new\">Web of Science</a> гузаред ва номи маҷалларо дар сатри ҷустуҷӯ ворид кунед."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step2"
+msgstr "Агар маҷалла дар Web of Science индексатсия шуда бошад, он ҳамчун \"Result\" пайдо мешавад."
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step3"
+msgstr "URL-ро тавассути \"Share This Journal\" нусхабардорӣ карда, дар ин ҷо гузоред:"
+
+msgid "plugins.generic.pflPlugin.settings.indexes.manual.wos.step4"
+msgstr "Агар маҷалла индексатсия нашуда бошад, ин аст <a target=\"_new\" href=\"https://clarivate.com/products/scientific-and-academic-research/research-discovery-and-workflow-solutions/webofscience-platform/web-of-science-core-collection/editorial-selection-process/\">тартиби</a> дохилшавӣ."
+
+msgid "plugins.generic.pflPlugin.settings.journal"
+msgstr "Маълумот дар бораи маҷалла"
+
+msgid "plugins.generic.recommendByAuthor.heading"
+msgstr "Мақолаҳои бештар хондашудаи ҳамин муаллиф(он)"
+
+msgid "plugins.generic.recommendBySimilarity.advancedSearch"
+msgstr "ҷустуҷӯи васеъи мақолаҳои монандро оғоз кунед"
+
+msgid "plugins.generic.recommendBySimilarity.advancedSearchIntro"
+msgstr "Шумо инчунин метавонед барои ин мақола {$advancedSearchLink}."
+
+msgid "plugins.generic.recommendBySimilarity.heading"
+msgstr "Мақолаҳои монанд"
+
+msgid "plugins.generic.staticPages.content"
+msgstr "Мундариҷа"
+
+msgid "plugins.generic.staticPages.pageTitle"
+msgstr "Сарлавҳа"
+
+msgid "plugins.generic.staticPages.path"
+msgstr "Роҳ"
+
+msgid "plugins.generic.staticPages.staticPages"
+msgstr "Саҳифаҳои статикӣ"
+
+msgid "plugins.generic.webfeed.atom.altText"
+msgstr "Логотипи Atom"
+
+msgid "plugins.generic.webfeed.blockTitle"
+msgstr "Нашрияҳои охирин"
+
+msgid "plugins.generic.webfeed.rss1.altText"
+msgstr "Логотипи RSS1"
+
+msgid "plugins.generic.webfeed.rss2.altText"
+msgstr "Логотипи RSS2"
+
+msgid "plugins.generic.webfeed.settings"
+msgstr "Танзимот"
+
+msgid "plugins.generic.webfeed.settings.all"
+msgstr "Нишон додани истинодҳои лента дар ҳамаи саҳифаҳои сомона."
+
+msgid "plugins.generic.webfeed.settings.currentIssue"
+msgstr "Нишон додани маводҳои шумораи ҷории нашршуда."
+
+msgid "plugins.generic.webfeed.settings.homepage"
+msgstr "Нишон додани истинодҳои лента танҳо дар саҳифаи асосӣ."
+
+msgid "plugins.generic.webfeed.settings.homepageAndIssues"
+msgstr "Нишон додани истинодҳои лента танҳо дар саҳифаи асосӣ ва саҳифаҳои шумораҳо."
+
+msgid "plugins.generic.webfeed.settings.includeIdentifiers"
+msgstr "Идентификаторҳо (ISBN, калидвожаҳо, категорияҳо ва ғ.) ба хулосаи лента дохил карда шаванд?"
+
+msgid "plugins.generic.webfeed.settings.issue"
+msgstr "Нишон додани истинодҳои лента танҳо дар саҳифаҳои шумораҳо."
+
+msgid "plugins.generic.webfeed.settings.recent"
+msgstr "Нишон додани шумораи муайяни нашрияҳои охирин."
+
+msgid "plugins.generic.webfeed.settings.recentArticles"
+msgstr "Шумораи нашрияҳо барои нишон додан"
+
+msgid "plugins.importexport.common.error.pluginNotConfigured"
+msgstr "Плагин пурра танзим нашудааст."
+
+msgid "plugins.importexport.common.errorsOccured"
+msgstr "Хатоҳо ба миён омаданд:"
+
+msgid "plugins.importexport.common.export.articles"
+msgstr "Мақолаҳо"
+
+msgid "plugins.importexport.common.missingRequirements"
+msgstr "Талаботи плагин иҷро нашудааст"
+
+msgid "plugins.importexport.common.settings"
+msgstr "Танзимот"
+
+msgid "plugins.importexport.common.validation"
+msgstr "Санҷиши XML пеш аз содирот ва бақайдгирӣ."
+
+msgid "plugins.importexport.common.validationErrors"
+msgstr "Хатоҳои санҷиш:"
+
+msgid "plugins.importexport.common.warningsEncountered"
+msgstr "Огоҳиҳо:"
+
+msgid "plugins.importexport.doaj.export.contact"
+msgstr "Барои дохилшавӣ бо DOAJ тамос гиред"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey"
+msgstr "Калиди API-и DOAJ"
+
+msgid "plugins.importexport.doaj.settings.form.apiKey.description"
+msgstr "Калиди API-и худро дар саҳифаи корбарии DOAJ пайдо мекунед."
+
+msgid "plugins.importexport.native.exportIssues"
+msgstr "Содироти шумораҳо"
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Содироти мақолаҳо"
+
+msgid "plugins.importexport.native.import"
+msgstr "Воридот"
+
+msgid "plugins.importexport.native.import.instructions"
+msgstr "Файли XML-ро барои воридот бор кунед"
+
+msgid "plugins.importexport.native.importComplete"
+msgstr "Воридот бомуваффақият анҷом ёфт. Маводҳои зерин ворид карда шуданд:"
+
+msgid "plugins.importexport.pubmed.settings.form.nlmTitle"
+msgstr "Ихтисораи номи NLM"
+
+msgid "plugins.importexport.user.importExportErrors"
+msgstr "Хатоҳои воридот/содирот:"
+
+msgid "plugins.importexport.users.export.exportUsers"
+msgstr "Содироти корбарон"
+
+msgid "plugins.importexport.users.import.importUsers"
+msgstr "Воридоти корбарон"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.description"
+msgstr "Ин плагин метамаълумотро ба хадамоти беруна дар формати JATS XML тавассути интерфейси OAI-PMH пешниҳод мекунад. Ҳангоми истифода якҷоя бо плагини JATS Template он метавонад ҳатто дар сурати ба OJS бор нашудани ҳуҷҷатҳои JATS XML кор кунад."
+
+msgid "plugins.oaiMetadataFormats.oaiJats.forceJatsTemplate"
+msgstr "Сарфи назар кардани ҳуҷҷатҳои боршудаи JATS XML"
+
+msgid "plugins.oaiMetadataFormats.oaiJats.settings"
+msgstr "Танзимот"
+
+msgid "plugins.paymethod.manual"
+msgstr "Пардохти дастии ҳаққи хизмат"
+
+msgid "plugins.paymethod.manual.purchase.fee"
+msgstr "Ҳаққи хизмат"
+
+msgid "plugins.paymethod.manual.purchase.title"
+msgstr "Ном"
+
+msgid "plugins.paymethod.manual.sendNotificationOfPayment"
+msgstr "Фиристодани огоҳинома дар бораи пардохт"
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Илова кардани рақами назоратӣ"
+
+msgid "plugins.pubIds.urn.editor.assignURN"
+msgstr "Таъин кардани URN {$pubId} ба ин {$pubObjectType}"
+
+msgid "plugins.pubIds.urn.editor.assignURN.assigned"
+msgstr "URN {$pubId} таъин карда шуд."
+
+msgid "plugins.pubIds.urn.editor.assignURN.emptySuffix"
+msgstr "URN-ро таъин кардан ғайриимкон аст, зеро суффикси фардӣ мавҷуд нест."
+
+msgid "plugins.pubIds.urn.editor.assignURN.pattern"
+msgstr "URN {$pubId}-ро таъин кардан ғайриимкон аст, зеро он қолаби ҳалнашуда дорад."
+
+msgid "plugins.pubIds.urn.editor.assigned"
+msgstr "URN ба ин {$pubObjectType} таъин шудааст."
+
+msgid "plugins.pubIds.urn.editor.canBeAssigned"
+msgstr "Ин пешнамоиши URN аст. Барои таъин кардани URN қуттичаро қайд кунед ва шаклро захира намоед."
+
+msgid "plugins.pubIds.urn.editor.clearIssueObjectsURN.description"
+msgstr "Барои тоза кардани URN-ҳои ҳамаи объектҳо (мақолаҳо ва версияҳои пурраматн), ки айни замон ба ин шумора банақшагирифта шудаанд, имконоти зеринро истифода баред."
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "URN-ро таъин кардан ғайриимкон аст, зеро суффикси фардӣ мавҷуд нест."
+
+msgid "plugins.pubIds.urn.editor.patternNotResolved"
+msgstr "URN-ро таъин кардан ғайриимкон аст, зеро он қолаби ҳалнашуда дорад."
+
+msgid "plugins.pubIds.urn.editor.urn"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Рақами назоратӣ"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr "Рақами назоратӣ ба таври худкор ҳисоб карда шуда, ҳамчун рақами охирини URN дар охир илова мешавад."
+
+msgid "plugins.pubIds.urn.manager.settings.description"
+msgstr "Лутфан плагини URN-ро танзим кунед, то URN-ҳоро дар OJS идора ва истифода баред:"
+
+msgid "plugins.pubIds.urn.manager.settings.enableIssueURN"
+msgstr "Шумораҳо"
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Мақолаҳо"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Версияҳои пурраматн"
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr "Лутфан объектҳои нашриро интихоб кунед, ки ба онҳо номҳои ягонаи захира (URN) таъин карда мешаванд:"
+
+msgid "plugins.pubIds.urn.manager.settings.namespace"
+msgstr "Фазои ном"
+
+msgid "plugins.pubIds.urn.manager.settings.namespace.description"
+msgstr "Фазои номи идентификатори доимӣ, ки одатан барои бақайдгирӣ лозим аст (масалан, дар Deutsche Nationalbibliothek)."
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjects"
+msgstr "Мундариҷаи маҷалла"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "Префикси URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr "Префикси URN қисми собит ва тағйирнаёбандаи URN мебошад (масалан, \"urn:nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "Аз нав таъин кардани URN-ҳо"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr "Агар шумо танзимоти URN-ро тағйир диҳед, ба URN-ҳои аллакай таъиншуда таъсир намерасад. Пас аз захира кардани танзимоти URN, бо ин тугма ҳамаи URN-ҳои мавҷударо тоза кунед, то танзимоти нав ба объектҳои мавҷуда низ татбиқ шаванд."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "URL-и резолвер"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(масалан, https://nbn-resolving.de/)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "Суффикси URN"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix.description"
+msgstr "Суффикси URN метавонад ҳар шакл дошта бошад, вале бояд дар байни ҳамаи объектҳои нашрие, ки префикси URN-и якхела доранд, ягона бошад:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr "Барои ҳар як маводи нашршуда суффикси фардии URN ворид кунед. Майдони иловагии URN-ро дар саҳифаи метамаълумоти ҳар як мавод пайдо мекунед."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Истифодаи қолабҳои пешфарз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr "%j.v%vi%i барои шумораҳо<br />%j.v%vi%i.%a барои мақолаҳо<br />%j.v%vi%i.%a.g%g барои версияҳои пурраматн."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr "Барои эҷоди суффиксҳои URN қолаби дар поён воридшударо истифода баред. %j барои ҳарфҳои аввали номи маҷалла, %v барои рақами ҷилд, %i барои рақами шумора, %Y барои сол, %a барои ID-и мақола дар OJS, %g барои ID-и версияи пурраматн дар OJS, %f барои ID-и файл дар OJS, %p барои рақами саҳифа ва %x барои \"Идентификатори фардӣ\"."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.example"
+msgstr "Масалан, vol%viss%ipp%p метавонад суффикси URN \"vol3iss2pp230\"-ро эҷод кунад."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.issues"
+msgstr "барои шумораҳо"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "барои версияҳои пурраматн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "барои мақолаҳо"
+
+msgid "plugins.reports.counter"
+msgstr "Ҳисоботҳои COUNTER"
+
+msgid "plugins.reports.counter.release"
+msgstr "Версияи COUNTER"
+
+msgid "plugins.themes.academicJournal.aboutJournal"
+msgstr "Дар бораи маҷалла"
+
+msgid "plugins.themes.academicJournal.editorialBoard"
+msgstr "Ҳайати таҳририя"
+
+msgid "plugins.themes.academicJournal.forAuthors"
+msgstr "Барои муаллифон"
+
+msgid "plugins.themes.academicJournal.forReaders"
+msgstr "Барои хонандагон"
+
+msgid "plugins.themes.academicJournal.issnOnline"
+msgstr "ISSN (онлайн)"
+
+msgid "plugins.themes.academicJournal.issnPrint"
+msgstr "ISSN (чопӣ)"
+
+msgid "plugins.themes.academicJournal.kicker"
+msgstr "Маҷаллаи тақризшавандаи дастрасии кушод"
+
+msgid "plugins.themes.academicJournal.license"
+msgstr "Иҷозатнома"
+
+msgid "plugins.themes.academicJournal.licenseText"
+msgstr "Ҳамаи мақолаҳо дар дастрасии кушод тибқи иҷозатномаи Creative Commons Attribution 4.0 International нашр мешаванд."
+
+msgid "plugins.themes.academicJournal.openAccess"
+msgstr "Дастрасии кушод"
+
+msgid "plugins.themes.academicJournal.publisher"
+msgstr "Ношир"
+
+msgid "plugins.themes.academicJournal.readCurrentIssue"
+msgstr "Хондани шумораи ҷорӣ"
+
+msgid "plugins.themes.academicJournal.stats.articles"
+msgstr "мақолаи тақризшуда"
+
+msgid "plugins.themes.academicJournal.stats.authors"
+msgstr "муаллиф"
+
+msgid "plugins.themes.academicJournal.stats.issues"
+msgstr "шумораи нашршуда"
+
+msgid "plugins.themes.academicJournal.stats.peerReview"
+msgstr "тақриз"
+
+msgid "plugins.themes.academicJournal.stats.peerReviewValue"
+msgstr "Дуҷонибаи пӯшида"
+
+msgid "plugins.themes.academicJournal.submitManuscript"
+msgstr "Ирсоли мақола"
+
+msgid "plugins.themes.default.displayStats.downloads"
+msgstr "Боргириҳо"
+
+msgid "plugins.themes.default.displayStats.noStats"
+msgstr "Маълумот дар бораи боргириҳо ҳанӯз дастрас нест."
+
+msgid "reader.purchasePrice"
+msgstr "({$currency} {$price})"
+
+msgid "reader.subscriptionAccess"
+msgstr "Обуна лозим аст"
+
+msgid "reader.subscriptionOrFeeAccess"
+msgstr "Обуна ё пардохт лозим аст"
+
+msgid "search.advancedFilters"
+msgstr "Филтрҳои иловагӣ"
+
+msgid "search.author"
+msgstr "Аз рӯи муаллиф"
+
+msgid "search.dateFrom"
+msgstr "Нашршуда пас аз"
+
+msgid "search.dateTo"
+msgstr "Нашршуда то"
+
+msgid "search.journal"
+msgstr "Аз рӯи маҷалла"
+
+msgid "search.noResults"
+msgstr "Натиҷа ёфт нашуд"
+
+msgid "search.searchFor"
+msgstr "Ҷустуҷӯи мақолаҳо"
+
+msgid "search.searchResults"
+msgstr "Натиҷаҳои ҷустуҷӯ"
+
+msgid "search.searchResults.foundPlural"
+msgstr "{$count} мавод ёфт шуд."
+
+msgid "search.searchResults.foundSingle"
+msgstr "Як мавод ёфт шуд."
+
+msgid "section.section"
+msgstr "Бахш"
+
+msgid "site.journalCurrent"
+msgstr "Шумораи ҷорӣ"
+
+msgid "site.journalView"
+msgstr "Дидани маҷалла"
+
+msgid "site.noJournals"
+msgstr "Ягон маҷаллаи дастрас вуҷуд надорад."
+
+msgid "submission.additionalFiles"
+msgstr "Файлҳои иловагӣ"
+
+msgid "submission.authorBiographies"
+msgstr "Маълумот дар бораи муаллифон"
+
+msgid "submission.authorBiography"
+msgstr "Маълумот дар бораи муаллиф"
+
+msgid "submission.authorWithAffiliation"
+msgstr "{$name}, {$affiliation}"
+
+msgid "submission.citations"
+msgstr "Адабиёт"
+
+msgid "submission.copyrightStatement"
+msgstr "Ҳуқуқи муаллиф (c) {$copyrightYear} {$copyrightHolder}"
+
+msgid "submission.dataAvailability"
+msgstr "Изҳорот дар бораи дастрасии маълумот"
+
+msgid "submission.downloads"
+msgstr "Боргириҳо"
+
+msgid "submission.howToCite"
+msgstr "Тарзи иқтибос"
+
+msgid "submission.howToCite.citationFormats"
+msgstr "Форматҳои дигари иқтибос"
+
+msgid "submission.howToCite.downloadCitation"
+msgstr "Боргирии иқтибос"
+
+msgid "submission.license"
+msgstr "Иҷозатнома"
+
+msgid "submission.outdatedVersion"
+msgstr "Ин версияи кӯҳнаест, ки {$datePublished} нашр шудааст. <a href=\"{$urlRecentVersion}\">Версияи охирин</a>-ро хонед."
+
+msgid "submission.representationOfTitle"
+msgstr "{$representation} – {$title}"
+
+msgid "submission.submission"
+msgstr "Мақола"
+
+msgid "submission.updatedOn"
+msgstr "{$datePublished} — Навсозӣ: {$dateUpdated}"
+
+msgid "submission.versionIdentity"
+msgstr "{$datePublished} ({$version})"
+
+msgid "submission.versions"
+msgstr "Версияҳо"
+
+msgid "submission.viewingPreview"
+msgstr "Ин пешнамоиш аст ва ҳанӯз нашр нашудааст. <a href=\"{$url}\">Дидани мақола</a>"
+
+msgid "submissions.published"
+msgstr "Нашр шуд"
+
+msgid "subscriptionTypes.nonExpiring"
+msgstr "Бемӯҳлат"
+
+msgid "subscriptions.inactive"
+msgstr "Ғайрифаъол"
+
+msgid "subscriptions.individualDescription"
+msgstr "Обунаи инфиродӣ барои дастрасӣ ба маводи обуна воридшавиро талаб мекунад."
+
+msgid "subscriptions.institutionalDescription"
+msgstr "Обунаи муассисавӣ воридшавиро талаб намекунад. Барои дастрасӣ ба маводи обуна домен ва/ё суроғаи IP-и корбар истифода мешавад."
+
+msgid "subscriptions.institutionalOnlinePaymentDescription"
+msgstr "<strong>Эзоҳ:</strong> Обунаҳои муассисавие, ки онлайн харида шудаанд, пеш аз фаъол шудани обуна тасдиқи домен ва диапазонҳои IP-ро талаб мекунанд."
+
+msgid "subscriptions.status"
+msgstr "Ҳолат"
+
+msgid "subscriptions.status.awaitingManualPayment"
+msgstr "Интизори пардохти дастӣ"
+
+msgid "subscriptions.status.awaitingOnlinePayment"
+msgstr "Интизори пардохти онлайн"
+
+msgid "subscriptions.status.needsApproval"
+msgstr "Тасдиқ лозим аст"
+
+msgid "subscriptions.status.needsInformation"
+msgstr "Маълумот лозим аст"
+
+msgid "user.affiliation"
+msgstr "Ҷои кор"
+
+msgid "user.biography"
+msgstr "Маълумоти мухтасар (масалан, кафедра ва вазифа)"
+
+msgid "user.editMyProfile"
+msgstr "Таҳрири профил"
+
+msgid "user.email"
+msgstr "Почтаи электронӣ"
+
+msgid "user.familyName"
+msgstr "Насаб"
+
+msgid "user.givenName"
+msgstr "Ном"
+
+msgid "user.interests"
+msgstr "Соҳаҳои тақриз"
+
+msgid "user.logOut"
+msgstr "Баромадан"
+
+msgid "user.login"
+msgstr "Ворид шудан"
+
+msgid "user.login.activate"
+msgstr "Фаъол кардани ҳисоб"
+
+msgid "user.login.activate.description"
+msgstr "Ҳисоби худро тасдиқ ва фаъол кунед"
+
+msgid "user.login.forgotPassword"
+msgstr "Паролро фаромӯш кардед?"
+
+msgid "user.login.registerNewAccount"
+msgstr "Сабти ном"
+
+msgid "user.login.registeredEmail"
+msgstr "Почтаи электронии корбари сабтшуда"
+
+msgid "user.login.registrationComplete.continueBrowsing"
+msgstr "Идомаи тамошо"
+
+msgid "user.login.registrationComplete.instructions"
+msgstr "Ташаккур барои сабти ном! Минбаъд чӣ кор кардан мехоҳед?"
+
+msgid "user.login.registrationComplete.manageSubmissions"
+msgstr "Дидани мақолаҳо"
+
+msgid "user.login.registrationComplete.newSubmission"
+msgstr "Ирсоли мақолаи нав"
+
+msgid "user.login.rememberUsernameAndPassword"
+msgstr "Маро дар хотир дор"
+
+msgid "user.login.resetPassword"
+msgstr "Барқарор кардани парол"
+
+msgid "user.name"
+msgstr "Ном"
+
+msgid "user.password"
+msgstr "Парол"
+
+msgid "user.phone"
+msgstr "Телефон"
+
+msgid "user.preferredPublicName"
+msgstr "Номи афзалиятноки оммавӣ"
+
+msgid "user.profile"
+msgstr "Профил"
+
+msgid "user.profile.leavePasswordBlank"
+msgstr "Барои нигоҳ доштани пароли ҷорӣ майдонҳои паролро холӣ гузоред."
+
+msgid "user.register"
+msgstr "Сабти ном"
+
+msgid "user.register.contextsPrompt"
+msgstr "Дар кадом маҷаллаҳои ин сомона сабти ном шудан мехоҳед?"
+
+msgid "user.register.form.passwordLengthRestriction"
+msgstr "Парол бояд на камтар аз {$length} аломат бошад."
+
+msgid "user.register.form.privacyConsentLabel"
+msgstr "Танзимоти махфият"
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr "Бале, ман розӣ ҳастам, ки маълумоти ман мувофиқи <a href=\"{$privacyUrl}\" target=\"_blank\">сиёсати махфият</a>-и ин маҷалла ҷамъоварӣ ва нигоҳ дошта шавад."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr "Агар шумо хоҳиши муқарриз будан дар ягон маҷалларо изҳор карда бошед, лутфан соҳаҳои илмии мавриди таваҷҷуҳатонро ворид кунед."
+
+msgid "user.register.otherContextRoles"
+msgstr "Нақшҳои зеринро дархост кунед."
+
+msgid "user.repeatPassword"
+msgstr "Такрори парол"
+
+msgid "user.reviewerPrompt"
+msgstr "Оё шумо омодаед мақолаҳои ба ин маҷалла ирсолшударо тақриз кунед?"
+
+msgid "user.signature"
+msgstr "Имзо"
+
+msgid "user.subscriptions.expired"
+msgstr "Мӯҳлат гузаштааст: {$date}"
+
+msgid "user.subscriptions.expires"
+msgstr "Мӯҳлат то: {$date}"
+
+msgid "user.subscriptions.form.domain"
+msgstr "Домен"
+
+msgid "user.subscriptions.form.domainInstructions"
+msgstr "Агар дар ин ҷо домен ворид шуда бошад, диапазонҳои IP ихтиёрӣ мебошанд.<br />Арзишҳои дуруст номҳои домен мебошанд (масалан, lib.sfu.ca)."
+
+msgid "user.subscriptions.form.institutionMailingAddress"
+msgstr "Суроғаи почта"
+
+msgid "user.subscriptions.form.institutionName"
+msgstr "Номи муассиса"
+
+msgid "user.subscriptions.form.ipRange"
+msgstr "Диапазонҳои IP"
+
+msgid "user.subscriptions.form.ipRangeInstructions"
+msgstr "Агар дар ин ҷо диапазонҳои IP ворид шуда бошанд, домен ихтиёрӣ аст.<br />Арзишҳои дуруст инҳоянд: суроғаи IP (масалан, 142.58.103.1), диапазони IP (масалан, 142.58.103.1 - 142.58.103.4), диапазони IP бо аломати '*' (масалан, 142.58.*.*) ва диапазони IP бо CIDR (масалан, 142.58.100.0/24)."
+
+msgid "user.subscriptions.form.membership"
+msgstr "Узвият"
+
+msgid "user.subscriptions.form.membershipInstructions"
+msgstr "Маълумот дар бораи узвият, агар барои навъи интихобшудаи обуна талаб карда шавад."
+
+msgid "user.subscriptions.form.typeId"
+msgstr "Навъи обуна"
+
+msgid "user.subscriptions.individualSubscriptions"
+msgstr "Обунаи инфиродӣ"
+
+msgid "user.subscriptions.institutionalSubscriptions"
+msgstr "Обунаи муассисавӣ"
+
+msgid "user.subscriptions.mySubscriptions"
+msgstr "Обунаҳои ман"
+
+msgid "user.subscriptions.purchase"
+msgstr "Харидан"
+
+msgid "user.subscriptions.purchaseIndividualSubscription"
+msgstr "Харидани обунаи инфиродӣ"
+
+msgid "user.subscriptions.purchaseInstitutionalSubscription"
+msgstr "Харидани обунаи муассисавӣ"
+
+msgid "user.subscriptions.purchaseNewSubscription"
+msgstr "Харидани обунаи нав"
+
+msgid "user.subscriptions.renew"
+msgstr "Тамдид кардан"
+
+msgid "user.subscriptions.status"
+msgstr "Ҳолат"
+
+msgid "user.subscriptions.status.awaitingManualPaymentDescription"
+msgstr "Пардохти дастӣ оғоз шудааст, вале ҳанӯз қабул нашудааст"
+
+msgid "user.subscriptions.status.awaitingOnlinePaymentDescription"
+msgstr "Пардохти онлайн оғоз шуда буд, вале бекор ё анҷом дода нашуд"
+
+msgid "user.subscriptions.status.needsApprovalDescription"
+msgstr "Обуна бояд пеш аз фаъол шудан баррасӣ карда шавад"
+
+msgid "user.subscriptions.status.needsInformationDescription"
+msgstr "Пеш аз фаъол шудани обуна маълумоти иловагӣ лозим аст"
+
+msgid "user.subscriptions.statusDescription"
+msgstr "Тавсиф"
+
+msgid "user.subscriptions.statusInformation"
+msgstr "Обунаҳои фаъол ва мӯҳлатгузашта дар поён бо санаи анҷоми мӯҳлаташон нишон дода шудаанд. Илова бар ин, бо ҳар як обуна маълумоти зерин дар бораи ҳолат низ метавонад нишон дода шавад."
+
+msgid "user.subscriptions.subscriptionStatus"
+msgstr "Ҳолати обуна"
+
+msgid "user.subscriptions.viewSubscriptionTypes"
+msgstr "Дидани навъҳои дастраси обуна"
+
+msgid "user.url"
+msgstr "URL-и саҳифаи шахсӣ"
+
+msgid "user.username"
+msgstr "Номи корбар"
+
+msgid "user.usernameOrEmail"
+msgstr "Номи корбар ё почтаи электронӣ"
+
+msgid "user.workingLanguages"
+msgstr "Забонҳои корӣ"

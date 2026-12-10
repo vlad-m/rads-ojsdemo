@@ -1,3 +1,18 @@
 # Demo installation: keep it out of search engines.
+# Link-preview bots of messengers and social networks may read the pages,
+# so shared links show a title, description and image (the pages also send
+# "X-Robots-Tag: noindex", so nothing gets indexed).
+User-agent: TelegramBot
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: WhatsApp
+User-agent: Slackbot-LinkExpanding
+User-agent: Discordbot
+User-agent: vkShare
+User-agent: SkypeUriPreview
+Allow: /
+
 User-agent: *
 Disallow: /

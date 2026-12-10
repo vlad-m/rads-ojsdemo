@@ -143,3 +143,9 @@ msgstr "Макаланын бир нече тилде PDF файлы болсо,
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Толук текстти окурмандын тилинде гана көрсөтүү"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Шилтеменин алдын ала көрүнүшү үчүн сүрөттөмө"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Сайт мессенжерлерде, каттарда жана социалдык тармактарда бөлүшүлгөндө шилтеменин астында көрсөтүлөт жана барактын сүрөттөмөсү катары колдонулат. Бош болсо, журналдын кыскача сүрөттөмөсү алынат."

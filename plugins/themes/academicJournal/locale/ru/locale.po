@@ -143,3 +143,9 @@ msgstr "Если у статьи есть PDF на нескольких язык
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Показывать полный текст только на языке читателя"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Описание для превью ссылки"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Показывается под ссылкой на сайт в мессенджерах, письмах и соцсетях и используется как описание страницы. Если пусто — берётся краткое описание журнала."

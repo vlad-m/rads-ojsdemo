@@ -52,6 +52,8 @@ ServerSignature Off
 	RewriteRule ^files(/|$) - [F,L,NC]
 	# Library metadata (exact versions) and docs; the libraries' JS/CSS stay public
 	RewriteRule ^(lib/pkp/lib/vendor|plugins/[^/]+/[^/]+/(lib/)?vendor)/.*\.(json|lock|md|txt|xml|dist|neon|yml|yaml)$ - [F,L,NC]
+	# A site kept out of search engines needs no sitemap
+	#NOINDEX# RewriteRule ^index\.php/[^/]+/sitemap$ - [R=404,L]
 
 	# Only index.php may be executed. Everything else ending in a PHP-like
 	# extension (incl. uploaded web shells) is refused.

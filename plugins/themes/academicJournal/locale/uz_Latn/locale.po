@@ -150,3 +150,9 @@ msgstr "Maqolaning bir nechta tilda PDF fayli boʻlsa, oʻquvchi faqat interfeys
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Toʻliq matnni faqat oʻquvchi tilida koʻrsatish"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Havola koʻrinishi uchun tavsif"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Sayt messenjerlar, elektron pochta va ijtimoiy tarmoqlarda ulashilganda havola ostida koʻrsatiladi va sahifa tavsifi sifatida ishlatiladi. Boʻsh boʻlsa, jurnalning qisqacha tavsifi olinadi."

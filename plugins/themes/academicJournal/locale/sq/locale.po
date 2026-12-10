@@ -150,3 +150,9 @@ msgstr "Kur një artikull ka skedarë PDF në disa gjuhë, lexuesi sheh vetëm a
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Shfaq tekstin e plotë vetëm në gjuhën e lexuesit"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Përshkrimi për parapamjen e lidhjes"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Shfaqet nën lidhje kur faqja ndahet në aplikacione mesazhesh, email dhe rrjete sociale, dhe përdoret si përshkrim i faqes. Nëse është bosh, përdoret përmbledhja e revistës."

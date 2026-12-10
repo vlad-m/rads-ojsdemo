@@ -1,0 +1,6 @@
+{
+ "journal.og.description": "RADS 基于 Open Journal Systems 3.5 搭建的演示期刊：提前体验您的期刊将如何运行。OJS 安装、DOI 注册、品牌化设计、多语言网站。可以编辑、审稿人或作者身份登录体验。",
+ "journal.og.headline": "Open Journal Systems 演示期刊",
+ "journal.og.services": "OJS 安装 · DOI 注册 · 期刊设计",
+ "journal.doiNote": "<h3>DOI</h3><p>本演示期刊中的文章使用前缀为 10.5555 的测试 DOI，该前缀由 Crossref 专门保留用于示例：这些 DOI 并未注册，也无法解析。在真实期刊中，RADS 会为文章和期次注册 DOI，确保读者始终能够访问出版物的最新页面。</p>"
+}

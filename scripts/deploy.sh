@@ -13,7 +13,8 @@
 #   --superuser=NAME    username that may still change the system (default: first admin)
 #   --password=PASS     password of the demo accounts (default: demo)
 #   --reset-hours=N     shown in the demo banner (default: 3)
-#   --harden            apply scripts/harden.sh (htaccess, permissions, config)
+#   --harden            apply scripts/harden.sh (htaccess, permissions, config);
+#                       a site hardened earlier is refreshed on every run anyway
 #   --snapshot          take a demo snapshot afterwards (scripts/demo-snapshot.sh)
 #
 # Typical first run:
@@ -113,6 +114,14 @@ ok "compiled templates and CSS cleared"
 
 if [ "$HARDEN" = 1 ]; then
 	"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply --noindex
+elif grep -q 'rads-ojsdemo hardening' "$OJS_DIR/.htaccess" 2>/dev/null; then
+	# hardened earlier: bring the rules up to date with the same choice
+	# about search engines (robots.txt written by harden.sh --noindex)
+	if grep -q '^# Demo installation' "$OJS_DIR/robots.txt" 2>/dev/null; then
+		"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply --noindex
+	else
+		"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply
+	fi
 fi
 
 if [ "$SNAPSHOT" = 1 ]; then

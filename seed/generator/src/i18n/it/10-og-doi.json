@@ -1,0 +1,6 @@
+{
+ "journal.og.description": "Rivista dimostrativa su Open Journal Systems 3.5 di RADS: scoprite come funzionerà la vostra rivista. Installazione di OJS, registrazione DOI, design personalizzato, sito multilingue. Accedete come editor, revisore o autore.",
+ "journal.og.headline": "Rivista dimostrativa su Open Journal Systems",
+ "journal.og.services": "Installazione di OJS · Registrazione DOI · Design della rivista",
+ "journal.doiNote": "<h3>DOI</h3><p>Gli articoli di questa rivista dimostrativa riportano DOI di prova con il prefisso 10.5555, che Crossref riserva agli esempi: questi DOI non sono registrati e non si risolvono. In una rivista reale, RADS registra i DOI di articoli e fascicoli, così che i lettori arrivino sempre alla pagina aggiornata della pubblicazione.</p>"
+}

@@ -143,3 +143,9 @@ msgstr "Lorsqu'un article dispose de PDF en plusieurs langues, le lecteur ne voi
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Afficher le texte intégral uniquement dans la langue du lecteur"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Description pour l’aperçu des liens"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Affichée sous le lien lorsque le site est partagé dans les messageries, les courriels et les réseaux sociaux, et utilisée comme description de la page. Si vide, le résumé de la revue est utilisé."

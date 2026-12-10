@@ -143,3 +143,9 @@ msgstr "Quando um artigo tem ficheiros PDF em vários idiomas, o leitor vê apen
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Mostrar o texto integral apenas no idioma do leitor"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Descrição para a pré-visualização da ligação"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Apresentada sob a ligação quando o site é partilhado em aplicações de mensagens, e-mail e redes sociais, e usada como descrição da página. Se vazia, é usado o resumo da revista."

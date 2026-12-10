@@ -150,3 +150,9 @@ msgstr "Мақаланың бірнеше тілде PDF файлы болса, 
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Толық мәтінді тек оқырман тілінде көрсету"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Сілтеме алдын ала көрінісінің сипаттамасы"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Сайт мессенджерлерде, хаттарда және әлеуметтік желілерде бөлісілгенде сілтеме астында көрсетіледі және бет сипаттамасы ретінде қолданылады. Бос болса, журналдың қысқаша сипаттамасы алынады."

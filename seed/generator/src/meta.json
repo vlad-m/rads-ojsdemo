@@ -134,7 +134,7 @@
     ],
     "cta": {
       "url": {
-        "ru": "https://rads-doi.org/%d1%83%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%ba%d0%b0-ojs/",
+        "ru": "https://rads-doi.org/ojs-installation/",
         "en": "https://rads-doi.org/en/open-journal-systems-ojs-installation/",
         "es": "https://rads-doi.org/es/instalacion-de-open-journal-systems-ojs/",
         "fr": "https://rads-doi.org/fr/installation-dopen-journal-systems-ojs/",
@@ -151,7 +151,8 @@
         "sq": "https://rads-doi.org/sq/instalimi-i-open-journal-systems-ojs/",
         "mn": "https://rads-doi.org/mn/open-journal-systems-ojs-installation-mn/",
         "hy": "https://rads-doi.org/hy/open-journal-systems-ojs-installation-hy/",
-        "ka": "https://rads-doi.org/ka/open-journal-systems-ojs-installation-ka/"
+        "ka": "https://rads-doi.org/ka/open-journal-systems-ojs-installation-ka/",
+        "tg": "https://rads-doi.org/tg/open-journal-systems-ojs-installation-tg/"
       },
       "label": {
         "ru": "Заказать установку OJS",
@@ -171,7 +172,8 @@
         "sq": "Porositni instalimin e OJS",
         "mn": "OJS суулгах захиалга өгөх",
         "hy": "Պատվիրել OJS-ի տեղադրում",
-        "ka": "OJS-ის ინსტალაციის შეკვეთა"
+        "ka": "OJS-ის ინსტალაციის შეკვეთა",
+        "tg": "Фармоиши насби OJS"
       }
     },
     "reviewersPage": {
@@ -184,6 +186,24 @@
         "ru": "<p>Все рукописи журнала проходят двойное слепое рецензирование: каждую статью оценивают не менее двух независимых экспертов, а имена авторов и рецензентов скрыты друг от друга. Рецензентами выступают специалисты из университетов и научных институтов, работающие в той же области, что и авторы.</p><p>Ниже представлены эксперты, участвовавшие в рецензировании материалов журнала. На демонстрационном сайте все имена и организации вымышлены.</p>",
         "en": "<p>All manuscripts submitted to the journal undergo double-blind peer review: every article is assessed by at least two independent experts, and the identities of authors and reviewers are concealed from each other. Our reviewers are specialists from universities and research institutes working in the same fields as the authors.</p><p>Below are the experts who have reviewed manuscripts for the journal. On this demo site all names and institutions are fictional.</p>"
       }
+    },
+    "og": {
+      "description": {
+        "ru": "Демо-журнал на Open Journal Systems 3.5 от РАЦС: посмотрите, как будет работать ваш журнал. Установка и настройка OJS, регистрация DOI, фирменный дизайн, многоязычный сайт. Войдите как редактор, рецензент или автор.",
+        "en": "A demo journal on Open Journal Systems 3.5 by RADS: see how your journal will work. OJS installation and setup, DOI registration, branded design, a multilingual website. Sign in as an editor, reviewer or author."
+      },
+      "headline": {
+        "ru": "Демо-журнал на Open Journal Systems",
+        "en": "Demo journal on Open Journal Systems"
+      },
+      "services": {
+        "ru": "Установка OJS · Регистрация DOI · Дизайн журнала",
+        "en": "OJS installation · DOI registration · Journal design"
+      }
+    },
+    "doiNote": {
+      "ru": "<h3>DOI</h3><p>Статьи этого демо-журнала снабжены тестовыми DOI с префиксом 10.5555, который Crossref резервирует для примеров: такие DOI не зарегистрированы и не открываются. В настоящем журнале РАЦС регистрирует DOI статей и выпусков, и по ним читатель всегда попадает на актуальную страницу публикации.</p>",
+      "en": "<h3>DOI</h3><p>Articles in this demo journal carry test DOIs with the prefix 10.5555, which Crossref reserves for examples: these DOIs are not registered and do not resolve. In a real journal, RADS registers DOIs for articles and issues so that readers always reach the current page of the publication.</p>"
     }
   },
   "sections": [

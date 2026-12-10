@@ -1,0 +1,6 @@
+{
+ "journal.og.description": "Revue de démonstration sous Open Journal Systems 3.5 par RADS : découvrez comment fonctionnera votre revue. Installation d’OJS, enregistrement DOI, design personnalisé, site multilingue. Connectez-vous comme éditeur, évaluateur ou auteur.",
+ "journal.og.headline": "Revue de démonstration sous Open Journal Systems",
+ "journal.og.services": "Installation d’OJS · Enregistrement DOI · Design de revue",
+ "journal.doiNote": "<h3>DOI</h3><p>Les articles de cette revue de démonstration portent des DOI de test avec le préfixe 10.5555, que Crossref réserve aux exemples : ces DOI ne sont pas enregistrés et ne sont pas résolus. Dans une vraie revue, RADS enregistre les DOI des articles et des numéros afin que les lecteurs accèdent toujours à la page à jour de la publication.</p>"
+}

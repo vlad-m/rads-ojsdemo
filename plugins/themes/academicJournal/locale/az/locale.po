@@ -150,3 +150,9 @@ msgstr "Məqalənin bir neçə dildə PDF faylı olduqda oxucu yalnız interfeys
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Tam mətni yalnız oxucunun dilində göstər"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Keçid önizləməsi üçün təsvir"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Sayt messencerlərdə, e-poçtda və sosial şəbəkələrdə paylaşıldıqda keçidin altında göstərilir və səhifənin təsviri kimi istifadə olunur. Boş olarsa, jurnalın qısa təsviri götürülür."

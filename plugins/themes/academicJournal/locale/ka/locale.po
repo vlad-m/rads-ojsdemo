@@ -143,3 +143,9 @@ msgstr "როდესაც სტატიას რამდენიმე 
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "სრული ტექსტის ჩვენება მხოლოდ მკითხველის ენაზე"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "ბმულის წინასწარი ხედის აღწერა"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "ჩანს ბმულის ქვემოთ, როცა საიტი გაზიარდება მესენჯერებში, ელფოსტასა და სოციალურ ქსელებში, და გამოიყენება გვერდის აღწერად. თუ ცარიელია, გამოიყენება ჟურნალის მოკლე აღწერა."

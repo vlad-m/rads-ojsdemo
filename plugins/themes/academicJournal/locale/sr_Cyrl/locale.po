@@ -150,3 +150,9 @@ msgstr "Када чланак има PDF датотеке на више јези
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Приказуј цео текст само на језику читаоца"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Опис за преглед линка"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Приказује се испод линка када се сајт дели у апликацијама за поруке, е-пошти и друштвеним мрежама и користи се као опис странице. Ако је празно, користи се сажетак часописа."

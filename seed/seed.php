@@ -191,7 +191,7 @@ class DemoSeedTool extends CommandLineTool
             'acronym' => $data['acronym'],
             'abbreviation' => $data['abbreviation'],
             'description' => $data['description'],
-            'about' => $data['about'],
+            'about' => $this->appendLocalized($data['about'], $data['doiNote'] ?? []),
             'authorGuidelines' => $data['authorGuidelines'],
             'submissionChecklist' => $this->checklistHtml($data['submissionChecklist'] ?? []),
             'copyrightNotice' => $data['copyrightNotice'],
@@ -232,6 +232,12 @@ class DemoSeedTool extends CommandLineTool
             'citations' => 'request',
             'defaultReviewMode' => ReviewAssignment::SUBMISSION_REVIEW_METHOD_DOUBLEANONYMOUS,
             'themePluginPath' => 'academicJournal',
+            // test DOIs (prefix 10.5555, reserved by Crossref for examples), set from journal.json
+            'enableDois' => true,
+            'enabledDoiTypes' => ['publication'],
+            'doiPrefix' => '10.5555',
+            'doiSuffixType' => 'default',
+            'doiCreationTime' => 'neverCreationTime',
         ];
 
         // Languages without a translation show the English texts
@@ -379,6 +385,9 @@ class DemoSeedTool extends CommandLineTool
         if (!empty($this->content['journal']['tagline'])) {
             $pluginSettingsDao->updateSetting($contextId, 'academicjournalthemeplugin', 'heroTagline', $this->content['journal']['tagline'], 'object');
         }
+        if (!empty($this->content['journal']['og']['description'])) {
+            $pluginSettingsDao->updateSetting($contextId, 'academicjournalthemeplugin', 'ogDescription', $this->content['journal']['og']['description'], 'object');
+        }
 
         // Do not print "(Author)" after every author name in tables of contents
         DB::table('user_groups')
@@ -451,7 +460,14 @@ class DemoSeedTool extends CommandLineTool
         }
         $contextDao->updateObject($journal);
         $this->journal = $contextDao->getById($contextId);
-        $this->line('  logo and favicon installed');
+        // link preview images (the theme looks for og-image_<locale>.jpg)
+        foreach ($this->uiLocales() as $locale) {
+            $src = $this->assetsDir . '/' . ($this->content['journal']['og']['image'][$locale] ?? $this->content['journal']['og']['image']['en'] ?? '');
+            if (is_file($src)) {
+                copy($src, "{$publicDir}/og-image_{$locale}.jpg");
+            }
+        }
+        $this->line('  logo, favicon and link preview images installed');
     }
 
     protected function importIssues(): void
@@ -520,6 +536,7 @@ class DemoSeedTool extends CommandLineTool
         foreach ($issueData['articles'] as $articleData) {
             if ($submission = $this->findSubmission($articleData)) {
                 $this->refreshSubmissionPdfs($submission, $articleData);
+                $this->ensureDoi($submission, $articleData);
             }
         }
     }
@@ -605,6 +622,23 @@ class DemoSeedTool extends CommandLineTool
             Repo::submission()->delete($submission);
         }
         Repo::issue()->delete($issue);
+    }
+
+    /** Keep an existing demo article's page range and test DOI (journal.json "pages", "doi") up to date. */
+    protected function ensureDoi(Submission $submission, array $data): void
+    {
+        $publication = $submission->getCurrentPublication();
+        if ($publication && !empty($data['pages']) && $publication->getData('pages') !== $data['pages']) {
+            // page ranges follow the rebuilt PDFs
+            Repo::publication()->edit($publication, ['pages' => $data['pages']]);
+            $publication = Repo::publication()->get($publication->getId());
+        }
+        if (!$publication || empty($data['doi']) || $publication->getDoi() === $data['doi']) {
+            return;
+        }
+        $doi = Repo::doi()->getCollector()->filterByContextIds([$this->journal->getId()])->filterByIdentifier($data['doi'])->getMany()->first();
+        $doiId = $doi ? $doi->getId() : Repo::doi()->add(Repo::doi()->newDataObject(['doi' => $data['doi'], 'contextId' => $this->journal->getId()]));
+        Repo::publication()->edit($publication, ['doiId' => $doiId]);
     }
 
     /** {locale: absolute path} of the article PDFs that exist ("pdf" may be a plain path). */
@@ -1298,6 +1332,9 @@ class DemoSeedTool extends CommandLineTool
         $publicationAttrs['primary_contact_id'] = $authorId + 1 + $primaryIndex;
         $publication = $this->el($doc, $article, 'publication', null, $publicationAttrs);
         $this->el($doc, $publication, 'id', '1', ['type' => 'internal', 'advice' => 'ignore']);
+        if (!empty($data['doi'])) {
+            $this->el($doc, $publication, 'id', $data['doi'], ['type' => 'doi', 'advice' => 'update']);
+        }
         $this->localized($doc, $publication, 'title', $data['title']);
         $this->localized($doc, $publication, 'subtitle', $data['subtitle'] ?? null);
         $this->localized($doc, $publication, 'abstract', $data['abstract']);
@@ -1416,6 +1453,15 @@ class DemoSeedTool extends CommandLineTool
     protected function onlyContentLocales(array $values): array
     {
         return array_intersect_key($values, array_flip($this->contentLocales()));
+    }
+
+    /** {locale: a . b} for every locale of $a (b falls back to English). */
+    protected function appendLocalized(array $a, array $b): array
+    {
+        foreach ($a as $locale => $text) {
+            $a[$locale] = $text . ($b[$locale] ?? $b['en'] ?? '');
+        }
+        return $a;
     }
 
     /** Fill the interface languages that have no translation with the English value. */

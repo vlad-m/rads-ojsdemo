@@ -95,6 +95,22 @@
   "en": "<p>All manuscripts submitted to the journal undergo double-blind peer review: every article is assessed by at least two independent experts, and the identities of authors and reviewers are concealed from each other. Our reviewers are specialists from universities and research institutes working in the same fields as the authors.</p><p>Below are the experts who have reviewed manuscripts for the journal. On this demo site all names and institutions are fictional.</p>",
   "ru": "<p>Все рукописи журнала проходят двойное слепое рецензирование: каждую статью оценивают не менее двух независимых экспертов, а имена авторов и рецензентов скрыты друг от друга. Рецензентами выступают специалисты из университетов и научных институтов, работающие в той же области, что и авторы.</p><p>Ниже представлены эксперты, участвовавшие в рецензировании материалов журнала. На демонстрационном сайте все имена и организации вымышлены.</p>"
  },
+ "journal.og.description": {
+  "en": "A demo journal on Open Journal Systems 3.5 by RADS: see how your journal will work. OJS installation and setup, DOI registration, branded design, a multilingual website. Sign in as an editor, reviewer or author.",
+  "ru": "Демо-журнал на Open Journal Systems 3.5 от РАЦС: посмотрите, как будет работать ваш журнал. Установка и настройка OJS, регистрация DOI, фирменный дизайн, многоязычный сайт. Войдите как редактор, рецензент или автор."
+ },
+ "journal.og.headline": {
+  "en": "Demo journal on Open Journal Systems",
+  "ru": "Демо-журнал на Open Journal Systems"
+ },
+ "journal.og.services": {
+  "en": "OJS installation · DOI registration · Journal design",
+  "ru": "Установка OJS · Регистрация DOI · Дизайн журнала"
+ },
+ "journal.doiNote": {
+  "en": "<h3>DOI</h3><p>Articles in this demo journal carry test DOIs with the prefix 10.5555, which Crossref reserves for examples: these DOIs are not registered and do not resolve. In a real journal, RADS registers DOIs for articles and issues so that readers always reach the current page of the publication.</p>",
+  "ru": "<h3>DOI</h3><p>Статьи этого демо-журнала снабжены тестовыми DOI с префиксом 10.5555, который Crossref резервирует для примеров: такие DOI не зарегистрированы и не открываются. В настоящем журнале РАЦС регистрирует DOI статей и выпусков, и по ним читатель всегда попадает на актуальную страницу публикации.</p>"
+ },
  "sections.ART.title": {
   "en": "Research Articles",
   "ru": "Научные статьи"

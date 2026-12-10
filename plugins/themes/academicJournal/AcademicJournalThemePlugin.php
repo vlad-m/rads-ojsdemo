@@ -132,6 +132,13 @@ class AcademicJournalThemePlugin extends ThemePlugin
             'default' => '',
         ]);
 
+        $this->addOption('ogDescription', 'FieldTextarea', [
+            'label' => __('plugins.themes.academicJournal.option.ogDescription.label'),
+            'description' => __('plugins.themes.academicJournal.option.ogDescription.description'),
+            'isMultilingual' => true,
+            'default' => '',
+        ]);
+
         $this->addOption('showJournalStats', 'FieldOptions', [
             'label' => __('plugins.themes.academicJournal.option.showJournalStats.label'),
             'options' => [
@@ -234,6 +241,10 @@ class AcademicJournalThemePlugin extends ThemePlugin
             $templateMgr->assign('academicLocaleNames', $this->nativeLocaleNames($context));
         }
 
+        if ($context) {
+            $templateMgr->addHeader('academicSocialMeta', $this->socialMeta($templateMgr, $template, $context, $localized($this->getOption('ogDescription'))), ['contexts' => 'frontend']);
+        }
+
         if ($this->getOption('galleysByLocale')) {
             $this->filterGalleysByLocale($templateMgr);
         }
@@ -243,6 +254,108 @@ class AcademicJournalThemePlugin extends ThemePlugin
         }
 
         return Hook::CONTINUE;
+    }
+
+    /**
+     * Meta description and link-preview tags (Open Graph, Twitter cards) for
+     * messengers, e-mail clients and social networks. Articles and issues
+     * describe themselves; other pages use the journal's description (theme
+     * option "Link preview description", else the journal summary). The
+     * preview image is public/journals/<id>/og-image_<locale>.(jpg|png),
+     * else og-image_en, else the issue cover.
+     */
+    protected function socialMeta($templateMgr, string $template, $context, string $description): string
+    {
+        $request = Application::get()->getRequest();
+        $locale = \PKP\facades\Locale::getLocale();
+        $plain = fn ($html) => trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags(str_replace('</p>', '</p> ', (string) $html)), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+        $short = function (string $text, int $max = 260): string {
+            if (mb_strlen($text) <= $max) {
+                return $text;
+            }
+            $cut = mb_substr($text, 0, $max);
+            $space = mb_strrpos($cut, ' ');
+            return preg_replace('/[\s,.;:—-]+$/u', '', mb_substr($cut, 0, $space ?: $max)) . '…';
+        };
+
+        $siteName = (string) $context->getLocalizedName();
+        $title = $siteName;
+        $type = 'website';
+        $description = $description !== '' ? $description : $plain($context->getLocalizedData('description'));
+        $image = null;
+        $extra = [];
+
+        $issue = $templateMgr->getTemplateVars('issue');
+        $publication = $templateMgr->getTemplateVars('publication');
+        if ($template === 'frontend/pages/article.tpl' && is_object($publication)) {
+            $title = (string) $publication->getLocalizedFullTitle(null, 'html');
+            $title = $plain($title);
+            $abstract = $plain($publication->getLocalizedData('abstract'));
+            $description = $abstract !== '' ? $abstract : $description;
+            $type = 'article';
+            if ($publication->getData('datePublished')) {
+                $extra[] = ['property', 'article:published_time', date('Y-m-d', strtotime($publication->getData('datePublished')))];
+            }
+        } elseif ($template === 'frontend/pages/issue.tpl' && is_object($issue)) {
+            $title = $plain($issue->getIssueIdentification()) . ' | ' . $siteName;
+            $issueDescription = $plain($issue->getLocalizedDescription());
+            $description = $issueDescription !== '' ? $issueDescription : $description;
+        }
+
+        // preview image: our branded one, else the issue cover
+        $publicFileManager = new \APP\file\PublicFileManager();
+        $dir = $publicFileManager->getContextFilesPath($context->getId());
+        foreach ([$locale, 'en'] as $l) {
+            foreach (['jpg', 'png'] as $ext) {
+                if (!$image && is_file(\PKP\core\Core::getBaseDir() . "/{$dir}/og-image_{$l}.{$ext}")) {
+                    $image = [$request->getBaseUrl() . "/{$dir}/og-image_{$l}.{$ext}", 1200, 630];
+                }
+            }
+        }
+        if ($type === 'article' && is_object($issue) && $issue->getLocalizedCoverImageUrl()) {
+            $image = [$issue->getLocalizedCoverImageUrl(), null, null];
+        }
+
+        $ogLocale = fn (string $l) => [
+            'ru' => 'ru_RU', 'en' => 'en_US', 'es' => 'es_ES', 'fr' => 'fr_FR', 'el' => 'el_GR', 'it' => 'it_IT',
+            'pt' => 'pt_PT', 'zh_Hans' => 'zh_CN', 'kk' => 'kk_KZ', 'az' => 'az_AZ', 'uz_Latn' => 'uz_UZ', 'ky' => 'ky_KG',
+            'sr_Cyrl' => 'sr_RS', 'mk' => 'mk_MK', 'sq' => 'sq_AL', 'mn' => 'mn_MN', 'hy' => 'hy_AM', 'ka' => 'ka_GE', 'tg' => 'tg_TJ',
+        ][$l] ?? str_replace('-', '_', $l);
+
+        $url = preg_replace('/\?.*$/', '', $request->getRequestUrl());
+        $description = $short($description);
+        $tags = [
+            ['name', 'description', $description],
+            ['property', 'og:type', $type],
+            ['property', 'og:site_name', $siteName],
+            ['property', 'og:title', $short($title, 160)],
+            ['property', 'og:description', $description],
+            ['property', 'og:url', $url],
+            ['property', 'og:locale', $ogLocale($locale)],
+        ];
+        foreach ((array) $context->getSupportedLocales() as $l) {
+            if ($l !== $locale) {
+                $tags[] = ['property', 'og:locale:alternate', $ogLocale($l)];
+            }
+        }
+        if ($image) {
+            $tags[] = ['property', 'og:image', $image[0]];
+            if ($image[1]) {
+                $tags[] = ['property', 'og:image:width', (string) $image[1]];
+                $tags[] = ['property', 'og:image:height', (string) $image[2]];
+            }
+            $tags[] = ['property', 'og:image:alt', $siteName];
+        }
+        $tags = array_merge($tags, $extra, [
+            ['name', 'twitter:card', $image ? 'summary_large_image' : 'summary'],
+            ['name', 'twitter:title', $short($title, 160)],
+            ['name', 'twitter:description', $description],
+        ]);
+        if ($image) {
+            $tags[] = ['name', 'twitter:image', $image[0]];
+        }
+        $e = fn ($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
+        return implode("\n", array_map(fn ($t) => "<meta {$t[0]}=\"{$e($t[1])}\" content=\"{$e($t[2])}\" />", $tags));
     }
 
     /**

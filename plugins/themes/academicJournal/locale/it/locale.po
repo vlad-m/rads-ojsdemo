@@ -143,3 +143,9 @@ msgstr "Se un articolo ha file PDF in più lingue, il lettore vede solo quello n
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Mostra il testo completo solo nella lingua del lettore"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Descrizione per l’anteprima del link"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Mostrata sotto il link quando il sito viene condiviso in app di messaggistica, email e social network, e usata come descrizione della pagina. Se vuota, si usa la presentazione della rivista."

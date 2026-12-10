@@ -1,0 +1,6 @@
+{
+ "journal.og.description": "RADS tomonidan Open Journal Systems 3.5 platformasida yaratilgan demo jurnal: jurnalingiz qanday ishlashini koʻring. OJS oʻrnatish, DOI roʻyxatdan oʻtkazish, brend dizayni, koʻp tilli sayt. Muharrir, taqrizchi yoki muallif sifatida kiring.",
+ "journal.og.headline": "Open Journal Systems demo jurnali",
+ "journal.og.services": "OJS oʻrnatish · DOI roʻyxatdan oʻtkazish · Jurnal dizayni",
+ "journal.doiNote": "<h3>DOI</h3><p>Ushbu demo jurnal maqolalariga 10.5555 prefiksli test DOI berilgan, bu prefiksni Crossref misollar uchun ajratgan: bunday DOI roʻyxatdan oʻtkazilmagan va ochilmaydi. Haqiqiy jurnalda RADS maqolalar va sonlar uchun DOI roʻyxatdan oʻtkazadi, shunda oʻquvchi doim nashrning dolzarb sahifasiga kiradi.</p>"
+}

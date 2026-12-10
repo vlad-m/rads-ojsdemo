@@ -1,0 +1,6 @@
+{
+ "journal.og.description": "Revistë demonstruese në Open Journal Systems 3.5 nga RADS: shihni si do të funksionojë revista juaj. Instalimi i OJS, regjistrimi i DOI, dizajn i personalizuar, faqe interneti shumëgjuhëshe. Hyni si redaktor, recensent ose autor.",
+ "journal.og.headline": "Revistë demonstruese në Open Journal Systems",
+ "journal.og.services": "Instalimi i OJS · Regjistrimi i DOI · Dizajni i revistës",
+ "journal.doiNote": "<h3>DOI</h3><p>Artikujt e kësaj reviste demonstruese kanë DOI testuese me prefiksin 10.5555, të cilin Crossref e rezervon për shembuj: këto DOI nuk janë të regjistruara dhe nuk hapen. Në një revistë të vërtetë, RADS regjistron DOI për artikujt dhe numrat, që lexuesi të arrijë gjithmonë në faqen aktuale të botimit.</p>"
+}

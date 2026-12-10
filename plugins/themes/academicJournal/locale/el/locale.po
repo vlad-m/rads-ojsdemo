@@ -150,3 +150,9 @@ msgstr "Όταν ένα άρθρο διαθέτει αρχεία PDF σε πολ
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Εμφάνιση του πλήρους κειμένου μόνο στη γλώσσα του αναγνώστη"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Περιγραφή για την προεπισκόπηση συνδέσμου"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Εμφανίζεται κάτω από τον σύνδεσμο όταν ο ιστότοπος κοινοποιείται σε εφαρμογές μηνυμάτων, email και κοινωνικά δίκτυα, και χρησιμοποιείται ως περιγραφή της σελίδας. Αν μείνει κενή, χρησιμοποιείται η περίληψη του περιοδικού."

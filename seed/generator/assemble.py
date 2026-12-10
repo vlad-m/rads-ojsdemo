@@ -18,7 +18,7 @@ OUT_JSON = os.path.join(SEED, "content", "journal.json")
 OUT_BODIES = os.path.join(HERE, "bodies.json")
 
 ARTICLE_KEYS = ["slug", "section", "locale", "title", "subtitle", "abstract", "keywords", "authors",
-                "pages", "dateSubmitted", "dateAccepted", "citations", "pdf", "html", "xml", "fundingAgency", "stage"]
+                "pages", "dateSubmitted", "dateAccepted", "citations", "doi", "pdf", "html", "xml", "fundingAgency", "stage"]
 
 
 def load(name):
@@ -70,12 +70,17 @@ def main():
     for iss in meta["issues"]:
         arts = groups[iss.pop("articlesFile")]
         iss["articles"] = [clean(a, True) for a in arts]
+        # test DOIs: 10.5555 is the prefix Crossref reserves for examples
+        for seq, art in enumerate(iss["articles"], 1):
+            art["doi"] = f"10.5555/rads-demo.v{iss['volume']}i{iss['number']}.{seq:02d}"
         base = os.path.splitext(iss["cover"] if isinstance(iss["cover"], str) else f"covers/v{iss['volume']}n{iss['number']}")[0]
         iss["cover"] = {l: f"{base}.{l}.jpg" for l in locales}
         issues.append(iss)
 
     subs = [clean(a, False, a.get("stage")) for a in groups[meta.pop("submissionsFile")]]
     meta["journal"]["contentLocales"] = locales
+    if "og" in meta["journal"]:
+        meta["journal"]["og"]["image"] = {l: f"og/og.{l}.jpg" for l in locales}
 
     journal = {
         "journal": meta["journal"],

@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tg\n"
+
+msgid "plugins.generic.demoMode.displayName"
+msgstr "Реҷаи намоишӣ"
+
+msgid "plugins.generic.demoMode.description"
+msgstr "Реҷаи намоишии танҳо барои хондан: ҳисобҳои намоишӣ метавонанд ҳар саҳифа ва шаклро кушоянд, вале тағйирот ҳеҷ гоҳ захира намешаванд. Аз config.inc.php (бахши [demo]) идора карда мешавад."
+
+msgid "plugins.generic.demoMode.title"
+msgstr "Реҷаи намоишӣ"
+
+msgid "plugins.generic.demoMode.refused"
+msgstr "Ин насби намоишӣ аст: тағйирот захира намешаванд. Шумо метавонед ҳар саҳифа ва шаклро аз назар гузаронед, вале захира кардан, боркунии файлҳо ва фиристодани почтаи электронӣ ғайрифаъол аст."
+
+msgid "plugins.generic.demoMode.back"
+msgstr "Бозгашт"
+
+msgid "plugins.generic.demoMode.banner"
+msgstr "Реҷаи намоишӣ — озодона шинос шавед, тағйирот захира намешаванд."
+
+msgid "plugins.generic.demoMode.banner.reset"
+msgstr "Маълумоти намоишӣ ҳар {$hours} соат барқарор карда мешавад."
+
+msgid "plugins.generic.demoMode.banner.superuser"
+msgstr "Реҷаи намоишӣ фаъол аст, вале шумо ҳамчун суперкорбар ворид шудаед: тағйироти шумо ЗАХИРА МЕШАВАНД."
+
+msgid "plugins.generic.demoMode.login.title"
+msgstr "Ҳисобҳои намоишӣ"
+
+msgid "plugins.generic.demoMode.login.hint"
+msgstr "Барои ворид шудан нақшро интихоб кунед. Парол барои ҳамаи ҳисобҳо:"
+
+msgid "plugins.generic.demoMode.account.admin"
+msgstr "Маъмур"
+
+msgid "plugins.generic.demoMode.account.editor"
+msgstr "Муҳаррир"
+
+msgid "plugins.generic.demoMode.account.reviewer"
+msgstr "Муқарриз"
+
+msgid "plugins.generic.demoMode.account.author"
+msgstr "Муаллиф"

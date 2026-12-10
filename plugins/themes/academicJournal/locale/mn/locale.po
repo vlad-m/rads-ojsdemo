@@ -149,3 +149,9 @@ msgstr "Өгүүлэл хэд хэдэн хэл дээрх PDF файлтай б
 
 msgid "plugins.themes.academicJournal.option.galleysByLocale.option"
 msgstr "Бүрэн эхийг зөвхөн уншигчийн хэлээр харуулах"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.label"
+msgstr "Холбоосын урьдчилсан харагдацын тайлбар"
+
+msgid "plugins.themes.academicJournal.option.ogDescription.description"
+msgstr "Сайтыг мессенжер, имэйл, нийгмийн сүлжээнд хуваалцахад холбоосын доор харагдах бөгөөд хуудасны тайлбар болгон ашиглана. Хоосон бол сэтгүүлийн товч танилцуулгыг ашиглана."
