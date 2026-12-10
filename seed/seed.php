@@ -27,6 +27,11 @@ if (PHP_SAPI !== 'cli') {
     exit;
 }
 
+// Articles carry PDF, HTML and XML files in every language (base64 in the
+// import XML): the hosting's CLI memory limit is often too small for that.
+@ini_set('memory_limit', '-1');
+@set_time_limit(0);
+
 $ojsRoot = isset($argv[1]) ? realpath($argv[1]) : false;
 if (!$ojsRoot || !is_file($ojsRoot . '/tools/bootstrap.php')) {
     fwrite(STDERR, "Usage: php seed.php /path/to/ojs [--content=FILE] [--demo-password=PASS] [--no-metrics] [--force]\n");
@@ -484,10 +489,20 @@ class DemoSeedTool extends CommandLineTool
                 $this->deleteIssue($existingIssue);
                 $this->line('  Vol. ' . $issueData['volume'] . ' No. ' . $issueData['number'] . ': outdated demo content removed');
             }
-            $xml = $this->buildIssuesXml([$issueData]);
-            $file = $this->workDir . '/issue-v' . $issueData['volume'] . 'n' . $issueData['number'] . '.xml';
-            $xml->save($file);
-            $this->nativeImport($file);
+            // the issue first, then one small import per article (all files of
+            // an issue in one XML would take tens of megabytes of memory)
+            $base = $this->workDir . '/issue-v' . $issueData['volume'] . 'n' . $issueData['number'];
+            $this->buildIssuesXml([$issueData], false)->save("{$base}.xml");
+            $this->nativeImport("{$base}.xml", Application::ASSOC_TYPE_ISSUE);
+            unlink("{$base}.xml");
+            foreach ($issueData['articles'] as $seq => $articleData) {
+                [$doc, $root] = $this->newDocument('articles');
+                $this->buildArticle($doc, $root, $articleData, $issueData, $seq);
+                $doc->save("{$base}-{$seq}.xml");
+                unset($doc, $root);
+                $this->nativeImport("{$base}-{$seq}.xml");
+                unlink("{$base}-{$seq}.xml");
+            }
             $this->line('  imported Vol. ' . $issueData['volume'] . ' No. ' . $issueData['number'] . ' (' . count($issueData['articles']) . ' articles)');
         }
 
@@ -1137,7 +1152,7 @@ class DemoSeedTool extends CommandLineTool
     // Native XML
     // -----------------------------------------------------------------------
 
-    protected function nativeImport(string $file): array
+    protected function nativeImport(string $file, int $assocType = Application::ASSOC_TYPE_SUBMISSION): array
     {
         PluginRegistry::loadCategory('importexport', true);
         $plugin = PluginRegistry::getPlugin('importexport', 'NativeImportExportPlugin');
@@ -1149,8 +1164,8 @@ class DemoSeedTool extends CommandLineTool
         // Success is judged by what actually landed in the database (the CLI
         // messages are localized, and a failed import is rolled back).
         $deployment = $plugin->getDeployment();
-        $ids = $deployment ? array_values(array_filter((array) $deployment->getProcessedObjectsIds(Application::ASSOC_TYPE_SUBMISSION))) : [];
-        $imported = array_filter($ids, fn ($id) => (bool) Repo::submission()->get((int) $id));
+        $ids = $deployment ? array_values(array_filter((array) $deployment->getProcessedObjectsIds($assocType))) : [];
+        $imported = array_filter($ids, fn ($id) => (bool) ($assocType === Application::ASSOC_TYPE_ISSUE ? Repo::issue()->get((int) $id) : Repo::submission()->get((int) $id)));
         if (!$imported) {
             fwrite(STDERR, $output . "\n");
             throw new RuntimeException('Native import failed for ' . basename($file));
@@ -1211,7 +1226,7 @@ class DemoSeedTool extends CommandLineTool
         }
     }
 
-    protected function buildIssuesXml(array $issues): DOMDocument
+    protected function buildIssuesXml(array $issues, bool $withArticles = true): DOMDocument
     {
         [$doc, $root] = $this->newDocument('issues');
         foreach ($issues as $issueData) {
@@ -1252,9 +1267,11 @@ class DemoSeedTool extends CommandLineTool
                 }
             }
 
-            $articles = $this->el($doc, $issue, 'articles');
-            foreach ($issueData['articles'] as $seq => $articleData) {
-                $this->buildArticle($doc, $articles, $articleData, $issueData, $seq);
+            $articles = $this->el($doc, $issue, 'articles'); // required, may be empty
+            if ($withArticles) {
+                foreach ($issueData['articles'] as $seq => $articleData) {
+                    $this->buildArticle($doc, $articles, $articleData, $issueData, $seq);
+                }
             }
         }
         return $doc;
