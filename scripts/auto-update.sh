@@ -50,8 +50,11 @@ if ! git fetch --quiet origin "$BRANCH" 2>"$SNAP/.fetch.err"; then
 fi
 LOCAL="$(git rev-parse HEAD)"
 REMOTE="$(git rev-parse FETCH_HEAD)"
+# the last revision deploy.sh finished; a failed deploy is retried next time
+DEPLOYED_FILE="$SNAP/.deployed-revision"
+DEPLOYED="$(cat "$DEPLOYED_FILE" 2>/dev/null || true)"
 
-if [ "$LOCAL" = "$REMOTE" ] && [ "$FORCE" != 1 ]; then
+if [ "$LOCAL" = "$REMOTE" ] && [ "$FORCE" != 1 ] && { [ -z "$DEPLOYED" ] || [ "$DEPLOYED" = "$LOCAL" ]; }; then
 	exit 0
 fi
 
@@ -69,12 +72,17 @@ if [ "$LOCAL" != "$REMOTE" ] && ! git merge-base --is-ancestor "$LOCAL" "$REMOTE
 fi
 
 echo
-echo "===== $(stamp) update $(git rev-parse --short "$LOCAL") → $(git rev-parse --short "$REMOTE")"
-git log --oneline "$LOCAL..$REMOTE" | sed 's/^/    /'
-git merge --ff-only --quiet "$REMOTE" || { echo "$(stamp) fast-forward failed"; exit 1; }
+if [ "$LOCAL" != "$REMOTE" ]; then
+	echo "===== $(stamp) update $(git rev-parse --short "$LOCAL") → $(git rev-parse --short "$REMOTE")"
+	git log --oneline "$LOCAL..$REMOTE" | sed 's/^/    /'
+	git merge --ff-only --quiet "$REMOTE" || { echo "$(stamp) fast-forward failed"; exit 1; }
+else
+	echo "===== $(stamp) deploy $(git rev-parse --short "$LOCAL") again (the last deploy did not finish)"
+fi
 
 # deploy.sh from the new revision; its own lock-free steps run under our lock
 if NO_COLOR=1 bash "$REPO_DIR/scripts/deploy.sh" "$OJS_ARG" "${DEPLOY_ARGS[@]}"; then
+	git rev-parse HEAD > "$DEPLOYED_FILE"
 	echo "===== $(stamp) done"
 else
 	echo "===== $(stamp) deploy.sh FAILED (exit $?) — the code is updated, the site may be half-deployed; see above"
