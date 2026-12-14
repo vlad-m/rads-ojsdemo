@@ -1,0 +1,25 @@
+# Demo installation: the journal's pages may be indexed, its fictional
+# articles may not (they carry Google Scholar metadata). Article pages and
+# files also send "X-Robots-Tag: noindex"; written by harden.sh --index-pages.
+User-agent: TelegramBot
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: WhatsApp
+User-agent: Slackbot-LinkExpanding
+User-agent: Discordbot
+User-agent: vkShare
+User-agent: SkypeUriPreview
+Allow: /
+
+User-agent: *
+Disallow: /index.php/*/article/
+Disallow: /index.php/*/search
+Disallow: /index.php/*/login
+Disallow: /index.php/*/user/
+Disallow: /index.php/*/submission
+Disallow: /index.php/*/notification
+Disallow: /index.php/*/sitemap
+Disallow: /index.php/*/$$$call$$$/
+Disallow: /index.php/*/api/

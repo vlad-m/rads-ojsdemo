@@ -322,7 +322,24 @@ class AcademicJournalThemePlugin extends ThemePlugin
             'sr_Cyrl' => 'sr_RS', 'mk' => 'mk_MK', 'sq' => 'sq_AL', 'mn' => 'mn_MN', 'hy' => 'hy_AM', 'ka' => 'ka_GE', 'tg' => 'tg_TJ',
         ][$l] ?? str_replace('-', '_', $l);
 
+        // the page's own address in the current language, built like OJS's
+        // hreflang links, so the variants of a URL (/nj, /nj/ru, /nj/ru/index)
+        // count as one page
+        $router = $request->getRouter();
         $url = preg_replace('/\?.*$/', '', $request->getRequestUrl());
+        if ($router instanceof \PKP\core\PKPPageRouter) {
+            $url = $router->url($request, null, $router->getRequestedPage($request), $router->getRequestedOp($request), $router->getRequestedArgs($request), urlLocaleForPage: $locale);
+            $url = preg_replace('#(?:/index)+$#', '', $url);
+            // OJS's hreflang links end in "/index"; give them the canonical form
+            $alternate = fn (string $l = '') => preg_replace('#(?:/index)+$#', '', $router->url($request, null, $router->getRequestedPage($request), $router->getRequestedOp($request), $router->getRequestedArgs($request), urlLocaleForPage: $l));
+            $supported = (array) $context->getSupportedLocales();
+            if (count($supported) > 1) {
+                foreach ($supported as $l) {
+                    $templateMgr->addHeader("language-{$l}", "<link rel='alternate' hreflang='" . \PKP\i18n\LocaleConversion::toBcp47($l) . "' href='" . htmlspecialchars($alternate($l), ENT_QUOTES) . "' />");
+                }
+                $templateMgr->addHeader('language-xdefault', "<link rel='alternate' hreflang='x-default' href='" . htmlspecialchars($alternate(), ENT_QUOTES) . "' />");
+            }
+        }
         $description = $short($description);
         $tags = [
             ['name', 'description', $description],
@@ -355,7 +372,7 @@ class AcademicJournalThemePlugin extends ThemePlugin
             $tags[] = ['name', 'twitter:image', $image[0]];
         }
         $e = fn ($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
-        return implode("\n", array_map(fn ($t) => "<meta {$t[0]}=\"{$e($t[1])}\" content=\"{$e($t[2])}\" />", $tags));
+        return '<link rel="canonical" href="' . $e($url) . "\" />\n" . implode("\n", array_map(fn ($t) => "<meta {$t[0]}=\"{$e($t[1])}\" content=\"{$e($t[2])}\" />", $tags));
     }
 
     /**

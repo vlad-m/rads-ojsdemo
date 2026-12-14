@@ -112,16 +112,19 @@ step "Cache"
 clear_cache
 ok "compiled templates and CSS cleared"
 
-if [ "$HARDEN" = 1 ]; then
-	"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply --noindex
-elif grep -q 'rads-ojsdemo hardening' "$OJS_DIR/.htaccess" 2>/dev/null; then
-	# hardened earlier: bring the rules up to date with the same choice
-	# about search engines (robots.txt written by harden.sh --noindex)
-	if grep -q '^# Demo installation' "$OJS_DIR/robots.txt" 2>/dev/null; then
-		"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply --noindex
-	else
-		"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply
-	fi
+# Search engines: journal.json "searchIndexing" — "none" (default: the whole
+# demo is kept out), "pages" (journal pages indexed, fictional articles not),
+# "all"
+INDEXING="$("$PHP" -r '$j = json_decode(file_get_contents($argv[1]), true); echo $j["journal"]["searchIndexing"] ?? "none";' "$REPO_DIR/seed/content/journal.json")"
+case "$INDEXING" in
+	pages) INDEX_FLAG=--index-pages ;;
+	all) INDEX_FLAG='' ;;
+	*) INDEX_FLAG=--noindex ;;
+esac
+if [ "$HARDEN" = 1 ] || grep -q 'rads-ojsdemo hardening' "$OJS_DIR/.htaccess" 2>/dev/null; then
+	# a site hardened earlier is brought up to date on every run
+	# shellcheck disable=SC2086
+	"$REPO_DIR/scripts/harden.sh" "$OJS_DIR" --apply $INDEX_FLAG
 fi
 
 if [ "$SNAPSHOT" = 1 ]; then

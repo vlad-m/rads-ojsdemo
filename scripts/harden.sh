@@ -8,6 +8,10 @@
 # Options:
 #   --apply        write .htaccess files, fix permissions, tune config.inc.php
 #   --noindex      keep the site out of search engines (robots.txt + X-Robots-Tag)
+#   --index-pages  let search engines index the journal's pages but not the
+#                  articles and their files, nor search, login and user pages
+#                  (for a demo with fictional articles: keeps them out of
+#                  Google Scholar)
 #   --lock-code    make OJS code read-only (chmod a-w) except cache/ and public/;
 #                  use --unlock-code before updating OJS or redeploying plugins
 #   --unlock-code  restore owner write permission on the code
@@ -17,11 +21,12 @@
 # shellcheck source=lib/common.sh
 source "$(dirname "$0")/lib/common.sh"
 
-APPLY=0; NOINDEX=0; LOCK=0; UNLOCK=0; ARGS=()
+APPLY=0; NOINDEX=0; INDEXPAGES=0; LOCK=0; UNLOCK=0; ARGS=()
 for arg in "$@"; do
 	case "$arg" in
 		--apply) APPLY=1 ;;
 		--noindex) NOINDEX=1 ;;
+		--index-pages) INDEXPAGES=1 ;;
 		--lock-code) LOCK=1 ;;
 		--unlock-code) UNLOCK=1 ;;
 		-h|--help) sed -n '2,18p' "$0"; exit 0 ;;
@@ -30,6 +35,7 @@ for arg in "$@"; do
 	esac
 done
 require_ojs "${ARGS[0]:-}"
+[ "$NOINDEX" = 1 ] && [ "$INDEXPAGES" = 1 ] && die "--noindex and --index-pages exclude each other."
 TS="$(date +%Y%m%d%H%M%S)"
 ISSUES=0
 issue() { fail "$*"; ISSUES=$((ISSUES + 1)); }
@@ -43,6 +49,9 @@ install_block() {
 	block="$(cat "$template")"
 	if [ "$NOINDEX" = 1 ]; then
 		block="${block//#NOINDEX# /}"
+	fi
+	if [ "$INDEXPAGES" = 1 ]; then
+		block="${block//#NOINDEXART# /}"
 	fi
 	if [ "$HTTPS" = 1 ]; then
 		block="${block//#HSTS# /}"
@@ -89,11 +98,24 @@ else
 	done
 fi
 
-if [ "$NOINDEX" = 1 ] && [ "$APPLY" = 1 ]; then
-	if ! cmp -s "$REPO_DIR/security/robots-noindex.txt" "$OJS_DIR/robots.txt"; then
+# robots.txt and the demo plugin's robots meta tag follow the chosen mode
+if [ "$APPLY" = 1 ]; then
+	ROBOTS=''
+	[ "$NOINDEX" = 1 ] && ROBOTS="$REPO_DIR/security/robots-noindex.txt" && MODE=none
+	[ "$INDEXPAGES" = 1 ] && ROBOTS="$REPO_DIR/security/robots-index-pages.txt" && MODE=pages
+	if [ -n "$ROBOTS" ] && ! cmp -s "$ROBOTS" "$OJS_DIR/robots.txt"; then
 		backup "$OJS_DIR/robots.txt"
-		cp "$REPO_DIR/security/robots-noindex.txt" "$OJS_DIR/robots.txt"
-		ok "robots.txt: Disallow all (demo site)"
+		cp "$ROBOTS" "$OJS_DIR/robots.txt"
+		ok "robots.txt: $( [ "$MODE" = none ] && echo 'Disallow all (demo site)' || echo 'journal pages indexed, articles not')"
+	fi
+	if [ -z "$ROBOTS" ] && grep -q '^# Demo installation' "$OJS_DIR/robots.txt" 2>/dev/null; then
+		backup "$OJS_DIR/robots.txt"
+		rm -f "$OJS_DIR/robots.txt"
+		ok "robots.txt of the demo removed: the whole site may be indexed"
+		MODE=all
+	fi
+	if [ -n "${MODE:-}" ] && [ -n "$(cfg demo enabled)" ] && [ "$(cfg demo robots)" != "$MODE" ]; then
+		cfg_set demo robots "$MODE"
 	fi
 fi
 

@@ -318,7 +318,18 @@ HTML;
         $templateMgr->addJavaScript('demoModeConfig', 'window.ojsDemoMode = ' . json_encode($config, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) . ';', ['inline' => true, 'contexts' => $contexts]);
         $templateMgr->addJavaScript('demoMode', $baseUrl . '/js/demoMode.js', ['contexts' => $contexts]);
         $templateMgr->addStyleSheet('demoMode', $baseUrl . '/css/demoMode.css', ['contexts' => $contexts]);
-        $templateMgr->addHeader('demoModeRobots', '<meta name="robots" content="noindex, nofollow">', ['contexts' => $contexts]);
+        // [demo] robots: "none" (default) keeps every page out of search
+        // engines; "pages" only the articles (fictional, with Google Scholar
+        // metadata) and pages without content of their own; "all" none
+        $robots = (string) Config::getVar('demo', 'robots', 'none');
+        $page = (string) $request->getRequestedPage();
+        $private = ['article', 'search', 'login', 'user', 'submission', 'submissions', 'dashboard', 'notification', 'management', 'workflow', 'reviewer', 'authorDashboard', 'stats', 'admin', 'decision', 'invitation'];
+        if ($robots === 'none' || ($robots === 'pages' && in_array($page, $private, true))) {
+            $templateMgr->addHeader('demoModeRobots', '<meta name="robots" content="noindex, nofollow">', ['contexts' => $contexts]);
+        } elseif ($robots === 'pages') {
+            // backend pages are never for search engines
+            $templateMgr->addHeader('demoModeRobots', '<meta name="robots" content="noindex, nofollow">', ['contexts' => ['backend']]);
+        }
 
         return Hook::CONTINUE;
     }

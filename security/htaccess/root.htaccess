@@ -23,6 +23,11 @@ ServerSignature Off
 	Header always unset X-Powered-By
 	Header unset X-Powered-By
 	#NOINDEX# Header always set X-Robots-Tag "noindex, nofollow"
+	# Journal pages indexed, articles and their files (and search, login, user
+	# pages) not: the demo's fictional articles stay out of Google Scholar
+	#NOINDEXART# <If "%{REQUEST_URI} =~ m#^/index\.php/[^/]+/(?:[a-z]{2}(?:_[A-Za-z]+)?/)?(?:article|search|login|user|submission|notification)(?:/|$)#">
+	#NOINDEXART# 	Header always set X-Robots-Tag "noindex, nofollow"
+	#NOINDEXART# </If>
 </IfModule>
 
 # --- Sensitive files ---------------------------------------------------------
@@ -54,6 +59,7 @@ ServerSignature Off
 	RewriteRule ^(lib/pkp/lib/vendor|plugins/[^/]+/[^/]+/(lib/)?vendor)/.*\.(json|lock|md|txt|xml|dist|neon|yml|yaml)$ - [F,L,NC]
 	# A site kept out of search engines needs no sitemap
 	#NOINDEX# RewriteRule ^index\.php/[^/]+/sitemap$ - [R=404,L]
+	#NOINDEXART# RewriteRule ^index\.php/[^/]+/sitemap$ - [R=404,L]
 
 	# Only index.php may be executed. Everything else ending in a PHP-like
 	# extension (incl. uploaded web shells) is refused.
