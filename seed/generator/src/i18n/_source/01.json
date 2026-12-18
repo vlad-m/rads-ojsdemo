@@ -108,8 +108,8 @@
   "ru": "Установка OJS · Регистрация DOI · Дизайн журнала"
  },
  "journal.doiNote": {
-  "en": "<h3>DOI</h3><p>Articles in this demo journal carry test DOIs with the prefix 10.5555, which Crossref reserves for examples: these DOIs are not registered and do not resolve. In a real journal, RADS registers DOIs for articles and issues so that readers always reach the current page of the publication.</p>",
-  "ru": "<h3>DOI</h3><p>Статьи этого демо-журнала снабжены тестовыми DOI с префиксом 10.5555, который Crossref резервирует для примеров: такие DOI не зарегистрированы и не открываются. В настоящем журнале РАЦС регистрирует DOI статей и выпусков, и по ним читатель всегда попадает на актуальную страницу публикации.</p>"
+  "en": "<h3>DOI</h3><p>Articles in this demo journal carry test DOIs with the prefix 10.33833: these DOIs are not registered and do not resolve. In a real journal, RADS registers DOIs for articles and issues so that readers always reach the current page of the publication.</p>",
+  "ru": "<h3>DOI</h3><p>Статьи этого демо-журнала снабжены тестовыми DOI с префиксом 10.33833: такие DOI не зарегистрированы и не открываются. В настоящем журнале РАЦС регистрирует DOI статей и выпусков, и по ним читатель всегда попадает на актуальную страницу публикации.</p>"
  },
  "sections.ART.title": {
   "en": "Research Articles",

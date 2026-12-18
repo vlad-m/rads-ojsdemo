@@ -682,25 +682,25 @@
       }
     },
     "doiNote": {
-      "ru": "<h3>DOI</h3><p>Статьи этого демо-журнала снабжены тестовыми DOI с префиксом 10.5555, который Crossref резервирует для примеров: такие DOI не зарегистрированы и не открываются. В настоящем журнале РАЦС регистрирует DOI статей и выпусков, и по ним читатель всегда попадает на актуальную страницу публикации.</p>",
-      "en": "<h3>DOI</h3><p>Articles in this demo journal carry test DOIs with the prefix 10.5555, which Crossref reserves for examples: these DOIs are not registered and do not resolve. In a real journal, RADS registers DOIs for articles and issues so that readers always reach the current page of the publication.</p>",
-      "es": "<h3>DOI</h3><p>Los artículos de esta revista de demostración llevan DOI de prueba con el prefijo 10.5555, que Crossref reserva para ejemplos: estos DOI no están registrados y no se resuelven. En una revista real, RADS registra los DOI de artículos y números para que los lectores lleguen siempre a la página actual de la publicación.</p>",
-      "fr": "<h3>DOI</h3><p>Les articles de cette revue de démonstration portent des DOI de test avec le préfixe 10.5555, que Crossref réserve aux exemples : ces DOI ne sont pas enregistrés et ne sont pas résolus. Dans une vraie revue, RADS enregistre les DOI des articles et des numéros afin que les lecteurs accèdent toujours à la page à jour de la publication.</p>",
-      "el": "<h3>DOI</h3><p>Τα άρθρα αυτού του επιδεικτικού περιοδικού φέρουν δοκιμαστικά DOI με το πρόθεμα 10.5555, το οποίο η Crossref έχει δεσμεύσει για παραδείγματα: τα DOI αυτά δεν είναι καταχωρισμένα και δεν ανοίγουν. Σε ένα πραγματικό περιοδικό, η RADS καταχωρίζει DOI για άρθρα και τεύχη, ώστε ο αναγνώστης να καταλήγει πάντα στην τρέχουσα σελίδα της δημοσίευσης.</p>",
-      "it": "<h3>DOI</h3><p>Gli articoli di questa rivista dimostrativa riportano DOI di prova con il prefisso 10.5555, che Crossref riserva agli esempi: questi DOI non sono registrati e non si risolvono. In una rivista reale, RADS registra i DOI di articoli e fascicoli, così che i lettori arrivino sempre alla pagina aggiornata della pubblicazione.</p>",
-      "pt": "<h3>DOI</h3><p>Os artigos desta revista de demonstração têm DOI de teste com o prefixo 10.5555, que a Crossref reserva para exemplos: estes DOI não estão registados e não são resolvidos. Numa revista real, a RADS regista os DOI dos artigos e dos números, para que os leitores cheguem sempre à página atual da publicação.</p>",
-      "zh_Hans": "<h3>DOI</h3><p>本演示期刊中的文章使用前缀为 10.5555 的测试 DOI，该前缀由 Crossref 专门保留用于示例：这些 DOI 并未注册，也无法解析。在真实期刊中，RADS 会为文章和期次注册 DOI，确保读者始终能够访问出版物的最新页面。</p>",
-      "kk": "<h3>DOI</h3><p>Бұл демо-журналдың мақалаларына 10.5555 префиксі бар сынақ DOI берілген, бұл префиксті Crossref мысалдар үшін резервтеген: мұндай DOI тіркелмеген және ашылмайды. Нақты журналда RADS мақалалар мен нөмірлердің DOI-ын тіркейді, сондықтан оқырман әрдайым жарияланымның өзекті бетіне өтеді.</p>",
-      "az": "<h3>DOI</h3><p>Bu demo jurnalın məqalələrinə Crossref-in nümunələr üçün ayırdığı 10.5555 prefiksli test DOI-ləri verilib: bu DOI-lər qeydiyyatdan keçməyib və açılmır. Real jurnalda RADS məqalələr və buraxılışlar üçün DOI qeydiyyatını həyata keçirir ki, oxucu həmişə nəşrin aktual səhifəsinə düşsün.</p>",
-      "uz_Latn": "<h3>DOI</h3><p>Ushbu demo jurnal maqolalariga 10.5555 prefiksli test DOI berilgan, bu prefiksni Crossref misollar uchun ajratgan: bunday DOI roʻyxatdan oʻtkazilmagan va ochilmaydi. Haqiqiy jurnalda RADS maqolalar va sonlar uchun DOI roʻyxatdan oʻtkazadi, shunda oʻquvchi doim nashrning dolzarb sahifasiga kiradi.</p>",
-      "ky": "<h3>DOI</h3><p>Бул демо журналдын макалаларына 10.5555 префикси бар тесттик DOI берилген, бул префиксти Crossref мисалдар үчүн резервдеген: мындай DOI катталган эмес жана ачылбайт. Чыныгы журналда RADS макалалардын жана сандардын DOI-ын каттайт, ошондуктан окурман ар дайым басылманын актуалдуу барагына түшөт.</p>",
-      "sr_Cyrl": "<h3>DOI</h3><p>Чланци у овом демо-часопису имају тестне DOI ознаке са префиксом 10.5555, који Crossref резервише за примере: ове DOI ознаке нису регистроване и не отварају се. У правом часопису RADS региструје DOI ознаке чланака и бројева, тако да читалац увек стиже на актуелну страницу публикације.</p>",
-      "mk": "<h3>DOI</h3><p>Статиите во ова демо-списание имаат тест DOI со префиксот 10.5555, кој Crossref го резервира за примери: овие DOI не се регистрирани и не се отвораат. Во вистинско списание RADS ги регистрира DOI на статиите и броевите, за читателот секогаш да стигне до актуелната страница на публикацијата.</p>",
-      "sq": "<h3>DOI</h3><p>Artikujt e kësaj reviste demonstruese kanë DOI testuese me prefiksin 10.5555, të cilin Crossref e rezervon për shembuj: këto DOI nuk janë të regjistruara dhe nuk hapen. Në një revistë të vërtetë, RADS regjistron DOI për artikujt dhe numrat, që lexuesi të arrijë gjithmonë në faqen aktuale të botimit.</p>",
-      "mn": "<h3>DOI</h3><p>Энэхүү демо сэтгүүлийн өгүүллүүдэд 10.5555 угтвартай туршилтын DOI олгосон бөгөөд энэ угтварыг Crossref жишээнд зориулан нөөцөлсөн: эдгээр DOI бүртгэгдээгүй тул нээгдэхгүй. Бодит сэтгүүлд RADS өгүүлэл болон дугаарын DOI-г бүртгүүлдэг тул уншигч үргэлж нийтлэлийн одоогийн хуудсанд очдог.</p>",
-      "hy": "<h3>DOI</h3><p>Այս ցուցադրական հանդեսի հոդվածներն ունեն 10.5555 նախածանցով թեստային DOI-ներ. այդ նախածանցը Crossref-ը վերապահել է օրինակների համար, ուստի այդ DOI-ները գրանցված չեն և չեն բացվում։ Իրական հանդեսում RADS-ը գրանցում է հոդվածների և համարների DOI-ները, որպեսզի ընթերցողը միշտ հայտնվի հրապարակման արդիական էջում։</p>",
-      "ka": "<h3>DOI</h3><p>ამ სადემონსტრაციო ჟურნალის სტატიებს აქვს სატესტო DOI-ები 10.5555 პრეფიქსით, რომელსაც Crossref მაგალითებისთვის იტოვებს: ეს DOI-ები დარეგისტრირებული არ არის და არ იხსნება. რეალურ ჟურნალში RADS არეგისტრირებს სტატიებისა და ნომრების DOI-ებს, რათა მკითხველი ყოველთვის პუბლიკაციის აქტუალურ გვერდზე მოხვდეს.</p>",
-      "tg": "<h3>DOI</h3><p>Мақолаҳои ин маҷаллаи намоишӣ DOI-ҳои озмоишӣ бо префикси 10.5555 доранд, ки Crossref онро барои мисолҳо ҷудо кардааст: ин DOI-ҳо ба қайд гирифта нашудаанд ва кушода намешаванд. Дар маҷаллаи воқеӣ RADS барои мақолаҳо ва шумораҳо DOI ба қайд мегирад, то хонандагон ҳамеша ба саҳифаи ҷории нашрия бирасанд.</p>"
+      "ru": "<h3>DOI</h3><p>Статьи этого демо-журнала снабжены тестовыми DOI с префиксом 10.33833: такие DOI не зарегистрированы и не открываются. В настоящем журнале РАЦС регистрирует DOI статей и выпусков, и по ним читатель всегда попадает на актуальную страницу публикации.</p>",
+      "en": "<h3>DOI</h3><p>Articles in this demo journal carry test DOIs with the prefix 10.33833: these DOIs are not registered and do not resolve. In a real journal, RADS registers DOIs for articles and issues so that readers always reach the current page of the publication.</p>",
+      "es": "<h3>DOI</h3><p>Los artículos de esta revista de demostración llevan DOI de prueba con el prefijo 10.33833: estos DOI no están registrados y no se resuelven. En una revista real, RADS registra los DOI de artículos y números para que los lectores lleguen siempre a la página actual de la publicación.</p>",
+      "fr": "<h3>DOI</h3><p>Les articles de cette revue de démonstration portent des DOI de test avec le préfixe 10.33833 : ces DOI ne sont pas enregistrés et ne sont pas résolus. Dans une vraie revue, RADS enregistre les DOI des articles et des numéros afin que les lecteurs accèdent toujours à la page à jour de la publication.</p>",
+      "el": "<h3>DOI</h3><p>Τα άρθρα αυτού του επιδεικτικού περιοδικού φέρουν δοκιμαστικά DOI με το πρόθεμα 10.33833: τα DOI αυτά δεν είναι καταχωρισμένα και δεν ανοίγουν. Σε ένα πραγματικό περιοδικό, η RADS καταχωρίζει DOI για άρθρα και τεύχη, ώστε ο αναγνώστης να καταλήγει πάντα στην τρέχουσα σελίδα της δημοσίευσης.</p>",
+      "it": "<h3>DOI</h3><p>Gli articoli di questa rivista dimostrativa riportano DOI di prova con il prefisso 10.33833: questi DOI non sono registrati e non si risolvono. In una rivista reale, RADS registra i DOI di articoli e fascicoli, così che i lettori arrivino sempre alla pagina aggiornata della pubblicazione.</p>",
+      "pt": "<h3>DOI</h3><p>Os artigos desta revista de demonstração têm DOI de teste com o prefixo 10.33833: estes DOI não estão registados e não são resolvidos. Numa revista real, a RADS regista os DOI dos artigos e dos números, para que os leitores cheguem sempre à página atual da publicação.</p>",
+      "zh_Hans": "<h3>DOI</h3><p>本演示期刊中的文章使用前缀为 10.33833 的测试 DOI：这些 DOI 并未注册，也无法解析。在真实期刊中，RADS 会为文章和期次注册 DOI，确保读者始终能够访问出版物的最新页面。</p>",
+      "kk": "<h3>DOI</h3><p>Бұл демо-журналдың мақалаларына 10.33833 префиксі бар сынақ DOI берілген: мұндай DOI тіркелмеген және ашылмайды. Нақты журналда RADS мақалалар мен нөмірлердің DOI-ын тіркейді, сондықтан оқырман әрдайым жарияланымның өзекті бетіне өтеді.</p>",
+      "az": "<h3>DOI</h3><p>Bu demo jurnalın məqalələrinə 10.33833 prefiksli test DOI-ləri verilib: bu DOI-lər qeydiyyatdan keçməyib və açılmır. Real jurnalda RADS məqalələr və buraxılışlar üçün DOI qeydiyyatını həyata keçirir ki, oxucu həmişə nəşrin aktual səhifəsinə düşsün.</p>",
+      "uz_Latn": "<h3>DOI</h3><p>Ushbu demo jurnal maqolalariga 10.33833 prefiksli test DOI berilgan: bunday DOI roʻyxatdan oʻtkazilmagan va ochilmaydi. Haqiqiy jurnalda RADS maqolalar va sonlar uchun DOI roʻyxatdan oʻtkazadi, shunda oʻquvchi doim nashrning dolzarb sahifasiga kiradi.</p>",
+      "ky": "<h3>DOI</h3><p>Бул демо журналдын макалаларына 10.33833 префикси бар тесттик DOI берилген: мындай DOI катталган эмес жана ачылбайт. Чыныгы журналда RADS макалалардын жана сандардын DOI-ын каттайт, ошондуктан окурман ар дайым басылманын актуалдуу барагына түшөт.</p>",
+      "sr_Cyrl": "<h3>DOI</h3><p>Чланци у овом демо-часопису имају тестне DOI ознаке са префиксом 10.33833: ове DOI ознаке нису регистроване и не отварају се. У правом часопису RADS региструје DOI ознаке чланака и бројева, тако да читалац увек стиже на актуелну страницу публикације.</p>",
+      "mk": "<h3>DOI</h3><p>Статиите во ова демо-списание имаат тест DOI со префиксот 10.33833: овие DOI не се регистрирани и не се отвораат. Во вистинско списание RADS ги регистрира DOI на статиите и броевите, за читателот секогаш да стигне до актуелната страница на публикацијата.</p>",
+      "sq": "<h3>DOI</h3><p>Artikujt e kësaj reviste demonstruese kanë DOI testuese me prefiksin 10.33833: këto DOI nuk janë të regjistruara dhe nuk hapen. Në një revistë të vërtetë, RADS regjistron DOI për artikujt dhe numrat, që lexuesi të arrijë gjithmonë në faqen aktuale të botimit.</p>",
+      "mn": "<h3>DOI</h3><p>Энэхүү демо сэтгүүлийн өгүүллүүдэд 10.33833 угтвартай туршилтын DOI олгосон: эдгээр DOI бүртгэгдээгүй тул нээгдэхгүй. Бодит сэтгүүлд RADS өгүүлэл болон дугаарын DOI-г бүртгүүлдэг тул уншигч үргэлж нийтлэлийн одоогийн хуудсанд очдог.</p>",
+      "hy": "<h3>DOI</h3><p>Այս ցուցադրական հանդեսի հոդվածներն ունեն 10.33833 նախածանցով թեստային DOI-ներ. այդ DOI-ները գրանցված չեն և չեն բացվում։ Իրական հանդեսում RADS-ը գրանցում է հոդվածների և համարների DOI-ները, որպեսզի ընթերցողը միշտ հայտնվի հրապարակման արդիական էջում։</p>",
+      "ka": "<h3>DOI</h3><p>ამ სადემონსტრაციო ჟურნალის სტატიებს აქვს სატესტო DOI-ები 10.33833 პრეფიქსით: ეს DOI-ები დარეგისტრირებული არ არის და არ იხსნება. რეალურ ჟურნალში RADS არეგისტრირებს სტატიებისა და ნომრების DOI-ებს, რათა მკითხველი ყოველთვის პუბლიკაციის აქტუალურ გვერდზე მოხვდეს.</p>",
+      "tg": "<h3>DOI</h3><p>Мақолаҳои ин маҷаллаи намоишӣ DOI-ҳои озмоишӣ бо префикси 10.33833 доранд: ин DOI-ҳо ба қайд гирифта нашудаанд ва кушода намешаванд. Дар маҷаллаи воқеӣ RADS барои мақолаҳо ва шумораҳо DOI ба қайд мегирад, то хонандагон ҳамеша ба саҳифаи ҷории нашрия бирасанд.</p>"
     },
     "searchIndexing": "pages",
     "contentLocales": [
@@ -2424,7 +2424,7 @@
             "ka": "ინტერდისციპლინური კვლევების ხელშეწყობის ფონდი „ჰორიზონტი“",
             "tg": "Фонди дастгирии тадқиқоти байнисоҳавии «Горизонт»"
           },
-          "doi": "10.5555/rads-demo.v1i1.01"
+          "doi": "10.33833/rads-demo.v1i1.01"
         },
         {
           "slug": "v1n1-02-air-quality-sensors",
@@ -2820,7 +2820,7 @@
             "ka": "xml/v1n1-02-air-quality-sensors.ka.xml",
             "tg": "xml/v1n1-02-air-quality-sensors.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i1.02"
+          "doi": "10.33833/rads-demo.v1i1.02"
         },
         {
           "slug": "v1n1-03-remote-work-labour",
@@ -3217,7 +3217,7 @@
             "ka": "xml/v1n1-03-remote-work-labour.ka.xml",
             "tg": "xml/v1n1-03-remote-work-labour.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i1.03"
+          "doi": "10.33833/rads-demo.v1i1.03"
         },
         {
           "slug": "v1n1-04-peatland-carbon",
@@ -3634,7 +3634,7 @@
             "ka": "xml/v1n1-04-peatland-carbon.ka.xml",
             "tg": "xml/v1n1-04-peatland-carbon.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i1.04"
+          "doi": "10.33833/rads-demo.v1i1.04"
         },
         {
           "slug": "v1n1-05-digital-economy-neologisms",
@@ -3961,7 +3961,7 @@
             "ka": "xml/v1n1-05-digital-economy-neologisms.ka.xml",
             "tg": "xml/v1n1-05-digital-economy-neologisms.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i1.05"
+          "doi": "10.33833/rads-demo.v1i1.05"
         }
       ]
     },
@@ -4538,7 +4538,7 @@
             "ka": "ინტერდისციპლინური კვლევების ხელშეწყობის ფონდი „ჰორიზონტი“",
             "tg": "Фонди дастгирии тадқиқоти байнисоҳавии «Горизонт»"
           },
-          "doi": "10.5555/rads-demo.v1i2.01"
+          "doi": "10.33833/rads-demo.v1i2.01"
         },
         {
           "slug": "v1n2-02-adaptive-courses",
@@ -4934,7 +4934,7 @@
             "ka": "xml/v1n2-02-adaptive-courses.ka.xml",
             "tg": "xml/v1n2-02-adaptive-courses.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i2.02"
+          "doi": "10.33833/rads-demo.v1i2.02"
         },
         {
           "slug": "v1n2-03-telemedicine-older-adults",
@@ -5399,7 +5399,7 @@
             "ka": "xml/v1n2-03-telemedicine-older-adults.ka.xml",
             "tg": "xml/v1n2-03-telemedicine-older-adults.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i2.03"
+          "doi": "10.33833/rads-demo.v1i2.03"
         },
         {
           "slug": "v1n2-04-computing-centres-history",
@@ -5729,7 +5729,7 @@
             "ka": "xml/v1n2-04-computing-centres-history.ka.xml",
             "tg": "xml/v1n2-04-computing-centres-history.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i2.04"
+          "doi": "10.33833/rads-demo.v1i2.04"
         },
         {
           "slug": "v1n2-05-greywater-reuse",
@@ -6124,7 +6124,7 @@
             "ka": "xml/v1n2-05-greywater-reuse.ka.xml",
             "tg": "xml/v1n2-05-greywater-reuse.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v1i2.05"
+          "doi": "10.33833/rads-demo.v1i2.05"
         }
       ]
     },
@@ -6750,7 +6750,7 @@
             "ka": "xml/v2n1-01-transit-housing-prices.ka.xml",
             "tg": "xml/v2n1-01-transit-housing-prices.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v2i1.01"
+          "doi": "10.33833/rads-demo.v2i1.01"
         },
         {
           "slug": "v2n1-02-machine-generated-abstracts",
@@ -7215,7 +7215,7 @@
             "ka": "xml/v2n1-02-machine-generated-abstracts.ka.xml",
             "tg": "xml/v2n1-02-machine-generated-abstracts.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v2i1.02"
+          "doi": "10.33833/rads-demo.v2i1.02"
         },
         {
           "slug": "v2n1-03-circular-economy-sme",
@@ -7612,7 +7612,7 @@
             "ka": "xml/v2n1-03-circular-economy-sme.ka.xml",
             "tg": "xml/v2n1-03-circular-economy-sme.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v2i1.03"
+          "doi": "10.33833/rads-demo.v2i1.03"
         },
         {
           "slug": "v2n1-04-urban-soil-microbiome",
@@ -8007,7 +8007,7 @@
             "ka": "xml/v2n1-04-urban-soil-microbiome.ka.xml",
             "tg": "xml/v2n1-04-urban-soil-microbiome.tg.xml"
           },
-          "doi": "10.5555/rads-demo.v2i1.04"
+          "doi": "10.33833/rads-demo.v2i1.04"
         }
       ]
     }

@@ -237,10 +237,10 @@ class DemoSeedTool extends CommandLineTool
             'citations' => 'request',
             'defaultReviewMode' => ReviewAssignment::SUBMISSION_REVIEW_METHOD_DOUBLEANONYMOUS,
             'themePluginPath' => 'academicJournal',
-            // test DOIs (prefix 10.5555, reserved by Crossref for examples), set from journal.json
+            // demo DOIs with the RADS prefix (never deposited), set from journal.json
             'enableDois' => true,
             'enabledDoiTypes' => ['publication'],
-            'doiPrefix' => '10.5555',
+            'doiPrefix' => '10.33833',
             'doiSuffixType' => 'default',
             'doiCreationTime' => 'neverCreationTime',
         ];

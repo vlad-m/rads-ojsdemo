@@ -70,9 +70,9 @@ def main():
     for iss in meta["issues"]:
         arts = groups[iss.pop("articlesFile")]
         iss["articles"] = [clean(a, True) for a in arts]
-        # test DOIs: 10.5555 is the prefix Crossref reserves for examples
+        # demo DOIs with the RADS prefix; they are not registered
         for seq, art in enumerate(iss["articles"], 1):
-            art["doi"] = f"10.5555/rads-demo.v{iss['volume']}i{iss['number']}.{seq:02d}"
+            art["doi"] = f"10.33833/rads-demo.v{iss['volume']}i{iss['number']}.{seq:02d}"
         base = os.path.splitext(iss["cover"] if isinstance(iss["cover"], str) else f"covers/v{iss['volume']}n{iss['number']}")[0]
         iss["cover"] = {l: f"{base}.{l}.jpg" for l in locales}
         issues.append(iss)
