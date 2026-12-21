@@ -112,7 +112,35 @@ while (($line = gzgets($in)) !== false) {
 gzrewind($in);
 gzgets($in);
 
-$pdo->beginTransaction();
+// Lock every table before changing anything. The site keeps answering requests
+// during a reset, and taking the locks one ALTER TABLE at a time ends in a
+// deadlock with them. lock_timeout is shorter than PostgreSQL's deadlock_timeout
+// (1 s), so on a conflict it is this script that lets go and tries again.
+const LOCK_ATTEMPTS = 90;
+$lockSql = 'LOCK TABLE ' . implode(', ', array_map('q', array_keys($existing))) . ' IN ACCESS EXCLUSIVE MODE';
+for ($attempt = 1; $existing; $attempt++) {
+    $pdo->beginTransaction();
+    try {
+        $pdo->exec("SET LOCAL lock_timeout = '500ms'");
+        $pdo->exec($lockSql);
+        $pdo->exec('SET LOCAL lock_timeout = 0');
+        break;
+    } catch (PDOException $e) {
+        $pdo->rollBack();
+        // 55P03 lock_not_available, 40P01 deadlock_detected
+        if (!in_array($e->getCode(), ['55P03', '40P01'], true)) {
+            throw $e;
+        }
+        if ($attempt >= LOCK_ATTEMPTS) {
+            fwrite(STDERR, "The database stayed busy, tables not locked after $attempt attempts; nothing was changed\n");
+            exit(1);
+        }
+        usleep(random_int(500000, 1500000));
+    }
+}
+if (!$pdo->inTransaction()) {
+    $pdo->beginTransaction();
+}
 // The OJS schema has circular foreign keys (submissions <-> publications), so
 // rows cannot be loaded table by table in a valid order. The foreign keys are
 // dropped for the load and recreated from their own definitions afterwards

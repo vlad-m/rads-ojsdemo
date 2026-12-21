@@ -20,10 +20,11 @@ done
 FILES_DIR="$(files_dir)"
 [ -n "$FILES_DIR" ] && [ "$FILES_DIR" != "/" ] && [ -d "$FILES_DIR" ] || die "Invalid files_dir: $FILES_DIR"
 
-# One reset at a time
+# One reset at a time. auto-update.sh takes the same lock, often in the same
+# minute, so wait for it instead of skipping the reset.
 exec 9>"$SNAP/.reset.lock"
 if command -v flock >/dev/null 2>&1; then
-	flock -n 9 || die "Another reset is running."
+	flock -w 900 9 || die "Another reset or update is still running, skipped."
 fi
 
 TMP="$(mktemp -d "$SNAP/.tmp.XXXXXX")"
