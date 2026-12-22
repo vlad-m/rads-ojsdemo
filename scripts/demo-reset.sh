@@ -18,6 +18,7 @@ for f in files.tar.gz public.tar.gz; do
 done
 [ -s "$SNAP/db.pgdata.gz" ] || [ -s "$SNAP/db.sql.gz" ] || die "Database snapshot missing in $SNAP (run demo-snapshot.sh first)"
 FILES_DIR="$(files_dir)"
+RESTORED=""
 [ -n "$FILES_DIR" ] && [ "$FILES_DIR" != "/" ] && [ -d "$FILES_DIR" ] || die "Invalid files_dir: $FILES_DIR"
 
 # One reset at a time. auto-update.sh takes the same lock, often in the same
@@ -37,7 +38,7 @@ step "$(date '+%Y-%m-%d %H:%M:%S') reset from $SNAP ($(sed -n 's/^date=//p' "$SN
 
 if [ -s "$SNAP/db.pgdata.gz" ]; then
 	# PostgreSQL data snapshot (PHP/PDO): empty the tables and load the rows
-	"$PHP" "$REPO_DIR/scripts/lib/pg-data.php" restore "$OJS_DIR" "$SNAP/db.pgdata.gz" >/dev/null || die "database restore failed"
+	RESTORED="$("$PHP" "$REPO_DIR/scripts/lib/pg-data.php" restore "$OJS_DIR" "$SNAP/db.pgdata.gz")" || die "database restore failed"
 	run_sql() { "$PHP" "$REPO_DIR/scripts/lib/pg-data.php" exec "$OJS_DIR" "$1"; }
 else
 	# SQL dump: drop every table (also ones created after the snapshot), then load
@@ -52,7 +53,7 @@ else
 	SHIFT="date_assigned = NOW() - INTERVAL '3 days', date_notified = NOW() - INTERVAL '3 days', date_response_due = NOW() + INTERVAL '4 days', date_due = NOW() + INTERVAL '25 days'"
 fi
 run_sql "UPDATE review_assignments SET $SHIFT WHERE date_confirmed IS NULL AND date_completed IS NULL AND declined = 0 AND cancelled = 0" >/dev/null || true
-ok "database restored"
+ok "$(date +%H:%M:%S) database restored${RESTORED:+ ($RESTORED)}"
 
 # Files: extract next to the live directory, then swap
 restore_dir() { # ARCHIVE TARGET_DIR [KEEP_FILE...]
@@ -74,9 +75,9 @@ restore_dir() { # ARCHIVE TARGET_DIR [KEEP_FILE...]
 	rm -rf "$old"
 }
 restore_dir "$SNAP/files.tar.gz" "$FILES_DIR" .htaccess usageStats/IPGeoDB.mmdb
-ok "files_dir restored"
+ok "$(date +%H:%M:%S) files_dir restored"
 restore_dir "$SNAP/public.tar.gz" "$OJS_DIR/public" .htaccess index.html
-ok "public/ restored"
+ok "$(date +%H:%M:%S) public/ restored"
 
 clear_cache
-ok "caches cleared"
+ok "$(date +%H:%M:%S) caches cleared"
