@@ -8,6 +8,7 @@
  * snapshot holds the rows of every table and the sequence values; the schema
  * is left to OJS (take a new snapshot after an OJS upgrade). Restoring needs
  * the database user to own the tables (it drops and recreates foreign keys).
+ * Links of issues to Gefest projects made since the snapshot survive a restore.
  *
  *   php pg-data.php dump    OJS_DIR FILE.gz
  *   php pg-data.php restore OJS_DIR FILE.gz
@@ -43,6 +44,52 @@ $pdo->exec('SET client_min_messages TO warning');
 function q(string $name): string
 {
     return '"' . str_replace('"', '""', $name) . '"';
+}
+
+/**
+ * Links between issues and their Gefest projects, by context: [contextId => [issueId => state]].
+ * The projects live on in Gefest after a reset, so a restore must not forget them.
+ */
+function gefestLinks(PDO $pdo, array $tables): array
+{
+    if (!isset($tables['plugin_settings'], $tables['issues'])) {
+        return [];
+    }
+    $links = [];
+    foreach ($pdo->query("SELECT context_id, setting_value FROM plugin_settings WHERE plugin_name = 'gefestexportplugin' AND setting_name = 'issues'")->fetchAll() as [$contextId, $json]) {
+        $states = json_decode((string) $json, true);
+        $links[(int) $contextId] = is_array($states) ? $states : [];
+    }
+    return $links;
+}
+
+/**
+ * Put the links from before the restore back over those of the snapshot. Only
+ * issues that exist after the restore: the id of any other one can be reused.
+ */
+function restoreGefestLinks(PDO $pdo, array $tables, array $kept): int
+{
+    $count = 0;
+    $restored = gefestLinks($pdo, $tables);
+    $issueExists = $kept ? $pdo->prepare('SELECT 1 FROM issues WHERE issue_id = ? AND journal_id = ?') : null;
+    foreach ($kept as $contextId => $states) {
+        $merged = $restored[$contextId] ?? [];
+        foreach ($states as $issueId => $state) {
+            $issueExists->execute([(int) $issueId, $contextId]);
+            if (!empty($state['projectId']) && $issueExists->fetchColumn() && ($merged[$issueId] ?? null) !== $state) {
+                $merged[$issueId] = $state;
+                $count++;
+            }
+        }
+        if ($merged === ($restored[$contextId] ?? [])) {
+            continue;
+        }
+        $sql = isset($restored[$contextId])
+            ? "UPDATE plugin_settings SET setting_value = ? WHERE context_id = ? AND plugin_name = 'gefestexportplugin' AND setting_name = 'issues'"
+            : "INSERT INTO plugin_settings (setting_value, context_id, plugin_name, setting_name, setting_type) VALUES (?, ?, 'gefestexportplugin', 'issues', 'string')";
+        $pdo->prepare($sql)->execute([json_encode((object) $merged, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR), $contextId]);
+    }
+    return $count;
 }
 
 /** Tables of the current schema. */
@@ -141,6 +188,7 @@ for ($attempt = 1; $existing; $attempt++) {
 if (!$pdo->inTransaction()) {
     $pdo->beginTransaction();
 }
+$keptGefest = gefestLinks($pdo, $existing); // read under the lock, put back before the commit
 // The OJS schema has circular foreign keys (submissions <-> publications), so
 // rows cannot be loaded table by table in a valid order. The foreign keys are
 // dropped for the load and recreated from their own definitions afterwards
@@ -215,5 +263,6 @@ foreach ($header['sequences'] as $seq => [$value, $called]) {
         $pdo->query('SELECT setval(' . $pdo->quote(q($seq)) . ', ' . max(1, (int) $value) . ', ' . ($called ? 'true' : 'false') . ')');
     }
 }
+$keptCount = restoreGefestLinks($pdo, $existing, $keptGefest); // after the sequences: may insert a row
 $pdo->commit();
-echo "$total rows" . ($skipped ? '; tables missing in the database, skipped: ' . implode(', ', $skipped) : '') . "\n";
+echo "$total rows" . ($keptCount ? "; Gefest links kept: $keptCount" : '') . ($skipped ? '; tables missing in the database, skipped: ' . implode(', ', $skipped) : '') . "\n";
