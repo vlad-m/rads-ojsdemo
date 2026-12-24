@@ -33,11 +33,21 @@ else
 fi
 ok "database $DB_NAME [$DB_ENGINE] ($(du -h "$TMP/$DB_FILE" | cut -f1)${rows:+, $rows})"
 
+# make_archive FILE DIR [TAR_OPTION...] — tar exits with 1 when a file changed while
+# it was read. The site keeps writing its logs, so that is only a warning here;
+# real errors (2: unreadable file, full disk...) still stop the snapshot.
+make_archive() {
+	local archive="$1" dir="$2" status=0; shift 2
+	tar -czf "$archive" -C "$dir" "$@" . || status=$?
+	[ "$status" -le 1 ] || die "tar failed ($status): $dir"
+	[ "$status" -eq 0 ] || warn "files changed while $dir was archived, continuing"
+}
+
 # The GeoIP database (~120 MB) is kept in place by demo-reset.sh, no need to archive it
-tar -czf "$TMP/files.tar.gz" -C "$FILES_DIR" --exclude=./usageStats/IPGeoDB.mmdb .
+make_archive "$TMP/files.tar.gz" "$FILES_DIR" --exclude=./usageStats/IPGeoDB.mmdb
 ok "files_dir $FILES_DIR ($(du -h "$TMP/files.tar.gz" | cut -f1))"
 
-tar -czf "$TMP/public.tar.gz" -C "$OJS_DIR/public" --exclude='./.htaccess' --exclude='./index.html' .
+make_archive "$TMP/public.tar.gz" "$OJS_DIR/public" --exclude='./.htaccess' --exclude='./index.html'
 ok "public/ ($(du -h "$TMP/public.tar.gz" | cut -f1))"
 
 {
